@@ -36,6 +36,9 @@ zugeordnete, nachnutzbare Aufnahme bei iNaturalist oder Wikimedia Commons verfü
 
 Unter **Dateiverwaltung** kannst du mehrere PDFs (bis 100 MB pro Datei) auswählen,
 öffnen, umbenennen oder löschen. Die PDFs erscheinen in der **Bibliothek**.
+Einzeln hochgeladene PDFs stehen dort unter **Hochgeladene PDFs**.
+Für die vorbereiteten Pflanzenkarten mit PDF-Quellenlinks importiere das
+Herbarium-ZIP einmalig über **Bibliothek → Bibliothek auf Neo hochladen**.
 Auch PNG-, JPEG- und WebP-Bilder bis 20 MB lassen sich hochladen. Der Lerntutor kann den vorhandenen PDF-Text als Quelle verwenden. Bei reinen
 Scans braucht es dafür eine OCR-Textebene.
 

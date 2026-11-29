@@ -105,8 +105,18 @@ class LearningTest(unittest.TestCase):
    self.assertIn('nimmt Pollen',server.catalog()['pages'][0]['text'])
    with self.assertRaises(error.HTTPError) as ctx:self.client.open(upload)
    self.assertEqual(ctx.exception.code,409);ctx.exception.close()
-   with self.client.open(self.base+f'/documents/{ident}.pdf') as response:
+   pdf_url=self.base+f'/documents/{ident}.pdf'
+   with self.client.open(pdf_url) as response:
+    self.assertEqual(response.headers.get_content_type(),'application/pdf')
+    self.assertEqual(response.headers['Content-Disposition'],'inline')
     self.assertEqual(response.read(),payload)
+   with self.client.open(request.Request(pdf_url,method='HEAD')) as response:
+    self.assertEqual(int(response.headers['Content-Length']),len(payload))
+    self.assertEqual(response.read(),b'')
+   with self.client.open(request.Request(pdf_url,headers={'Range':'bytes=0-4'})) as response:
+    self.assertEqual(response.status,206)
+    self.assertEqual(response.headers['Content-Range'],f'bytes 0-4/{len(payload)}')
+    self.assertEqual(response.read(),b'%PDF-')
    self.call('/api/documents/rename',{'id':ident,'title':'Bestäubung'})
    self.assertEqual(server.catalog()['pages'][0]['title'],'Bestäubung.pdf')
    self.call('/api/documents/delete',{'id':ident})

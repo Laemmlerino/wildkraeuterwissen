@@ -228,7 +228,11 @@ class Handler(BaseHTTPRequestHandler):
   data=json.dumps(obj,ensure_ascii=False).encode();self.send_response(status);self.headers_out('application/json; charset=utf-8',len(data));self.end_headers();self.wfile.write(data)
  def headers_out(self,typ,size):
   self.send_header('Content-Type',typ);self.send_header('Content-Length',str(size));self.send_header('X-Content-Type-Options','nosniff');self.send_header('Cache-Control','no-store')
-  self.send_header('Referrer-Policy','same-origin');self.send_header('Content-Security-Policy',"default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; frame-ancestors 'self'")
+  self.send_header('Referrer-Policy','same-origin')
+  policy="frame-ancestors 'self'"
+  if typ!='application/pdf':
+   policy="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; "+policy
+  self.send_header('Content-Security-Policy',policy)
  def identity(self):
   # Opaque browser session. Never accept a learner id in a URL or request body.
   cookie=self.headers.get('Cookie','');m=re.search(r'(?:^|;\s*)wild_session=([a-f0-9]{64})(?:;|$)',cookie)
@@ -239,6 +243,8 @@ class Handler(BaseHTTPRequestHandler):
   return None,None
  def do_GET(self):
   path=parse.urlsplit(self.path).path
+  if re.fullmatch(r'/documents/(?:[a-f0-9]{16}|upload-[a-f0-9]{64})\.pdf',path):
+   return self.serve_pdf(Path(path).stem)
   if path=='/health':return self.send({'ok':True,'ready':(library_data(DATA)/'catalog.json').exists()})
   if path=='/api/bootstrap':
    sid,s=self.identity()
@@ -250,6 +256,7 @@ class Handler(BaseHTTPRequestHandler):
      SESSIONS[sid]=s
    data=catalog()
    body={'libraryUpload':os.environ.get('WILDKRAEUTER_LIBRARY_UPLOAD')=='1','csrf':s['csrf'],'chat':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL') or (os.environ.get('HERMES_URL') and os.environ.get('HERMES_KEY_FILE'))),'localTutor':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL')),'neoUrl':os.environ.get('NEO_UI_URL',''),'plants':[{k:v for k,v in p.items() if k not in ('latin','de','aliases','latin_aliases','excerpts','photo','image_review')} for p in data['plants']],'documents':data['documents'],'maxPdfBytes':MAX_PDF_BYTES,'managedImages':read_images(managed_roots(DATA)),'coursePackage':(library_data(DATA)/'catalog.json').is_file()}
+   body['profileCount']=len(data.get('herb_profiles',[]))
    data=json.dumps(body,ensure_ascii=False).encode();self.send_response(200)
    secure='; Secure' if self.headers.get('X-Forwarded-Proto')=='https' else ''
    self.send_header('Set-Cookie',f'wild_session={sid}; HttpOnly; SameSite=Strict; Path=/; Max-Age=86400{secure}')
@@ -326,20 +333,11 @@ class Handler(BaseHTTPRequestHandler):
    return self.send({'challenge':cid,'image':p['image'],'prompt':p['de'] if not p['image'] else None,'options':[{'id':x['id'],'label':x['latin']} for x in options]})
   asset=Path(path)
   extension=asset.suffix
-  if path==f'/documents/{asset.name}' and extension=='.pdf' and DOCUMENT_ID.fullmatch(asset.stem):
-   relative=f'{asset.stem}/document.pdf'
-   base=next((root for root in managed_roots(DATA) if (root/relative).is_file()),DATA/'managed-documents')
-  elif path==f'/images/{asset.name}' and extension in IMAGE_EXTENSIONS and IMAGE_ID.fullmatch(asset.stem):
+  if path==f'/images/{asset.name}' and extension in IMAGE_EXTENSIONS and IMAGE_ID.fullmatch(asset.stem):
    relative=f'{asset.stem}/image{extension}'
    base=next((root for root in managed_roots(DATA) if (root/relative).is_file()),DATA/'managed-documents')
-  elif path.startswith('/images/') or path.startswith('/documents/'):
+  elif path.startswith('/images/'):
    base=library_data(DATA);relative=path.lstrip('/')
-   if path==f'/documents/{asset.name}' and extension=='.pdf' and not (base/relative).is_file():
-    try:index=json.loads((base/'catalog.json').read_text())
-    except FileNotFoundError:index={}
-    alias=index.get('document_aliases',{}).get(asset.stem)
-    if alias and re.fullmatch(r'[a-f0-9]{16}',alias):
-     relative=f'documents/{alias}.pdf'
   else:base=ROOT/'web';relative='index.html' if path=='/' else path.lstrip('/')
   file=(base/relative).resolve()
   if not file.is_relative_to(base.resolve()) or not file.is_file():return self.send({'error':'Nicht gefunden'},404)
@@ -347,6 +345,60 @@ class Handler(BaseHTTPRequestHandler):
   try:data=file.read_bytes()
   except FileNotFoundError:return self.send({'error':'Nicht gefunden'},404)
   self.send_response(200);self.headers_out(mimetypes.guess_type(file.name)[0] or 'application/octet-stream',len(data));self.end_headers();self.wfile.write(data)
+ def do_HEAD(self):
+  path=parse.urlsplit(self.path).path
+  if re.fullmatch(r'/documents/(?:[a-f0-9]{16}|upload-[a-f0-9]{64})\.pdf',path):
+   return self.serve_pdf(Path(path).stem)
+  self.send_error(404)
+
+ def serve_pdf(self, ident):
+  if DOCUMENT_ID.fullmatch(ident):
+   relative=f'{ident}/document.pdf'
+   base=next((root for root in managed_roots(DATA) if (root/relative).is_file()),DATA/'managed-documents')
+  else:
+   base=library_data(DATA)
+   relative=f'documents/{ident}.pdf'
+   if not (base/relative).is_file():
+    try:index=json.loads((base/'catalog.json').read_text())
+    except FileNotFoundError:index={}
+    alias=index.get('document_aliases',{}).get(ident)
+    if alias and re.fullmatch(r'[a-f0-9]{16}',alias):
+     relative=f'documents/{alias}.pdf'
+  file=(base/relative).resolve()
+  if not file.is_relative_to(base.resolve()):
+   return self.send_error(404)
+  try:pdf=file.open('rb')
+  except (FileNotFoundError,IsADirectoryError):return self.send_error(404)
+  with pdf:
+   size=os.fstat(pdf.fileno()).st_size
+   start,end=0,size-1
+   status=200
+   byte_range=re.fullmatch(r'bytes=([0-9]{0,19})-([0-9]{0,19})',self.headers.get('Range',''))
+   if self.command=='GET' and byte_range and any(byte_range.groups()) and not self.headers.get('If-Range'):
+    first,last=byte_range.groups()
+    if first:
+     start=int(first)
+     if last:end=min(end,int(last))
+    else:start=max(0,size-int(last))
+    if start>end:
+     self.send_response(416)
+     self.send_header('Content-Range',f'bytes */{size}')
+     self.headers_out('application/pdf',0)
+     self.end_headers()
+     return
+    status=206
+   self.send_response(status)
+   self.send_header('Accept-Ranges','bytes')
+   self.send_header('Content-Disposition','inline')
+   if status==206:self.send_header('Content-Range',f'bytes {start}-{end}/{size}')
+   remaining=end-start+1
+   self.headers_out('application/pdf',remaining)
+   self.end_headers()
+   if self.command=='HEAD':return
+   pdf.seek(start)
+   while remaining and (chunk:=pdf.read(min(remaining,1024*1024))):
+    self.wfile.write(chunk)
+    remaining-=len(chunk)
  def upload_library(self):
   if os.environ.get('WILDKRAEUTER_LIBRARY_UPLOAD')!='1':
    return self.send({'error':'Der Upload ist auf deiner Neo-Instanz verfügbar.'},404)

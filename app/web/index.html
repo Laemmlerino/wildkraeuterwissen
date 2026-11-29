@@ -19,14 +19,22 @@
 <button data-mode="choice">Pflanzen erkennen</button>
 <button data-mode="write">Namen schreiben</button>
 <button data-mode="botany">Botanik &amp; Test</button>
+<button data-mode="chat">Lerntutor</button>
 <button data-mode="library">Bibliothek</button>
 <button data-mode="files">Dateiverwaltung</button>
-<button data-mode="chat">Lerntutor</button>
 </nav>
 </aside>
 <main>
 <div id="notice" role="status" aria-live="polite"></div>
 <section id="view"></section>
 </main>
+<dialog id="pdf-dialog" aria-labelledby="pdf-title">
+  <header class="pdf-toolbar">
+    <strong id="pdf-title"></strong>
+    <a id="pdf-external" class="source" target="_blank" rel="noopener">In neuem Tab öffnen ↗</a>
+    <form method="dialog"><button class="secondary" autofocus>PDF schliessen</button></form>
+  </header>
+  <iframe id="pdf-frame" title="PDF-Vorschau"></iframe>
+</dialog>
 </body>
 </html>

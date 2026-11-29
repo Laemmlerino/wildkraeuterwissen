@@ -13,8 +13,7 @@ from managed_documents import IMAGE_EXTENSIONS
 MAX_BYTES = 1024 * 1024 * 1024
 INDEXES = {'catalog.json', 'photos.json', 'study-plates.json',
            'image-decisions.json', 'name-decisions.json'}
-MANAGED_MANAGED_IMAGE = re.compile(r'managed-documents/(image-[a-f0-9]{64})/(index\.json|image\.(?:png|jpe?g|webp))')
-ASSET = re.compile(r'managed-documents/(upload-[a-f0-9]{64})/(document\.pdf|index\.json)')
+MANAGED_ASSET = re.compile(r'managed-documents/(upload-[a-f0-9]{64})/(document\.pdf|index\.json)')
 MANAGED_IMAGE = re.compile(r'managed-documents/(image-[a-f0-9]{64})/(index\.json|image\.(?:png|jpe?g|webp))')
 ASSET = re.compile(r'(?:documents/[a-f0-9]{16}\.pdf|images/[a-zA-Z0-9_-]+\.(?:png|jpe?g|webp))')
 

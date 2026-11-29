@@ -64,21 +64,37 @@ try {
 const levels = ['Neu', 'In Übung', 'Sicher'];
 const level = plant => Math.min(2, progress.cards[plant.id] ?? Number(progress.seen.includes(plant.id)));
 const modes = {
-  quick: ['Steckbriefe', 'Steckbriefe aus den Kursunterlagen nachschlagen und in fünf Fragen üben.'],
   choice: ['Pflanzen erkennen', 'Wähle den passenden lateinischen Namen.'],
   write: ['Namen schreiben', 'Übe den ganzen Namen, die Gattung oder das Art-Epitheton.']
 };
 
 function sources(items) {
   return items.filter(Boolean).map(source => (
-    `<a class="source" target="_blank" rel="noopener" href="/documents/${esc(source.doc)}.pdf#page=${esc(source.page)}">${source.number ? `[${source.number}] ` : ''}${esc(source.title)} · PDF-Seite ${source.page}</a>`
+    `<a class="source" data-pdf-title="${esc(source.title)}" href="/documents/${esc(source.doc)}.pdf#page=${esc(source.page)}">${source.number ? `[${source.number}] ` : ''}${esc(source.title)} · PDF-Seite ${source.page}</a>`
   )).join('');
+}
+
+function updateNavigationCounts() {
+  const count = boot.profileCount;
+  const known = Number.isInteger(count) && count >= 0;
+  document.querySelector('[data-mode=quick]').textContent = known ? `Steckbriefe · ${count}` : 'Steckbriefe';
+  const heading = view.querySelector('#profile-overview-heading');
+  if (heading) heading.textContent = known ? `${count} Steckbriefe` : 'Steckbriefe';
+  document.querySelector('[data-mode=deck]').textContent = `Karteikasten · ${boot.plants.length}`;
+  if (known) return;
+
+  const snapshot = boot;
+  api('/api/herb-profiles').then(profiles => {
+    if (boot !== snapshot || !Array.isArray(profiles)) return;
+    boot.profileCount = profiles.length;
+    updateNavigationCounts();
+  }).catch(() => {});
 }
 
 function home() {
   const specimen = boot.plants.find(plant => plant.id === 'schafgarbe')?.study_plate;
   const groups = [
-    ['Schule · 80 Skripteinträge', boot.plants.filter(plant => plant.script_course), 'course-deck'],
+    ['Pflanzen aus den Kursskripten', boot.plants.filter(plant => plant.script_course), 'course-deck'],
     ['Weitere Pflanzen', boot.plants.filter(plant => !plant.script_course), 'other-deck']
   ];
   view.innerHTML = `<div class="hero"><div><h1>Wildkräuter<br>lernen</h1>
@@ -95,9 +111,17 @@ function home() {
         <p class="sub">${counts[0]} neu · ${counts[1]} in Übung</p>
         <button class="secondary" data-go="${target}">Karten öffnen</button></article>`;
     }).join('')}</div></section>
-    <div class="cards">${Object.entries(modes).map(([id, [title, description]]) => (
+    <div class="cards">
+      <button class="mode-card" data-go="quick"><h3 id="profile-overview-heading">Steckbriefe</h3><p>Kurspflanzen nachschlagen. Merkmale, Vorkommen und Inhaltsstoffe aus den Skripten.</p></button>
+      <button class="mode-card" data-go="deck"><h3>${boot.plants.length} Karteikarten</h3><p>Pflanzennamen suchen, lernen und gezielt wiederholen. Der Karteikasten umfasst auch Pflanzen ausserhalb der Steckbriefe.</p></button>
+      ${Object.entries(modes).map(([id, [title, description]]) => (
       `<button class="mode-card" data-go="${id}"><h3>${title}</h3><p>${description}</p></button>`
-    )).join('')}</div>`;
+    )).join('')}
+      <button class="mode-card" data-go="botany"><h3>Botanik &amp; Test</h3><p>Botanikbegriffe nachschlagen und mit ${botanyCards.length} Fragen üben.</p></button>
+      <button class="mode-card" data-go="chat"><h3>Lerntutor</h3><p>Fragen zu den Kursskripten stellen oder dich abfragen lassen.</p></button>
+      <button class="mode-card" data-go="library"><h3>Bibliothek</h3><p>Kursskripte, Fachliteratur und hochgeladene PDFs öffnen.</p></button>
+    </div>`;
+  updateNavigationCounts();
 }
 
 async function go(next, profileId) {
@@ -108,14 +132,21 @@ async function go(next, profileId) {
   mode = next === 'photo-test' ? 'choice' : next;
   round++;
   notice.textContent = '';
-  document.querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === (mode === 'botany-test' ? 'botany' : ['missing', 'names', 'school', 'images'].includes(mode) ? 'deck' : mode)));
+  document.querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === (mode === 'botany-test' ? 'botany' : ['missing', 'names', 'school', 'images', 'deck-study'].includes(mode) ? 'deck' : mode)));
   if (mode === 'home') return home();
   if (mode === 'chat') return chat();
   if (mode === 'botany') return botany(false);
-  if (mode === 'botany-test') return botany(true);
+  if (mode === 'botany-test') {
+    history.replaceState(null, '', '#botanik-test');
+    return botany(true);
+  }
   if (mode === 'quick') return herbKnowledge(profileId);
   if (mode === 'files') return fileManagement();
   if (mode === 'library') return library();
+  if (mode === 'deck-study') {
+    history.replaceState(null, '', '#karteikarten-lernen');
+    return studyDeck();
+  }
   if (mode === 'deck' || mode === 'missing') return deck(mode === 'missing' ? 'missing' : plantScope);
   if (mode === 'school') return deck('school');
   if (mode === 'names') return reviewNames();
@@ -261,7 +292,7 @@ async function deck(filterMode) {
   const plants = await api('/api/deck');
   if (token !== round) return;
   view.innerHTML = `<div class="workspace"><h1>Karteikasten</h1>
-    <div class="toolbar"><button class="secondary" data-go="names">Namen prüfen</button><button class="secondary" data-go="images">Bilder prüfen</button><label>Pflanzen <select id="card-scope">${scopeOptions()}</select></label><label>Ansicht <select id="deck-filter"><option value="all">Alle Karten</option><option value="missing">Ohne botanische Tafel</option>
+    <div class="toolbar"><button class="primary" id="study-deck">Karteikarten lernen</button><button class="secondary" data-go="names">Namen prüfen</button><button class="secondary" data-go="images">Bilder prüfen</button><label>Pflanzen <select id="card-scope">${scopeOptions()}</select></label><label>Ansicht <select id="deck-filter"><option value="all">Alle Karten</option><option value="missing">Ohne botanische Tafel</option>
     ${levels.map((name, index) => `<option value="${index}">${name}</option>`).join('')}</select></label><label>Pflanze suchen <input id="deck-search" type="search" placeholder="Name, Familie …"></label></div>
     <p id="deck-count" role="status"></p><div id="deck-list"></div></div>`;
   const filter = document.querySelector('#deck-filter');
@@ -269,6 +300,8 @@ async function deck(filterMode) {
   scope.value = filterMode === 'missing' ? plantScope : filterMode;
   filter.value = filterMode === 'missing' ? 'missing' : 'all';
   function render() {
+    const started = Object.keys(progress.deckStudy?.[scope.value]?.answers || {}).length > 0;
+    document.querySelector('#study-deck').textContent = started ? 'Karteikarten weiterlernen' : 'Karteikarten lernen';
     const query = document.querySelector('#deck-search').value.trim().toLocaleLowerCase('de');
     const selected = plants.filter(plant =>
       inScope(plant, scope.value) && (filter.value === 'all'
@@ -285,9 +318,101 @@ async function deck(filterMode) {
         <span>Tafel vergrössern ↗</span></a>${sources([plant.study_plate.source])}` : ''}
       ${plant.image ? `<a class="source" href="#bilder-pruefen=${encodeURIComponent(plant.id)}">Zur Bildprüfung</a>` : ''}</details>`).join('');
   }
+  document.querySelector('#study-deck').onclick = () => {
+    rememberScope(scope.value);
+    go('deck-study').catch(fail);
+  };
   scope.onchange = () => { rememberScope(scope.value); render(); };
   filter.onchange = render;
   document.querySelector('#deck-search').oninput = render;
+  render();
+}
+
+async function studyDeck() {
+  const token = round;
+  const plants = await api('/api/deck');
+  if (token !== round) return;
+  const byId = new Map(plants.map(plant => [plant.id, plant]));
+  const sessions = progress.deckStudy ??= {};
+  const state = sessions[plantScope] ??= {order: [], answers: {}, retry: [], reviewing: false};
+  const available = plants.filter(plant => inScope(plant, plantScope));
+  const eligible = new Set(available.map(plant => plant.id));
+  const saved = new Set(state.order);
+  const added = available.filter(plant => !saved.has(plant.id));
+  if (added.length) {
+    state.order.push(...added.map(plant => plant.id));
+    save();
+  }
+  const order = state.order.filter(id => eligible.has(id));
+
+  function render(revealed = false) {
+    const answered = order.filter(id => Object.hasOwn(state.answers, id));
+    const wrong = answered.filter(id => !state.answers[id]);
+    const retry = state.retry.filter(id => eligible.has(id));
+    const id = state.reviewing ? retry[0] : order.find(id => !Object.hasOwn(state.answers, id));
+    const plant = byId.get(id);
+
+    view.innerHTML = `<div class="workspace"><h1>Karteikarten lernen</h1>
+      <div class="toolbar">
+        <button class="secondary" data-go="deck">← Karteikasten</button>
+        <label>Pflanzen <select id="study-scope">${scopeOptions()}</select></label>
+        ${state.reviewing ? '<button class="secondary" id="study-back">Zum Lernstapel</button>'
+          : wrong.length ? `<button class="secondary" id="study-retry">${retry.length ? 'Wiederholung fortsetzen' : 'Nur falsche Karten wiederholen'}</button>` : ''}
+      </div>
+      <p role="status">${answered.length} von ${order.length} bewertet · ${answered.length - wrong.length} richtig · ${wrong.length} falsch</p>
+      <progress class="botany-progress" aria-label="Bewertete Karteikarten" value="${answered.length}" max="${order.length || 1}"></progress>
+      ${plant ? `<article class="result">
+        <p>${state.reviewing ? `Wiederholung · ${retry.length} offen` : `Karte ${order.indexOf(id) + 1} von ${order.length}`}</p>
+        <h2>${esc(plant.de)}</h2>
+        ${plant.image ? `<img class="deck-image" src="${esc(plant.image)}" alt="">` : ''}
+        ${revealed ? `<p><strong>Lösung</strong> <i>${esc(plant.latin)}</i></p>
+          <div class="row"><button class="primary" id="study-correct">Gewusst</button>
+          <button class="secondary" id="study-wrong">Nicht gewusst</button></div>`
+          : '<button class="primary" id="study-reveal">Lateinischen Namen aufdecken</button>'}
+        </article>`
+        : `<p>${state.reviewing ? 'Wiederholung abgeschlossen.' : order.length ? 'Alle Karten in diesem Stapel bewertet.' : 'Dieser Stapel enthält noch keine Karten.'}</p>`}
+      ${answered.length ? `<details class="folder"><summary>Bisherige Bewertungen</summary>
+        <ul>${answered.map(id => `<li>${esc(byId.get(id).de)} · <i>${esc(byId.get(id).latin)}</i> · ${state.answers[id] ? 'Richtig' : 'Falsch'}</li>`).join('')}</ul>
+      </details>` : ''}</div>`;
+
+    const scope = view.querySelector('#study-scope');
+    scope.value = plantScope;
+    scope.onchange = () => {
+      rememberScope(scope.value);
+      go('deck-study').catch(fail);
+    };
+    const repeat = view.querySelector('#study-retry');
+    if (repeat) repeat.onclick = () => {
+      if (!retry.length) state.retry = wrong;
+      state.reviewing = true;
+      save();
+      render();
+    };
+    const back = view.querySelector('#study-back');
+    if (back) back.onclick = () => {
+      state.reviewing = false;
+      save();
+      render();
+    };
+    if (!plant) return;
+    const reveal = view.querySelector('#study-reveal');
+    if (reveal) {
+      reveal.onclick = () => {
+        render(true);
+        view.querySelector('#study-correct').focus();
+      };
+      return;
+    }
+    function assess(correct) {
+      state.answers[id] = correct;
+      if (state.reviewing) state.retry = retry.slice(1);
+      rate(plant, correct);
+      render();
+      (view.querySelector('#study-reveal') || view.querySelector('#study-back, [data-go=deck]')).focus();
+    }
+    view.querySelector('#study-correct').onclick = () => assess(true);
+    view.querySelector('#study-wrong').onclick = () => assess(false);
+  }
   render();
 }
 
@@ -420,57 +545,119 @@ function leafDiagram(term) {
     role="img" aria-label="${esc(diagram.description)}">${esc(diagram.description)}</canvas>` : '';
 }
 
+function botanyState() {
+  return progress.botany ??= {order: [], answers: {}, retry: [], reviewing: false};
+}
+
+function botanyCounts(cards, answers) {
+  const answered = cards.filter(([term]) => Object.hasOwn(answers, term));
+  const correct = answered.filter(([term, , , , options, answer]) => answers[term] === options[answer]).length;
+  return {answered, correct, wrong: answered.length - correct};
+}
+
 async function botany(test) {
   const token = round;
   const plants = test ? await api('/api/deck') : [];
   if (token !== round) return;
-  let index = 0;
-  let correct = 0;
-  const cards = [...botanyCards];
+  const state = botanyState();
+  const byTerm = new Map(botanyCards.map(card => [card[0], card]));
   if (test) {
-    for (let i = cards.length - 1; i > 0; i--) {
+    const additions = [...byTerm.keys()].filter(term => !state.order.includes(term));
+    for (let i = additions.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
-      [cards[i], cards[j]] = [cards[j], cards[i]];
+      [additions[i], additions[j]] = [additions[j], additions[i]];
+    }
+    if (additions.length) {
+      state.order.push(...additions);
+      save();
     }
   }
-  function render() {
-    const card = cards[index];
+  const cards = test ? state.order.filter(term => byTerm.has(term)).map(term => byTerm.get(term)) : botanyCards;
+
+  function render(feedback) {
+    const {answered, correct, wrong} = botanyCounts(cards, state.answers);
     view.innerHTML = `<div class="workspace"><h1>${test ? 'Botaniktest' : 'Botanik & Pflanzenstoffe'}</h1>
-      <div class="row"><button class="secondary" data-go="${test ? 'botany' : 'botany-test'}">${test ? 'Zu den Begriffen' : 'Botaniktest starten'}</button>
+      <div class="row"><button class="secondary" data-go="${test ? 'botany' : 'botany-test'}">${test ? 'Zu den Begriffen' : answered.length ? 'Zum gespeicherten Botaniktest' : 'Botaniktest starten'}</button>
       <button class="secondary" data-go="photo-test">Pflanzen anhand von Fotos üben</button></div>
+      <p role="status">${answered.length} von ${cards.length} beantwortet · ${correct} richtig · ${wrong} falsch</p>
+      <progress class="botany-progress" aria-label="Beantwortete Fragen" value="${answered.length}" max="${cards.length}"></progress>
       <div id="botany-card"></div></div>`;
-    const panel = document.querySelector('#botany-card');
+    const panel = view.querySelector('#botany-card');
     if (!test) {
       panel.innerHTML = cards.map(([term, type, definition, , , , ref]) =>
         `<details class="folder"><summary>${esc(term)} <span>${esc(type)}</span></summary><p>${esc(definition)}</p>${leafDiagram(term)}${ref ? courseSource(ref) : ''}</details>`).join('');
       drawLeafDiagrams(panel);
       return;
     }
+
+    const workspace = panel.parentElement;
+    const retry = state.retry.filter(term => byTerm.has(term));
+    const pending = state.reviewing ? byTerm.get(retry[0]) : cards.find(([term]) => !Object.hasOwn(state.answers, term));
+    const card = feedback || pending;
+    workspace.insertAdjacentHTML('beforeend', answered.length ? `<details class="folder"><summary>Bisherige Antworten</summary>
+      <ul class="botany-results">${answered.map(([term, , , , options, answer]) => {
+        const chosen = state.answers[term];
+        const right = chosen === options[answer];
+        return `<li><strong>${esc(term)}</strong> · ${right ? 'Richtig' : 'Falsch'} · ${esc(chosen)}
+          ${right ? '' : `<small>Richtige Antwort: ${esc(options[answer])}</small>`}</li>`;
+      }).join('')}</ul></details>` : '');
+    panel.innerHTML = `<div class="row botany-actions">
+      ${state.reviewing ? '<button class="secondary" id="botany-back">Zum Botaniktest</button>'
+        : wrong ? `<button class="secondary" id="botany-retry">${retry.length ? 'Wiederholung fortsetzen' : 'Nur falsche Fragen wiederholen'}</button>` : ''}
+      ${!state.reviewing && !card ? '<button class="secondary" id="botany-reset">Gesamten Test neu starten</button>' : ''}
+      </div>`;
+    const retryButton = panel.querySelector('#botany-retry');
+    if (retryButton) retryButton.onclick = () => {
+      if (!retry.length) {
+        state.retry = answered.filter(([term, , , , options, answer]) => state.answers[term] !== options[answer]).map(([term]) => term);
+      }
+      state.reviewing = true;
+      save();
+      render();
+    };
+    const back = panel.querySelector('#botany-back');
+    if (back) back.onclick = () => {
+      state.reviewing = false;
+      save();
+      render();
+    };
+    const reset = panel.querySelector('#botany-reset');
+    if (reset) reset.onclick = () => {
+      if (!window.confirm('Bisherige Antworten dieses Botaniktests löschen und neu starten?')) return;
+      delete progress.botany;
+      go('botany-test').catch(fail);
+    };
     if (!card) {
-      panel.innerHTML = `<p role="status">${correct} von ${cards.length} Antworten richtig.</p><button class="primary" data-go="botany-test">Test wiederholen</button>`;
+      panel.insertAdjacentHTML('afterbegin', `<p>${state.reviewing ? 'Wiederholung abgeschlossen.' : 'Alle Fragen beantwortet.'}</p>`);
       return;
     }
+
     const [term, type, definition, question, options, answer, ref, plantId] = card;
     const photo = plants.find(plant => plant.id === plantId)?.photo;
-    panel.innerHTML = `<p>Frage ${index + 1} von ${cards.length} · ${esc(type)}</p><h2>${esc(question)}</h2>
+    const right = state.answers[term] === options[answer];
+    const position = state.reviewing ? 'Wiederholung' : `Frage ${cards.indexOf(card) + 1} von ${cards.length}`;
+    panel.insertAdjacentHTML('beforeend', `<p>${position} · ${esc(type)}</p><h2>${esc(question)}</h2>
       ${leafDiagram(term)}${photo ? `<img class="test-plant-image" src="${esc(photo.image)}" alt="Pflanzenfoto zur Botanikfrage">` : ''}
-      <div class="choices">${options.map((option, n) => `<button data-option="${n}">${esc(option)}</button>`).join('')}</div>
-      <div id="botany-feedback" aria-live="polite"></div>`;
+      <div class="choices">${options.map((option, n) => `<button data-option="${n}" ${feedback ? 'disabled' : ''}>${esc(option)}</button>`).join('')}</div>
+      ${feedback ? `<div class="result ${right ? '' : 'wrong'}" role="status">
+        <strong>${right ? 'Richtig' : 'Richtige Antwort: ' + esc(options[answer])}</strong>
+        <p>${esc(definition)}</p>${ref ? courseSource(ref) : ''}${photoCredit(photo)}</div>
+        <button class="secondary review-nav" id="next-botany">Weiter →</button>` : ''}`);
     drawLeafDiagrams(panel);
-    const buttons = [...panel.querySelectorAll('[data-option]')];
-    for (const button of buttons) {
+    if (feedback) {
+      const next = panel.querySelector('#next-botany');
+      next.onclick = () => render();
+      next.focus();
+      return;
+    }
+    for (const button of panel.querySelectorAll('[data-option]')) {
       button.onclick = () => {
-        const right = Number(button.dataset.option) === answer;
-        correct += Number(right);
-        if (plantId) {
-          recordSkill(plantId, 'features', right);
-          save();
-        }
-        buttons.forEach(control => { control.disabled = true; });
-        document.querySelector('#botany-feedback').innerHTML = `<div class="result ${right ? '' : 'wrong'}">
-          <strong>${right ? 'Richtig' : 'Richtige Antwort: ' + esc(options[answer])}</strong>
-          <p>${esc(definition)}</p>${ref ? courseSource(ref) : ''}${photoCredit(photo)}</div><button class="secondary review-nav" id="next-botany">Weiter →</button>`;
-        document.querySelector('#next-botany').onclick = () => { index++; render(); };
+        const selected = Number(button.dataset.option);
+        state.answers[term] = options[selected];
+        if (state.reviewing) state.retry = retry.slice(1);
+        if (plantId) recordSkill(plantId, 'features', selected === answer);
+        save();
+        render(card);
       };
     }
   }
@@ -479,12 +666,14 @@ async function botany(test) {
 
 function library() {
   const sections = {
+    'Hochgeladene PDFs': [],
     'Wildkräuterausbildung': [],
     'Fachliteratur': [],
     'Ergänzungen und Rezepte': []
   };
   for (const doc of boot.documents) {
-    const group = (doc.title.startsWith('03_Die ') || doc.title === 'Pflanzenliste.pdf') ? 'Wildkräuterausbildung'
+    const group = doc.managed ? 'Hochgeladene PDFs'
+      : (doc.title.startsWith('03_Die ') || doc.title === 'Pflanzenliste.pdf') ? 'Wildkräuterausbildung'
       : /Köhler|Artikel Uni/.test(doc.title) ? 'Fachliteratur'
       : /Rezept|Ergänzung|Anhang|geschichte|Öhrchen/u.test(doc.title) ? 'Ergänzungen und Rezepte'
       : 'Wildkräuterausbildung';
@@ -497,13 +686,13 @@ function library() {
       ${boot.libraryUpload && !boot.coursePackage ? '<button class="primary" id="library-upload">Bibliothek auf Neo hochladen</button><input type="file" id="library-file" accept=".zip,application/zip" hidden>' : ''}
     </div>
     <p class="sub">${boot.libraryUpload && !boot.coursePackage
-      ? 'Wähle das ZIP-Paket aus deinem lokalen Herbarium. Es enthält Skripte, Fotos und botanische Tafeln.'
+      ? 'Importiere das Herbarium-ZIP für Pflanzenkarten, Quellenlinks und Kursunterlagen. Einzeln hochgeladene PDFs erscheinen in der Bibliothek.'
       : !boot.libraryUpload && boot.coursePackage ? 'Das ZIP-Paket kannst du in der Bibliothek deiner Neo-Instanz hochladen.' : ''}</p>
     <p id="library-status" role="status"></p>
     <details class="folder" id="library-pictures"><summary>Pflanzenfotos und botanische Tafeln</summary><div id="library-picture-list"></div></details>
-    ${Object.entries(sections).map(([group, docs]) => `<details class="folder"><summary>${group} <span>${docs.length} PDFs</span></summary>
+    ${Object.entries(sections).filter(([, docs]) => docs.length).map(([group, docs]) => `<details class="folder"${group === 'Hochgeladene PDFs' ? ' open' : ''}><summary>${group} <span>${docs.length} PDFs</span></summary>
     ${docs.sort((a,b) => priority(a.title)-priority(b.title) || a.title.localeCompare(b.title, 'de')).map(doc => (
-      `<a class="doc" target="_blank" rel="noopener" href="/documents/${esc(doc.id)}.pdf"><span>${esc(doc.title.replace(/\.pdf$/, '').replaceAll('_', ' '))}</span><span class="pill">${esc(doc.pages)} S. ↗</span></a>`
+      `<a class="doc" data-pdf-title="${esc(doc.title)}" href="/documents/${esc(doc.id)}.pdf"><span>${esc(doc.title.replace(/\.pdf$/, '').replaceAll('_', ' '))}</span><span class="pill">${esc(doc.pages)} S. ↗</span></a>`
     )).join('')}</details>`).join('')}</div>`;
   const pictures = document.querySelector('#library-pictures');
   pictures.ontoggle = async () => {
@@ -547,6 +736,7 @@ function library() {
         const result = await response.json().catch(() => ({}));
         if (!response.ok) throw Error(result.error || `Upload fehlgeschlagen (HTTP ${response.status}).`);
         boot = await api('/api/bootstrap');
+        updateNavigationCounts();
         if (!status.isConnected) return;
         library();
         document.querySelector('#library-status').textContent = `${result.documents} PDFs und ${result.plants} Pflanzenkarten sind jetzt auf Neo verfügbar.`;
@@ -583,7 +773,7 @@ function fileManagement(message = '') {
   const sorted = uploads.sort((a, b) => a.title.localeCompare(b.title, 'de'));
   list.innerHTML = sorted.map(doc => `<details class="folder">
     <summary>${esc(doc.title)} <span>${esc(doc.pages)} S.</span></summary>
-    <a href="/documents/${esc(doc.id)}.pdf" target="_blank" rel="noopener">PDF öffnen ↗</a>
+    <a data-pdf-title="${esc(doc.title)}" href="/documents/${esc(doc.id)}.pdf">PDF öffnen</a>
     ${form ? `<form data-file-id="${esc(doc.id)}">
       <label>Dateiname <input name="title" value="${esc(doc.title)}" maxlength="255" required></label>
       <div class="row"><button class="secondary">Umbenennen</button>
@@ -677,6 +867,20 @@ function chat(){view.innerHTML=`<div class="workspace"><span class="eyebrow">Ver
 function setChatBusy(){for(const id of ['send','quiz','reset-chat']){const b=document.getElementById(id);if(b)b.disabled=chatBusy}const send=document.querySelector('#send');if(send)send.textContent=chatBusy?'Tutor denkt …':'Senden ↗'}
 async function sendChat(text){if(chatBusy||!text.trim())return;chatBusy=true;setChatBusy();notice.textContent='';bubble('Du',text);const inp=document.querySelector('#chat-input');if(inp)inp.value='';try{const r=await api('/api/chat',{message:text});bubble('Tutor',r.reply,r.sources)}catch(e){fail(e)}finally{chatBusy=false;setChatBusy()}}
 
+const pdfDialog = document.querySelector('#pdf-dialog');
+const pdfFrame = document.querySelector('#pdf-frame');
+pdfDialog.addEventListener('close', () => pdfFrame.removeAttribute('src'));
+
+document.addEventListener('click', event => {
+  const pdf = event.target.closest('a[data-pdf-title]');
+  if (!pdf || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  document.querySelector('#pdf-title').textContent = pdf.dataset.pdfTitle;
+  document.querySelector('#pdf-external').href = pdf.href;
+  pdfFrame.src = pdf.href;
+  pdfDialog.showModal();
+});
+
 document.addEventListener('click', event => {
   const button = event.target.closest('[data-mode],[data-go]');
   if (button && boot) {
@@ -685,7 +889,7 @@ document.addEventListener('click', event => {
   }
 });
 function openLocation() {
-  const links = {'#fehlende-tafeln': 'missing', '#namen-pruefen': 'names', '#pflanzenliste': 'school', '#botanik': 'botany', '#pflanzenwissen': 'quick'};
+  const links = {'#fehlende-tafeln': 'missing', '#namen-pruefen': 'names', '#pflanzenliste': 'school', '#botanik': 'botany', '#botanik-test': 'botany-test', '#karteikarten-lernen': 'deck-study', '#pflanzenwissen': 'quick'};
   const target = location.hash === '#bilder-pruefen' || location.hash.startsWith('#bilder-pruefen=')
     ? 'images' : links[location.hash] || 'home';
   const profileId = new URLSearchParams(location.hash.slice(1)).get('steckbrief');
@@ -695,4 +899,5 @@ api('/api/bootstrap').then(data => {
   boot = data;
   window.addEventListener('hashchange', openLocation);
   openLocation();
+  if (mode !== 'home') updateNavigationCounts();
 }).catch(fail);
