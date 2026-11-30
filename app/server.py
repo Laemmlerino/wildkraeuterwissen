@@ -7,6 +7,7 @@ import neo_telemetry as tel
 import shutil, tempfile, zipfile
 from managed_documents import DOCUMENT_ID, IMAGE_ID, IMAGE_EXTENSIONS, MAX_IMAGE_BYTES, MAX_PDF_BYTES, add_document, add_image, delete_image, read_documents, read_images, update_document
 from managed_course import add_managed_course
+from course_photos import restore_course_photos
 from library_transfer import MAX_BYTES, course_upload_ids, deduplicate_course, library_data, managed_roots, receive_bundle, write_bundle
 
 ROOT=Path(__file__).parent
@@ -57,11 +58,10 @@ def catalog_with_managed_course():
 def catalog(apply_names=True):
  with LIBRARY_UPLOAD_LOCK:
   result,plates=catalog_with_managed_course()
+  photos=restore_course_photos(result,library_data(DATA),list(managed_roots(DATA)))
  if apply_names:
   decisions=read_decisions('name')
   images=read_decisions('image')
-  try:photos=json.loads((library_data(DATA)/'photos.json').read_text(encoding='utf-8'))
-  except FileNotFoundError:photos={}
   focus_ids={ident for profile in result.get('herb_profiles',[]) for ident in profile['plant_ids']}
   for plant in result['plants']:
    plant['script_course']=plant['id'] in focus_ids
@@ -269,7 +269,7 @@ class Handler(BaseHTTPRequestHandler):
       if SESSIONS[k]['expires']<time.time():del SESSIONS[k]
      SESSIONS[sid]=s
    data=catalog()
-   body={'libraryUpload':os.environ.get('WILDKRAEUTER_LIBRARY_UPLOAD')=='1','csrf':s['csrf'],'chat':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL') or (os.environ.get('HERMES_URL') and os.environ.get('HERMES_KEY_FILE'))),'localTutor':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL')),'neoUrl':os.environ.get('NEO_UI_URL',''),'plants':[{k:v for k,v in p.items() if k not in ('latin','de','aliases','latin_aliases','excerpts','photo','image_review')} for p in data['plants']],'documents':data['documents'],'maxPdfBytes':MAX_PDF_BYTES,'managedImages':read_images(managed_roots(DATA)),'coursePackage':(library_data(DATA)/'catalog.json').is_file()}
+   body={'libraryUpload':os.environ.get('WILDKRAEUTER_LIBRARY_UPLOAD')=='1','csrf':s['csrf'],'chat':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL') or (os.environ.get('HERMES_URL') and os.environ.get('HERMES_KEY_FILE'))),'localTutor':bool(os.environ.get('WILDKRAEUTER_LOCAL_MODEL')),'neoUrl':os.environ.get('NEO_UI_URL',''),'plants':[{**{k:v for k,v in p.items() if k not in ('latin','de','aliases','latin_aliases','excerpts','photo','image_review')},'has_photo':bool(p.get('photo'))} for p in data['plants']],'documents':data['documents'],'maxPdfBytes':MAX_PDF_BYTES,'managedImages':read_images(managed_roots(DATA)),'coursePackage':(library_data(DATA)/'catalog.json').is_file()}
    body['profileCount']=len(data.get('herb_profiles',[]))
    data=json.dumps(body,ensure_ascii=False).encode();self.send_response(200)
    secure='; Secure' if self.headers.get('X-Forwarded-Proto')=='https' else ''

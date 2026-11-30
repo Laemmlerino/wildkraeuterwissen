@@ -164,7 +164,7 @@ function drawCard(textOnly) {
     inScope(plant, scope) &&
     !(plant.group && (mode === 'choice' || (mode === 'write' && writeKind !== 'genus'))) &&
     (textOnly ? !exerciseImage(plant) : exerciseImage(plant)) &&
-    (!photosOnly || plant.recognition_image?.startsWith('/images/foto-')));
+    (!photosOnly || plant.has_photo));
   const other = allowed.filter(plant => plant.id !== previous);
   const pool = other.length ? other : allowed;
   const weights = [4, 7, 1];
@@ -177,7 +177,7 @@ function exercise(photosOnly) {
   view.innerHTML = `<div class="workspace"><h1>${title}</h1><p class="sub">${description}</p>
     <div class="toolbar">
     ${mode === 'write' ? '<label>Abfrage <select id="kind"><option value="latin">Vollständiger Name</option><option value="genus">Gattung</option><option value="species">Art-Epitheton</option></select></label>' : ''}
-    ${mode === 'choice' && boot.plants.some(plant => plant.recognition_image?.startsWith('/images/foto-')) ? '<label>Bilder <select id="stack"><option value="image">Fotos und Tafeln</option><option value="photos">Nur echte Fotos</option></select></label>' : ''}
+    ${mode === 'choice' && boot.plants.some(plant => plant.has_photo) ? '<label>Bilder <select id="stack"><option value="image">Fotos und Tafeln</option><option value="photos">Nur echte Fotos</option></select></label>' : ''}
     ${mode !== 'choice' && boot.plants.some(plant => !plant.image) ? '<label>Stapel <select id="stack"><option value="image">Mit Bild</option><option value="text">Ohne Bild · Deutsch als Hinweis</option></select></label>' : ''}
     <label>Pflanzen <select id="deck-scope">${scopeOptions()}</select></label>
     <button class="secondary" id="next">Nächste Karte →</button>
@@ -308,7 +308,7 @@ async function deck(filterMode) {
         || (filter.value === 'missing' ? !plant.study_plate : level(plant) === Number(filter.value)))
       && [plant.latin, plant.de, plant.family, ...(plant.sections || [])].join(' ').toLocaleLowerCase('de').includes(query));
     document.querySelector('#deck-count').textContent = `${selected.length} ${selected.length === 1 ? 'Karte' : 'Karten'}`;
-    document.querySelector('#deck-list').innerHTML = selected.map(plant => `<details class="folder"><summary><i>${esc(plant.latin)}</i> <span>${plant.study_plate ? 'Botanische Tafel' : 'Ohne Tafel'} · ${levels[level(plant)]}</span></summary>
+    document.querySelector('#deck-list').innerHTML = selected.map(plant => `<details class="folder"><summary><i>${esc(plant.latin)}</i> <span>${plant.study_plate ? 'Botanische Tafel' : plant.photo ? 'Foto' : 'Ohne Tafel'} · ${levels[level(plant)]}</span></summary>
       ${plantInfo(plant, false)}
       ${plant.script_course ? `<a class="source" href="#steckbrief=${encodeURIComponent(plant.id)}">Vollständigen Steckbrief öffnen</a>` : ''}
       <p class="sub">Name: ${levels[progress.skills[plant.id]?.name ?? 0]} · Foto: ${levels[progress.skills[plant.id]?.photo ?? 0]} · Merkmale: ${levels[progress.skills[plant.id]?.features ?? 0]}</p>
@@ -316,6 +316,9 @@ async function deck(filterMode) {
       ${plant.study_plate ? `<a class="source" href="${esc(plant.study_plate.image)}" target="_blank" rel="noopener">
         <img class="deck-image" src="${esc(plant.study_plate.image)}" loading="lazy" alt="Botanische Illustration · ${esc(plant.de)}">
         <span>Tafel vergrössern ↗</span></a>${sources([plant.study_plate.source])}` : ''}
+      ${plant.photo ? `<a class="source" href="${esc(plant.photo.image)}" target="_blank" rel="noopener">
+        <img class="deck-image" src="${esc(plant.photo.image)}" loading="lazy" alt="Foto · ${esc(plant.de)}">
+        <span>Foto vergrössern ↗</span></a>${photoCredit(plant.photo)}` : ''}
       ${plant.image ? `<a class="source" href="#bilder-pruefen=${encodeURIComponent(plant.id)}">Zur Bildprüfung</a>` : ''}</details>`).join('');
   }
   document.querySelector('#study-deck').onclick = () => {

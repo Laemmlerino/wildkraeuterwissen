@@ -7,6 +7,7 @@ from urllib.parse import quote
 
 import pymupdf
 import server
+from course_photos import RECOVERY
 
 class LearningTest(unittest.TestCase):
  @classmethod
@@ -159,6 +160,43 @@ class LearningTest(unittest.TestCase):
    self.assertEqual(self.call('/api/deck')[0]['study_plate']['source'],self.plant['source'])
    with self.assertRaises(error.HTTPError) as ctx:self.client.open(self.base+plate['image'])
    self.assertEqual(ctx.exception.code,404);ctx.exception.close()
+
+ def test_recovers_managed_course_photo_and_missing_card(self):
+  with pymupdf.open() as pdf:
+   for _ in range(2):pdf.new_page()
+   pdf.new_page().insert_text((40,40),'3. Wiesenschaumkraut, Cardamine pratensis')
+   script=pdf.tobytes()
+  pixmap=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,2,2),False)
+  pixmap.clear_with(255)
+  photo_bytes=pixmap.tobytes('png')
+
+  def upload(path, filename, payload):
+   headers={'X-Filename':quote(filename),'X-CSRF-Token':self.boot['csrf']}
+   with self.client.open(request.Request(self.base+path,data=payload,headers=headers)) as response:
+    return json.load(response)
+
+  self.addCleanup(server.shutil.rmtree,server.DATA/'managed-documents',ignore_errors=True)
+  self.addCleanup(server.shutil.rmtree,server.DATA/'managed-course',ignore_errors=True)
+  with patch.dict(os.environ,{'WILDKRAEUTER_LIBRARY_UPLOAD':'1'}):
+   upload('/api/documents/upload','01-15_Wildkräuterskript.pdf',script)
+   managed=upload('/api/images/upload','Umbenannt.png',photo_bytes)
+   original=RECOVERY['Cardamine pratensis']
+   fixture=dict(original,upload=managed['id'],photo=dict(original['photo'],image='/images/original.png'))
+   with patch.dict(RECOVERY,{'Cardamine pratensis':fixture}):
+    boot=self.call('/api/bootstrap')
+    card=next(plant for plant in boot['plants'] if plant['id']=='cardamine-pratensis')
+    self.assertTrue(card['has_photo'])
+    self.assertTrue(card['script_course'])
+    self.assertEqual(card['recognition_image'],managed['image'])
+    profile,=self.call('/api/herb-profiles')
+    self.assertEqual(profile['plant_ids'],['cardamine-pratensis'])
+    detail=self.call('/api/card?id=cardamine-pratensis')
+    self.assertEqual(detail['photo']['credit'],original['photo']['credit'])
+    self.assertEqual(detail['photo']['license_url'],original['photo']['license_url'])
+    with self.client.open(self.base+card['image']) as response:
+     self.assertEqual(response.read(),photo_bytes)
+    self.call('/api/images/delete',{'id':managed['id']})
+    self.assertNotIn('photo',self.call('/api/card?id=cardamine-pratensis'))
 
  def test_managed_image_upload_preview_and_delete(self):
   pixmap=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,2,2),False)

@@ -31,7 +31,7 @@ def managed_roots(root):
 
 
 @lru_cache(maxsize=512)
-def pdf_digest(path, size, modified, changed):
+def file_digest(path, size, modified, changed):
     with path.open('rb') as pdf:
         return hashlib.file_digest(pdf, 'sha256').hexdigest()
 
@@ -41,7 +41,7 @@ def course_pdfs(data):
     for path in (data / 'documents').glob('*.pdf'):
         if path.is_file():
             stat = path.stat()
-            fingerprints[path.stem] = pdf_digest(path, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+            fingerprints[path.stem] = file_digest(path, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
     return fingerprints
 
 

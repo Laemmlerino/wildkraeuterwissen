@@ -1,0 +1,3744 @@
+{
+  "Abies alba": {
+    "de": "Weisstanne",
+    "family": "Pinaceae",
+    "id": "abies-alba",
+    "photo": {
+      "credit": "böhringer friedrich",
+      "image": "/images/foto-008129ccd455f6fee521.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Abies alba",
+      "url": "https://www.inaturalist.org/photos/10907663"
+    },
+    "school_listed": true,
+    "upload": "image-68fe32514f50fcdd2dcf4c0cb29053e0346e28597b0ab4635de60fcf0d672284"
+  },
+  "Acer campestre": {
+    "de": "Feld-Ahorn",
+    "family": "Sapindaceae",
+    "id": "acer-campestre",
+    "photo": {
+      "credit": "Peter O'Connor",
+      "image": "/images/foto-968a148ad72ff5d5da3f.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Acer campestre",
+      "url": "https://www.inaturalist.org/photos/10778"
+    },
+    "school_listed": true,
+    "upload": "image-d514135e2e00897ee1219a2c81f91437f848a33b556d8e843bc021829033517c"
+  },
+  "Acer platanoides": {
+    "de": "Spitz-Ahorn",
+    "family": "Sapindaceae",
+    "id": "acer-platanoides",
+    "photo": {
+      "credit": "Patrice Dupont",
+      "image": "/images/foto-f189a39bd018b3d34642.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Acer platanoides",
+      "url": "https://www.inaturalist.org/observations/371336881"
+    },
+    "school_listed": true,
+    "upload": "image-81d967c2731b6d95d80cd52c0585ba2e47c65ebf45e65d515c6276f0663b49be"
+  },
+  "Acer pseudoplatanus": {
+    "de": "Berg-Ahorn",
+    "family": "Sapindaceae",
+    "id": "acer-pseudoplatanus",
+    "photo": {
+      "credit": "Ellyne Geurts",
+      "image": "/images/foto-be47cdc201dbcf241e1b.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Acer pseudoplatanus",
+      "url": "https://www.inaturalist.org/observations/115701496"
+    },
+    "school_listed": true,
+    "upload": "image-810ee8f5aeb3da9ae251f18b292830e37c5a79bc96f3aef3a463b9572b52569c"
+  },
+  "Aconitum": {
+    "de": "Eisenhut",
+    "family": "Ranunculaceae",
+    "id": "aconitum",
+    "photo": {
+      "credit": "Aaron Carlson",
+      "image": "/images/foto-628276871b0f6011b0f7.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Aconitum noveboracense",
+      "url": "http://www.inaturalist.org/observations/557090"
+    },
+    "school_listed": true,
+    "upload": "image-7b489db1ddc596c758760426d1158cebe6485d3ac7e9d22c7db823ca8c8c8f5d"
+  },
+  "Aegopodium podagraria": {
+    "de": "Gewöhnlicher Giersch",
+    "family": "Apiaceae",
+    "id": "aegopodium-podagraria",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-8f6dabfa57a2c97e3365.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Aegopodium podagraria",
+      "url": "https://www.inaturalist.org/observations/220068288"
+    },
+    "school_listed": true,
+    "upload": "image-29ac476d484106aa4aa8abe120d306702d0d7b0e29bcdb272754408a80b92223"
+  },
+  "Ajuga reptans": {
+    "de": "Kriechender Günsel",
+    "family": "Lamiaceae",
+    "id": "ajuga-reptans",
+    "photo": {
+      "credit": "Dr. Nasser Halaweh",
+      "image": "/images/foto-ee6d29cf4fc2ec03b1b8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ajuga reptans",
+      "url": "https://www.inaturalist.org/photos/28863996"
+    },
+    "school_listed": true,
+    "upload": "image-bc51458ee08f0dd1244d6ec2e5314d2d5d48afac0908b5645cbd14ed26cae082"
+  },
+  "Alcea rosea": {
+    "de": "Malve, Stockrose- Garten",
+    "family": "Malvaceae",
+    "id": "alcea-rosea",
+    "photo": {
+      "credit": "Patrick Le Mao",
+      "image": "/images/foto-7fcde4ac77a1f81d4b3b.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Alcea rosea",
+      "url": "https://www.inaturalist.org/observations/224441797"
+    },
+    "school_listed": true,
+    "upload": "image-48f0abb244a690644e9d549b1ecf12dd7a5cb0e7908f773267811467295867bf"
+  },
+  "Alchemilla alpina": {
+    "de": "Alpenfrauenmantel",
+    "family": "Rosaceae",
+    "id": "alchemilla-alpina",
+    "photo": {
+      "credit": "Brian Gratwicke",
+      "image": "/images/foto-ccc055354134c16d2f31.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Alchemilla alpina",
+      "url": "https://www.inaturalist.org/photos/437205"
+    },
+    "school_listed": true,
+    "upload": "image-13de67ef68284918af98608988f2b9232f100263e718a415b1d1ccdb0cee37a8"
+  },
+  "Alchemilla vulgaris": {
+    "de": "Gemeiner Frauenmantel",
+    "family": "Rosaceae",
+    "id": "alchemilla-vulgaris",
+    "photo": {
+      "credit": "Ansgar Koreng",
+      "image": "/images/foto-3270180b6205065b3f3e.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "platform": "Wikimedia Commons",
+      "taxon": "Alchemilla vulgaris",
+      "url": "https://commons.wikimedia.org/wiki/File:Alchemilla_vulgaris_with_raindrops.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-1b7664f98f0189bd5a610ae1b2955e6e57f3f8f6096d347e9052a3fc58845a5a"
+  },
+  "Alliaria petiolata": {
+    "de": "Knoblauchsrauke",
+    "family": "Brassicaceae",
+    "id": "alliaria-petiolata",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-f4a3f33d7555b31df2dc.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Alliaria petiolata",
+      "url": "https://www.inaturalist.org/observations/44796711"
+    },
+    "school_listed": true,
+    "upload": "image-e6a8516cc45820b0916dfbcf65c7dc114f01f049e2cc79c3ebf79383fa337a47"
+  },
+  "Allium schoenoprasum": {
+    "de": "Schnittlauch",
+    "family": "Amaryllidaceae",
+    "id": "allium-schoenoprasum",
+    "photo": {
+      "credit": "Quinten Wiegersma",
+      "image": "/images/foto-a5d74fb29465f06986d7.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Allium schoenoprasum",
+      "url": "https://www.inaturalist.org/observations/372142486"
+    },
+    "school_listed": true,
+    "upload": "image-ae0374e648e4c5f6c810c5ba7ed3587391766471034f5f2c2b3752b7eca95d60"
+  },
+  "Allium ursinum": {
+    "de": "Bärlauch",
+    "family": "Amaryllidaceae",
+    "id": "allium-ursinum",
+    "photo": {
+      "credit": "Ulrika",
+      "image": "/images/foto-efe9c23fecf919ab6919.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Allium ursinum",
+      "url": "https://www.inaturalist.org/photos/10674"
+    },
+    "school_listed": true,
+    "upload": "image-79fbb927d65093436e615ccca7a5bdf0cf864bc1749f01305bf2afcb524c4bb9"
+  },
+  "Althaea officinalis": {
+    "de": "Eibisch",
+    "family": "Malvaceae",
+    "id": "althaea-officinalis",
+    "photo": {
+      "credit": "Conrad Altmann",
+      "image": "/images/foto-521b731d6d36a0ecb57f.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Althaea officinalis",
+      "url": "https://www.inaturalist.org/observations/15014128"
+    },
+    "school_listed": true,
+    "upload": "image-53b8eb7aa1fddfb61379b05ccf638dc6165bfe9022a8dee9e0b00ffa2a3d6ab7"
+  },
+  "Amaranthus retroflexus": {
+    "de": "Zurückgekrümmter Fuchsschwanz",
+    "family": "Amaranthaceae",
+    "id": "amaranthus-retroflexus",
+    "photo": {
+      "credit": "Elizabete Marchante",
+      "image": "/images/foto-4e6b24dbfbdba7384754.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Amaranthus retroflexus",
+      "url": "https://www.inaturalist.org/observations/407557137"
+    },
+    "school_listed": true,
+    "upload": "image-ad1b9408436045c9aeb4e5c09dd04a3401fee4d14cde4bf0b75df0ee41f21af6"
+  },
+  "Amelanchier ovalis": {
+    "de": "Felsenbirne",
+    "family": "Rosaceae",
+    "id": "amelanchier-ovalis",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-28b0e7cd5931e9943dfa.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Amelanchier ovalis",
+      "url": "https://www.inaturalist.org/observations/46965608"
+    },
+    "school_listed": true,
+    "upload": "image-0a7ec6f19ebad32df598623ef863e889cb145758feca1f07aa05cc14373fc98d"
+  },
+  "Angelica archangelica": {
+    "de": "Echte Engelwurz",
+    "family": "Apiaceae",
+    "id": "angelica-archangelica",
+    "photo": {
+      "credit": "Jacek Pietruszewski",
+      "image": "/images/foto-6d1c7d6785cc246f4f42.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Angelica archangelica",
+      "url": "https://www.inaturalist.org/observations/48454213"
+    },
+    "school_listed": true,
+    "upload": "image-bb53af093f77eb4d26504cadf238873d2949e040e11a794374dc8eaa338dabad"
+  },
+  "Angelica sylvestris": {
+    "de": "Wald-Engelwurz",
+    "family": "Apiaceae",
+    "id": "angelica-sylvestris",
+    "photo": {
+      "credit": "carnifex",
+      "image": "/images/foto-a4db36146e93fcfe7945.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Angelica sylvestris",
+      "url": "https://www.inaturalist.org/observations/130155199"
+    },
+    "school_listed": true,
+    "upload": "image-acc3eafe477530d173b85d30e2c31bd220e3896979d284c99eb46fbc2665d057"
+  },
+  "Anthriscus sylvestris": {
+    "de": "Wiesen-Kerbel",
+    "family": "Apiaceae",
+    "id": "anthriscus-sylvestris",
+    "photo": {
+      "credit": "mnt99york",
+      "image": "/images/foto-f1878657f0b08953045e.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Anthriscus sylvestris",
+      "url": "https://www.inaturalist.org/observations/163457189"
+    },
+    "school_listed": true,
+    "upload": "image-022c7d802a733e5e4c7b75ce9eb3199ad66d705170cc5f2d7b3cbbcc1cdbfecc"
+  },
+  "Arctium lappa": {
+    "de": "Grosse Klette",
+    "family": null,
+    "id": "arctium-lappa",
+    "photo": {
+      "credit": "Navin Sasikumar",
+      "image": "/images/foto-325f8b9b32736b2733ae.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Arctium lappa",
+      "url": "https://www.inaturalist.org/observations/13755880"
+    },
+    "upload": "image-98fc7396caf822c527f748dcc174843bef0130760f7aef407f0160c6bcf43e6d"
+  },
+  "Arctostaphylos uva-ursi": {
+    "de": "Bärentraube",
+    "family": "Ericaceae",
+    "id": "arctostaphylos-uva-ursi",
+    "photo": {
+      "credit": "christine123",
+      "image": "/images/foto-b90f88cdd8d307a94e07.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Arctostaphylos uva-ursi",
+      "url": "https://www.inaturalist.org/observations/6076828"
+    },
+    "school_listed": true,
+    "upload": "image-27a989f09bf0412ff72a5bf4dbffb0b1355c82d49e35329c3a3d6e9e91399344"
+  },
+  "Armoracia rusticana": {
+    "de": "Meerrettich",
+    "family": null,
+    "id": "armoracia-rusticana",
+    "photo": {
+      "credit": "Johan Adler",
+      "image": "/images/foto-fbcbde24babff97c8699.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Armoracia rusticana",
+      "url": "https://www.inaturalist.org/observations/287899999"
+    },
+    "upload": "image-b0b1d20683305ab7b58e86a94e07104a581f2e2c73587e22a6d2de7b965e61c8"
+  },
+  "Arnica montana": {
+    "de": "Arnika",
+    "family": "Asteraceae",
+    "id": "arnica-montana",
+    "photo": {
+      "credit": "Martin Johansson",
+      "image": "/images/foto-78206a1bda2f75919a20.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Arnica montana",
+      "url": "https://www.inaturalist.org/observations/84195180"
+    },
+    "school_listed": true,
+    "upload": "image-5be2582f529100632eaa6eea5d71dd257e8ee09ad497b505cf128a7f3603b1cf"
+  },
+  "Aronia melanocarpa": {
+    "de": "Aronia",
+    "family": null,
+    "id": "aronia-melanocarpa",
+    "photo": {
+      "credit": "T. Hammer",
+      "image": "/images/foto-814cdbc572735c671a42.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Aronia melanocarpa",
+      "url": "https://www.inaturalist.org/observations/36899305"
+    },
+    "upload": "image-f6926e3ffe7233632e5bf58c9cb8527911c163cfc25c6ad785bc81b8ceb91743"
+  },
+  "Artemisia absinthium": {
+    "de": "Wermut",
+    "family": "Asteraceae",
+    "id": "artemisia-absinthium",
+    "photo": {
+      "credit": "Flora_DUMO",
+      "image": "/images/foto-ed187824a132d759af6e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Artemisia absinthium",
+      "url": "https://www.inaturalist.org/photos/323796606"
+    },
+    "school_listed": true,
+    "upload": "image-70bb7a354385e9af9ad97dddd9548747fe5dd309b44d10392d9f40e3050b7228"
+  },
+  "Artemisia vulgaris": {
+    "de": "Gewöhnlicher Beifuss",
+    "family": "Asteraceae",
+    "id": "artemisia-vulgaris",
+    "photo": {
+      "credit": "Alexis Tinker-Tsavalas",
+      "image": "/images/foto-aa79a4780c2358206bc2.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Artemisia vulgaris",
+      "url": "https://www.inaturalist.org/observations/63753145"
+    },
+    "school_listed": true,
+    "upload": "image-799c2ddd04722dec8c84decfb9cc8b9242057492c63270932eab8e479f506c31"
+  },
+  "Arum": {
+    "de": "Aronstab",
+    "family": "Araceae",
+    "id": "arum",
+    "photo": {
+      "credit": "Aleksei Baushev",
+      "image": "/images/foto-5e312bf209851ad215a8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Arum orientale",
+      "url": "https://www.inaturalist.org/observations/162615898"
+    },
+    "school_listed": true,
+    "upload": "image-7b9615e6f8488f41425070aeef029637de6553d68c1cc7f59432f3efff297145"
+  },
+  "Arum maculatum": {
+    "de": "Aronstab",
+    "family": null,
+    "id": "arum-maculatum",
+    "photo": {
+      "credit": "Dano Mariwan",
+      "image": "/images/foto-5c724188ef2edde1aabb.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Arum maculatum",
+      "url": "https://www.inaturalist.org/observations/352298067"
+    },
+    "upload": "image-1fcfa72f64cec4dfdc0d7cbed2468445d803073e826ca16ad2e3eba32d30d505"
+  },
+  "Atriplex hortensis": {
+    "de": "Gartenmelde",
+    "family": "Chenopodiaceae",
+    "id": "atriplex-hortensis",
+    "photo": {
+      "credit": "Anastasia_Surkova",
+      "image": "/images/foto-918ea3625009ce11c748.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Atriplex hortensis",
+      "url": "https://www.inaturalist.org/observations/162999767"
+    },
+    "school_listed": true,
+    "upload": "image-c6e1eb41de9c309c6d9bfdcee49326f6ad894ffc70c6b3442f24cd7936ac7660"
+  },
+  "Atropa belladonna": {
+    "de": "Tollkirsche",
+    "family": "Solanaceae",
+    "id": "atropa-belladonna",
+    "photo": {
+      "credit": "Daniel Cahen",
+      "image": "/images/foto-10bcad43b8af579b2282.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Atropa bella-donna",
+      "url": "https://www.inaturalist.org/observations/91333938"
+    },
+    "school_listed": true,
+    "upload": "image-8cf9a3510c7ebda4c0645f9460c683135b70d3adfb05aa3a0cd5944ea483c478"
+  },
+  "Bellis perennis": {
+    "de": "Gänseblümchen",
+    "family": "Asteraceae",
+    "id": "bellis-perennis",
+    "photo": {
+      "credit": "m.dolores paderne sa…",
+      "image": "/images/foto-2107d1882e89267145e4.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Bellis perennis",
+      "url": "https://www.inaturalist.org/photos/515847774"
+    },
+    "school_listed": true,
+    "upload": "image-09af5b5cd0de075c0b09551840949abd403ee8bf6b56b65e695562c36082efd6"
+  },
+  "Berberis vulgaris": {
+    "de": "Berberitze",
+    "family": "Berberidaceae",
+    "id": "berberis-vulgaris",
+    "photo": {
+      "credit": "tylototriton",
+      "image": "/images/foto-8db8d116a43bddfacd4c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Berberis vulgaris",
+      "url": "https://www.inaturalist.org/observations/74170672"
+    },
+    "school_listed": true,
+    "upload": "image-e3ff589bf00fd5840dadb09c2f6a880a2d10f5c06bfc35788941a0d0b1a3a25b"
+  },
+  "Betula pendula": {
+    "de": "Hänge-Birke",
+    "family": "Betulaceae",
+    "id": "betula-pendula",
+    "photo": {
+      "credit": "Нурхайдарова Татьяна",
+      "image": "/images/foto-04a22edb69d692d5411b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Betula pendula",
+      "url": "https://www.inaturalist.org/observations/46481172"
+    },
+    "school_listed": true,
+    "upload": "image-b21edf1a2cf3e5db7cb4b7b0cf4583f37b68850cb31128f0ce94aa469897cb58"
+  },
+  "Bistorta officinalis": {
+    "de": "Schlangen-Wiesenknöterich",
+    "family": "Polygonaceae",
+    "id": "bistorta-officinalis",
+    "photo": {
+      "credit": "Manuel R Popp",
+      "image": "/images/foto-b6abda1fea5eaf726f2e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Bistorta officinalis",
+      "url": "https://www.inaturalist.org/observations/94588766"
+    },
+    "school_listed": true,
+    "upload": "image-d878924b3fc10b69e38e3dbd40f68b34590f0cb988eb16c8e9276bfa57c09ba2"
+  },
+  "Bryonia dioica": {
+    "de": "Rotbeerige Zaunrübe",
+    "family": null,
+    "id": "bryonia-dioica",
+    "photo": {
+      "credit": "H. Zell",
+      "image": "/images/foto-ec175be231cf62625b3f.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Bryonia dioica",
+      "url": "https://commons.wikimedia.org/wiki/File:Bryonia_dioica_006.JPG"
+    },
+    "upload": "image-4c6b6eb2dec4e5c0eec3726338e3ce3042ed07b6bd65b5077c603d1dd435edec"
+  },
+  "Bunium bulbocastanum": {
+    "de": "Knollen-Kümmel",
+    "family": null,
+    "id": "bunium-bulbocastanum",
+    "photo": {
+      "credit": "Philokretes",
+      "image": "/images/foto-923b5007a74172d79ae1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Bunium bulbocastanum",
+      "url": "https://www.inaturalist.org/observations/222521109"
+    },
+    "upload": "image-43c637953c389c7ff7dd46b406d5a8d598738696fc63d2f10f4e7813584847cc"
+  },
+  "Calendula officinalis": {
+    "de": "Ringelblume",
+    "family": "Asteraceae",
+    "id": "calendula-officinalis",
+    "photo": {
+      "credit": "georges3",
+      "image": "/images/foto-4f05a61d9bc490688415.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Calendula officinalis",
+      "url": "https://www.inaturalist.org/observations/192211549"
+    },
+    "school_listed": true,
+    "upload": "image-75cd1f6a5bf9efe6f3767231cceb097a51475a587c7dd7aa2a90e3d0e40fdf47"
+  },
+  "Calluna vulgaris": {
+    "de": "Heidekraut, syn. Besenheide",
+    "family": "Ericaceae",
+    "id": "calluna-vulgaris",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-ad41df0b335223d6c2ec.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Calluna vulgaris",
+      "url": "https://www.inaturalist.org/observations/332865393"
+    },
+    "school_listed": true,
+    "upload": "image-dee2f00c74eadb4cb8e5826e3633c1c64165b9e07ea6f548acbd09f8e1bdc99e"
+  },
+  "Campanula patula": {
+    "de": "Wiesenglockenblume",
+    "family": "Campanulaceae",
+    "id": "campanula-patula",
+    "photo": {
+      "credit": "Фая Баландина",
+      "image": "/images/foto-ac480d6ee615dec409f9.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Campanula patula",
+      "url": "https://www.inaturalist.org/observations/47708495"
+    },
+    "school_listed": true,
+    "upload": "image-374e71ecdcb7d2129872f621164fcd40350f8492e990d5e8e33a16be21ee95d6"
+  },
+  "Capsella bursa-pastoris": {
+    "de": "Hirtentäschel",
+    "family": "Brassicaceae",
+    "id": "capsella-bursa-pastoris",
+    "photo": {
+      "credit": "Javier Sánchez Álvarez",
+      "image": "/images/foto-652a770747a4c28f18bd.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Capsella bursa-pastoris",
+      "url": "https://www.inaturalist.org/observations/104701303"
+    },
+    "school_listed": true,
+    "upload": "image-25870a90d4d0f84b22874771ed307bc52259584fedf9c32d89c5954afb67490b"
+  },
+  "Cardamine hirsuta": {
+    "de": "Behaartes Schaumkraut",
+    "family": "Brassicaceae",
+    "id": "cardamine-hirsuta",
+    "photo": {
+      "credit": "lisemari",
+      "image": "/images/foto-759912548d6c38b95061.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cardamine hirsuta",
+      "url": "https://www.inaturalist.org/observations/68457405"
+    },
+    "school_listed": true,
+    "upload": "image-22d3bb3bfd31881f437e26679f26bb7e27984f159c39dde4a6e8c71b42018936"
+  },
+  "Cardamine pratensis": {
+    "de": "Wiesen-Schaumkraut",
+    "family": "Brassicaceae",
+    "id": "cardamine-pratensis",
+    "photo": {
+      "credit": "Holger Braun",
+      "image": "/images/foto-ce99ae50a2fc95fb3b86.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cardamine pratensis",
+      "url": "https://www.inaturalist.org/observations/154145924"
+    },
+    "school_listed": true,
+    "upload": "image-4a1fd60d029b9b1fd8e577c673b89839f9a61889c28b460c71da2830c595b074"
+  },
+  "Carduus crispus": {
+    "de": "Krause Distel",
+    "family": "Asteraceae",
+    "id": "carduus-crispus",
+    "photo": {
+      "credit": "guywallbanks",
+      "image": "/images/foto-8e758501eff3bf155d6e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Carduus crispus",
+      "url": "https://www.inaturalist.org/observations/380458934"
+    },
+    "school_listed": true,
+    "upload": "image-28251a3ff81b2ccc37603e2f2293b13109508d8fa06dddf322092ea5580f279d"
+  },
+  "Carlina acaulis": {
+    "de": "Silberdistel",
+    "family": null,
+    "id": "carlina-acaulis",
+    "photo": {
+      "credit": "Marta Kuznetsova",
+      "image": "/images/foto-6245c84dd2d873d07e06.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Carlina acaulis caulescens",
+      "url": "https://www.inaturalist.org/observations/96267833"
+    },
+    "upload": "image-f8d980c4ff4b99ca5ff5fc43c573c6df446336ed6d5f88f8483f3016ec2bb60d"
+  },
+  "Carpinus betulus": {
+    "de": "Hagebuche",
+    "family": "Betulaceae",
+    "id": "carpinus-betulus",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-0877bd2e478607071ed9.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Carpinus betulus",
+      "url": "https://www.inaturalist.org/observations/245795854"
+    },
+    "school_listed": true,
+    "upload": "image-becb9bad6b8d75ee2b6fe2d7f547492a4dc56ab232a6a5d1bf8618edfb8d971d"
+  },
+  "Carum carvi": {
+    "de": "Wiesen-Kümmel",
+    "family": "Apiaceae",
+    "id": "carum-carvi",
+    "photo": {
+      "credit": "C. Oppermann",
+      "image": "/images/foto-c8636c3ca7c3c55abadf.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Carum carvi",
+      "url": "https://www.inaturalist.org/observations/302818752"
+    },
+    "school_listed": true,
+    "upload": "image-b1508b420f3494f463468d0a66bc3a10b9d9cea88f02f95d18894d47cb3c78d0"
+  },
+  "Castanea sativa": {
+    "de": "Esskastanie",
+    "family": "Fagaceae",
+    "id": "castanea-sativa",
+    "photo": {
+      "credit": "Peter Chen 2.0",
+      "image": "/images/foto-065c73f64195a3f2166d.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Castanea sativa",
+      "url": "https://www.inaturalist.org/observations/190874946"
+    },
+    "school_listed": true,
+    "upload": "image-80bd7b6f9a0742c80f61c848964fa90c5d1187d2127d3130182e35b137ed133f"
+  },
+  "Centaurea cyanus": {
+    "de": "Kornblume",
+    "family": "Asteraceae",
+    "id": "centaurea-cyanus",
+    "photo": {
+      "credit": "Ben Mapp",
+      "image": "/images/foto-c40b34c2b0aa2cda0772.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Centaurea cyanus",
+      "url": "https://www.inaturalist.org/observations/226744878"
+    },
+    "school_listed": true,
+    "upload": "image-b468e6b124b2d536bed9c670b8d767db2e67a68af29d0948841ead27a31e882b"
+  },
+  "Centaurea jacea": {
+    "de": "Wiesenflockenblume",
+    "family": "Asteraceae",
+    "id": "centaurea-jacea",
+    "photo": {
+      "credit": "Mirko Ubović",
+      "image": "/images/foto-d58ed41a4447b9806422.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Centaurea jacea",
+      "url": "https://www.inaturalist.org/observations/326066141"
+    },
+    "school_listed": true,
+    "upload": "image-d857e28a8c4181060127fdfdf48ad83d07223079a601cb74a80572ccb82c7683"
+  },
+  "Cetraria islandica": {
+    "de": "Isländisch Moos",
+    "family": "Parmeliaceae",
+    "id": "cetraria-islandica",
+    "photo": {
+      "credit": "Annie Evankow",
+      "image": "/images/foto-5328f56333c53846ed26.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cetraria islandica",
+      "url": "https://www.inaturalist.org/observations/319328004"
+    },
+    "school_listed": true,
+    "upload": "image-eb9bc6345f8eeddbf1ff71743c947b0bf25c45fef6f69a7905a770ced17f9045"
+  },
+  "Chaenomeles japonica": {
+    "de": "Zierquitte",
+    "family": null,
+    "id": "chaenomeles-japonica",
+    "photo": {
+      "credit": "Liubov Ilminska",
+      "image": "/images/foto-22b2f9606f0057874515.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Chaenomeles japonica",
+      "url": "https://www.inaturalist.org/observations/117768997"
+    },
+    "upload": "image-c0bdbc5c19118138aea54eac8e2059c094d4b1072aba2fc74984e1b595a729b9"
+  },
+  "Chelidonium majus": {
+    "de": "Schöllkraut",
+    "family": "Papaveraceae",
+    "id": "chelidonium-majus",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-abbcc4c1ac0bea87a75e.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Chelidonium majus",
+      "url": "https://www.inaturalist.org/observations/155472651"
+    },
+    "school_listed": true,
+    "upload": "image-a1fabbc4e9a8ff2b19af77e9a484826183445beb8d7160fd201d11ecdb1624eb"
+  },
+  "Chenopodium album": {
+    "de": "Weisser Gänsefuss",
+    "family": "Amaranthaceae",
+    "id": "chenopodium-album",
+    "photo": {
+      "credit": "Antonia Bookbinder",
+      "image": "/images/foto-17d9a2029fa991381ff1.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Chenopodium album",
+      "url": "https://www.inaturalist.org/observations/13334515"
+    },
+    "school_listed": true,
+    "upload": "image-96aeeba2133b6a8425ccb6101ac3085b002c9242dedfa3f2ba6e4cde2d9c81f9"
+  },
+  "Chenopodium bonus-henricus": {
+    "de": "Guter Heinrich",
+    "family": "Amaranthaceae",
+    "id": "chenopodium-bonus-henricus",
+    "photo": {
+      "credit": "Gergely Nigg",
+      "image": "/images/foto-ef8653cbe91b67604ce1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Blitum bonus-henricus",
+      "url": "https://www.inaturalist.org/observations/224135451"
+    },
+    "school_listed": true,
+    "upload": "image-c55d13eff6b31ec3d84efd904f51dad9d1c8b5fd38b0d10e020dffbe3a864dea"
+  },
+  "Chrysosplenium alternifolium": {
+    "de": "Wechselblättriges Milzkraut",
+    "family": "Saxifragaceae",
+    "id": "chrysosplenium-alternifolium",
+    "photo": {
+      "credit": "Oleksii Vasyliuk",
+      "image": "/images/foto-7b20d65880561d25b6a7.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Chrysosplenium alternifolium",
+      "url": "https://www.inaturalist.org/observations/58899093"
+    },
+    "school_listed": true,
+    "upload": "image-01fc5907b61c7a2807cdf8efc269135eab6020a6ab8ddedfe795f1cc9b073638"
+  },
+  "Cichorium intybus": {
+    "de": "Wegwarte",
+    "family": "Asteraceae",
+    "id": "cichorium-intybus",
+    "photo": {
+      "credit": "NY State IPM Program  at Cornell University from New York, USA",
+      "image": "/images/foto-01c9cf5bae9c46011157.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Cichorium intybus",
+      "url": "https://commons.wikimedia.org/wiki/File:Cichorium_intybus_-_whole_plant,_flowers_(18834211062).jpg"
+    },
+    "school_listed": true,
+    "upload": "image-1038eaea8c6b3d38c59716beba249f1bc0db92fc0e181b718136dae1750c73b5"
+  },
+  "Cicuta virosa": {
+    "de": "Wasserschierling",
+    "family": "Apiaceae",
+    "id": "cicuta-virosa",
+    "photo": {
+      "credit": "Элеонора Анатольевна",
+      "image": "/images/foto-feef911dcff2683683a8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cicuta virosa",
+      "url": "https://www.inaturalist.org/photos/294047887"
+    },
+    "school_listed": true,
+    "upload": "image-467b257bf5a21d980d3fd9197057e987417bfd7d275aae7d60d1b8a2bc4cd2e6"
+  },
+  "Cirsium arvense": {
+    "de": "Acker-Kratzdistel",
+    "family": null,
+    "id": "cirsium-arvense",
+    "photo": {
+      "credit": "Ash David",
+      "image": "/images/foto-c30b3f50048815a30649.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Cirsium arvense",
+      "url": "https://www.inaturalist.org/observations/126375188"
+    },
+    "upload": "image-2fa28c286794cc473a08fbf8d2b37e11e89430c13b01a05858927d11b17eb4f2"
+  },
+  "Cirsium oleraceum": {
+    "de": "Kohl-Kratzdistel",
+    "family": "Asteraceae",
+    "id": "cirsium-oleraceum",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-f08cb1122229ff9c8421.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cirsium oleraceum",
+      "url": "https://www.inaturalist.org/observations/80237519"
+    },
+    "school_listed": true,
+    "upload": "image-035db91912ed42b2f10ae82c868117025f116634693d38723aa88c7b23cf4957"
+  },
+  "Cirsium vulgare": {
+    "de": "Gewöhnliche Kratzdistel",
+    "family": "Asteraceae",
+    "id": "cirsium-vulgare",
+    "photo": {
+      "credit": "Erasmo Macaya Horta",
+      "image": "/images/foto-2fca27429a55429eccaa.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cirsium vulgare",
+      "url": "https://www.inaturalist.org/observations/19241194"
+    },
+    "school_listed": true,
+    "upload": "image-e7a0358c835a21848674e5677b438eed46e073ab9e73901ef281d9bfb8d8de4f"
+  },
+  "Claytonia perfoliata": {
+    "de": "Gewöhnliches Tellerkraut",
+    "family": "Portulacaceae",
+    "id": "claytonia-perfoliata",
+    "photo": {
+      "credit": "larndesolen",
+      "image": "/images/foto-81417cf62ba449e4010b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Claytonia perfoliata",
+      "url": "https://www.inaturalist.org/observations/24818327"
+    },
+    "school_listed": true,
+    "upload": "image-d903888b60cb656db23b810d25b547524adbf4cd3f854a2cf90262f4d7d2eaec"
+  },
+  "Colchicum autumnale": {
+    "de": "Herbstzeitlose",
+    "family": "Colchicaceae",
+    "id": "colchicum-autumnale",
+    "photo": {
+      "credit": "Conrad Altmann",
+      "image": "/images/foto-01adae9902878e5d46ab.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Colchicum autumnale",
+      "url": "http://www.inaturalist.org/observations/4113968"
+    },
+    "school_listed": true,
+    "upload": "image-d39438c0e048287e22d6fbbd4f37759622aec2cb48250d03ae1a86e812e1388f"
+  },
+  "Cornus mas": {
+    "de": "Kornelkirsche",
+    "family": "Cornaceae",
+    "id": "cornus-mas",
+    "photo": {
+      "credit": "Michael Wittwer",
+      "image": "/images/foto-31f78fb79ef541345fb7.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Cornus mas",
+      "url": "https://commons.wikimedia.org/wiki/File:Cornus_mas_2020.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-c272abe38096812db90e5a4c1fd116d25ca4f02420950600e757e7c343d38026"
+  },
+  "Cornus sanguinea": {
+    "de": "Roter Hartriegel",
+    "family": null,
+    "id": "cornus-sanguinea",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-84950be6959bd7bdb4ee.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Cornus sanguinea",
+      "url": "https://www.inaturalist.org/observations/334990237"
+    },
+    "upload": "image-9b7f573afd9a78a4f853d66162928561d1ff7e7dda97e0f4483455fbd28d061a"
+  },
+  "Corylus avellana": {
+    "de": "Hasel",
+    "family": "Betulaceae",
+    "id": "corylus-avellana",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-5fe3208243921becb2d7.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Corylus avellana",
+      "url": "https://www.inaturalist.org/observations/119747827"
+    },
+    "school_listed": true,
+    "upload": "image-9fd998c9f3468f78b835c762f5082f4ad8c9e60349f9c2a3e8f68cbdeeb73dc7"
+  },
+  "Crataegus spp.": {
+    "de": "Weissdorn",
+    "family": "Rosaceae",
+    "id": "crataegus-spp",
+    "photo": {
+      "credit": "Étienne Léveillé-Bourret",
+      "image": "/images/foto-bc689f1342791d3fd071.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Crataegus jonesiae",
+      "url": "https://www.inaturalist.org/observations/121265934"
+    },
+    "school_listed": true,
+    "upload": "image-8b01cd963242f7878bd491f72c0b770072e00df6dcaaf50e3e36424dd5d448a3"
+  },
+  "Crepis biennis": {
+    "de": "Wiesenpippau",
+    "family": "Asteraceae",
+    "id": "crepis-biennis",
+    "photo": {
+      "credit": "Jonathan Hughes",
+      "image": "/images/foto-9cafa1821c798f559b47.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Crepis biennis",
+      "url": "https://www.inaturalist.org/observations/281855723"
+    },
+    "school_listed": true,
+    "upload": "image-cc23c4b33facafbeb2180b6b8257eb488b8fd1537f628dc0ef92b218bb2c480f"
+  },
+  "Daucus carota": {
+    "de": "Wilde Möhre",
+    "family": "Apiaceae",
+    "id": "daucus-carota",
+    "photo": {
+      "credit": "Marcin Dyderski",
+      "image": "/images/foto-0173b4790def373169e1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Daucus carota",
+      "url": "https://www.inaturalist.org/observations/379034740"
+    },
+    "school_listed": true,
+    "upload": "image-26676422058bb5b7f294bd5fe6c9e5964c0d4f2d4461f7267ca0fc94e2b7b182"
+  },
+  "Digitalis purpurea": {
+    "de": "Fingerhut",
+    "family": "Plantaginaceae",
+    "id": "digitalis-purpurea",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-aec95ca268cd59c2e48e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Digitalis purpurea",
+      "url": "https://www.inaturalist.org/observations/257822772"
+    },
+    "school_listed": true,
+    "upload": "image-dbdd2a1e2a54331cc6a4a011da7560e1b53556ed6786ba8f063928b9d3af0b2e"
+  },
+  "Dipsacus fullonum": {
+    "de": "Wilde Karde",
+    "family": "Caprifoliaceae",
+    "id": "dipsacus-fullonum",
+    "photo": {
+      "credit": "Nick Butcher",
+      "image": "/images/foto-2ee1b2a9561e2d2aeab3.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Dipsacus fullonum",
+      "url": "https://www.inaturalist.org/observations/333000242"
+    },
+    "school_listed": true,
+    "upload": "image-f003d113e90b40761d1a29b79606519a83684457046fd51ef0b6e1013c4b36c6"
+  },
+  "Echium vulgare": {
+    "de": "Gewöhnlicher Natternkopf",
+    "family": "Boraginaceae",
+    "id": "echium-vulgare",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-e5cf54ef8865f68cc924.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Echium vulgare",
+      "url": "https://www.inaturalist.org/observations/95914349"
+    },
+    "school_listed": true,
+    "upload": "image-90420b28009da13f11bd58111f38f934ca5b4225e2d0c91bb5b685ad63cf83da"
+  },
+  "Elymus repens": {
+    "de": "Kriechende Quecke",
+    "family": null,
+    "id": "elymus-repens",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-7cd10c32edbdc6688c6e.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Elymus repens",
+      "url": "https://www.inaturalist.org/observations/106814859"
+    },
+    "upload": "image-db10cc7443375d648cbe3e1c42ed4121526ca65b771a590e5b42763d5728fe5b"
+  },
+  "Empetrum nigrum": {
+    "de": "Krähenbeere",
+    "family": null,
+    "id": "empetrum-nigrum",
+    "photo": {
+      "credit": "Deniz Wilson",
+      "image": "/images/foto-481c1d96d1de36eff74f.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Empetrum nigrum",
+      "url": "https://www.inaturalist.org/observations/318557878"
+    },
+    "upload": "image-7118ef82496f04e9d7dc741df8111b5c03c2f951b8ab82d019b48607363f3d91"
+  },
+  "Epilobium angustifolium": {
+    "de": "Schmalblättriges Weidenröschen",
+    "family": "Onagraceae",
+    "id": "epilobium-angustifolium",
+    "photo": {
+      "credit": "christine123",
+      "image": "/images/foto-4f1074b2d2330b94fc5d.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Chamaenerion angustifolium",
+      "url": "https://www.inaturalist.org/observations/8877766"
+    },
+    "school_listed": true,
+    "upload": "image-aa0f99fd67366be55fac9a75e4a8efe2a85e545df5f386b02c7ef91fd4a0db2e"
+  },
+  "Equisetum arvense": {
+    "de": "Acker-Schachtelhalm",
+    "family": "Equisetaceae",
+    "id": "equisetum-arvense",
+    "photo": {
+      "credit": "Duarte Frade",
+      "image": "/images/foto-5032fdcdeb76d2524bc6.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Equisetum arvense",
+      "url": "https://www.inaturalist.org/observations/297710184"
+    },
+    "school_listed": true,
+    "upload": "image-07d88cda67ed5bc7e1d5bc698583fdf59e48babac97e2346af3f3c647ee4a92b"
+  },
+  "Erigeron annuus": {
+    "de": "Einjähriges Berufkraut",
+    "family": "Asteraceae",
+    "id": "erigeron-annuus",
+    "photo": {
+      "credit": "Sandy Wolkenberg",
+      "image": "/images/foto-e45079e0d49702a42262.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Erigeron annuus",
+      "url": "https://www.inaturalist.org/observations/84236264"
+    },
+    "school_listed": true,
+    "upload": "image-67f956a70f87bd9ee8e7621e50ed2c2c19c6e5ac9aedd33f487e9012b5e7b2bb"
+  },
+  "Euonymus europaeus": {
+    "de": "Pfaffenhütchen",
+    "family": "Celastraceae",
+    "id": "euonymus-europaeus",
+    "photo": {
+      "credit": "Mirko Ubović",
+      "image": "/images/foto-c70643e5bfd912c26ef3.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Euonymus europaeus",
+      "url": "https://www.inaturalist.org/observations/319540358"
+    },
+    "school_listed": true,
+    "upload": "image-3320d3ea057a86e84e71eb299d593119359b034921a21d81d12e12657349a750"
+  },
+  "Euphrasia rostkoviana": {
+    "de": "Augentrost",
+    "family": "Orobanchaceae",
+    "id": "euphrasia-rostkoviana",
+    "photo": {
+      "credit": "Thomas Krucker",
+      "image": "/images/foto-c28579ef6917d105fef4.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Euphrasia rostkoviana",
+      "url": "https://commons.wikimedia.org/wiki/File:Euphrasia_rostkoviana.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-57b8ba0f99e3c7b5bf4bc1a8105214d08afe28e5a849a99c714b5e9446682f9c"
+  },
+  "Fagopyrum esculentum": {
+    "de": "Echter Buchweizen",
+    "family": "Polygonaceae",
+    "id": "fagopyrum-esculentum",
+    "photo": {
+      "credit": "joy russell",
+      "image": "/images/foto-c3c6aaf462b6a4fdefdc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Fagopyrum esculentum",
+      "url": "https://www.inaturalist.org/photos/219631921"
+    },
+    "school_listed": true,
+    "upload": "image-89cafe1c91297947c6b72f907c00db92911f28b74c2c178a3e640750d401237a"
+  },
+  "Fagus sylvatica": {
+    "de": "Rotbuche",
+    "family": "Fagaceae",
+    "id": "fagus-sylvatica",
+    "photo": {
+      "credit": "Willow",
+      "image": "/images/foto-20aaa99428d5cad6d63c.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "platform": "Wikimedia Commons",
+      "taxon": "Fagus sylvatica",
+      "url": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_leaf_001.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-7ea420f32769112133a728c927ecf4beaaead02a3e41becbedfef73b8ebd9caf"
+  },
+  "Filipendula ulmaria": {
+    "de": "Mädesüss",
+    "family": "Rosaceae",
+    "id": "filipendula-ulmaria",
+    "photo": {
+      "credit": "Acabashi",
+      "image": "/images/foto-e7acb6ee49c092013de4.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Filipendula ulmaria",
+      "url": "https://commons.wikimedia.org/wiki/File:%27Filipendula_ulmaria%27_Meadowsweet_or_Mead_Wort_at_Shipley,_West_Sussex,_England.JPG"
+    },
+    "school_listed": true,
+    "upload": "image-97f078c5a2a2be45c070b8eebeabb2a7a45e0ace31064a642e5f0395de4928b6"
+  },
+  "Foeniculum vulgare": {
+    "de": "Wilder Fenchel",
+    "family": "Apiaceae",
+    "id": "foeniculum-vulgare",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-de014e6e04c44f24e55c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Foeniculum vulgare",
+      "url": "https://www.inaturalist.org/observations/361060883"
+    },
+    "school_listed": true,
+    "upload": "image-341db53e42c43e9f4c4b5a9dd0e2c1716a6d975f959fe4a603c494d6d3ae89f3"
+  },
+  "Fragaria vesca": {
+    "de": "Walderdbeere",
+    "family": "Rosaceae",
+    "id": "fragaria-vesca",
+    "photo": {
+      "credit": "Anonim Anonim",
+      "image": "/images/foto-8a92d3ac644f343254e5.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Fragaria vesca",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragaria_vesca_Atlas_roslin_pl_Poziomka_pospolita_6494_7005.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-439fa390a03ebdb72ebf325a43f868dade85abb93d684975919fdf3dbee7143c"
+  },
+  "Frangula alnus": {
+    "de": "Faulbaum",
+    "family": null,
+    "id": "frangula-alnus",
+    "photo": {
+      "credit": "Полина Полежанкина",
+      "image": "/images/foto-868f3f204f149236d855.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Frangula alnus",
+      "url": "https://www.inaturalist.org/observations/200901214"
+    },
+    "upload": "image-96e3c663d29d2bddda68a23834de4385d0ccd6aed1830d559b00b1f342887334"
+  },
+  "Fraxinus excelsior": {
+    "de": "Esche",
+    "family": "Oleaceae",
+    "id": "fraxinus-excelsior",
+    "photo": {
+      "credit": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.",
+      "image": "/images/foto-967ba326a04ac602ca9f.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Fraxinus excelsior",
+      "url": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior_leaves.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-6d063e65a292eaa662c05542366cceb4b534870c09b8558594270383e1c8ad9d"
+  },
+  "Fumaria officinalis": {
+    "de": "Echter Erdrauch",
+    "family": "Papaveraceae",
+    "id": "fumaria-officinalis",
+    "photo": {
+      "credit": "Thomas Koffel",
+      "image": "/images/foto-4831f4c3f329abee2a8b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Fumaria officinalis",
+      "url": "https://www.inaturalist.org/observations/116614978"
+    },
+    "school_listed": true,
+    "upload": "image-8670a684d7060a91e0b54be3e94b1ebe5d5c0f117ee7cac267f273d3d758787d"
+  },
+  "Galeopsis tetrahit": {
+    "de": "Gewöhnlicher Hohlzahn",
+    "family": "Lamiaceae",
+    "id": "galeopsis-tetrahit",
+    "photo": {
+      "credit": "Henry Miller",
+      "image": "/images/foto-eb1ba301877d71493637.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galeopsis tetrahit",
+      "url": "https://www.inaturalist.org/observations/183107669"
+    },
+    "school_listed": true,
+    "upload": "image-0965469fafbf3a0851c21a04482ce4c8be468738d55df51f0503ae2eb1088a0a"
+  },
+  "Galinsoga parviflora": {
+    "de": "Kleinblütiges Knopfkraut",
+    "family": "Asteraceae",
+    "id": "galinsoga-parviflora",
+    "photo": {
+      "credit": "Paulius Rupšas",
+      "image": "/images/foto-624e981951bfe56966f9.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galinsoga parviflora",
+      "url": "https://www.inaturalist.org/observations/412405473"
+    },
+    "school_listed": true,
+    "upload": "image-72dc0558294232f71ba7dc6a3bfcb22c0ca96a515916844e141a0764397922ec"
+  },
+  "Galium aparine": {
+    "de": "Klettenlabkraut",
+    "family": "Rubiaceae",
+    "id": "galium-aparine",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-7c2b05f7bc37a0af6987.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galium aparine",
+      "url": "https://www.inaturalist.org/observations/324788630"
+    },
+    "school_listed": true,
+    "upload": "image-7409b46abeb25f90377bd2b6f73106b08e264357cd91ffde26560fb5ce47e2cc"
+  },
+  "Galium mollugo": {
+    "de": "Wiesenlabkraut",
+    "family": "Rubiaceae",
+    "id": "galium-mollugo",
+    "photo": {
+      "credit": "Дарья Друщенко",
+      "image": "/images/foto-94a2e89f30a0235ff2dd.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galium mollugo",
+      "url": "https://www.inaturalist.org/photos/75877835"
+    },
+    "school_listed": true,
+    "upload": "image-e84f372a78f91f4061e49ea144a2168230888e295a93b912a3820c72fa4d1535"
+  },
+  "Galium odoratum": {
+    "de": "Waldmeister",
+    "family": "Rubiaceae",
+    "id": "galium-odoratum",
+    "photo": {
+      "credit": "Vladimir Atachkin",
+      "image": "/images/foto-a8c3070ce355cc4190d2.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galium odoratum",
+      "url": "https://www.inaturalist.org/observations/160134228"
+    },
+    "school_listed": true,
+    "upload": "image-c71845c753b8de3b6f756530ac383a6a99cbe9cbae1238ebde8593729b015baa"
+  },
+  "Galium verum": {
+    "de": "Echtes Labkraut",
+    "family": "Rubiaceae",
+    "id": "galium-verum",
+    "photo": {
+      "credit": "SteveM4560",
+      "image": "/images/foto-b6622feefbff939687d1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Galium verum",
+      "url": "https://www.inaturalist.org/observations/228792132"
+    },
+    "school_listed": true,
+    "upload": "image-6de8bb757d2084a7ef26ddd1df08f09c1de9fac337de26cc0db8c4539c480acb"
+  },
+  "Gentiana lutea": {
+    "de": "Gelber Enzian",
+    "family": "Gentianaceae",
+    "id": "gentiana-lutea",
+    "photo": {
+      "credit": "Slaven Kljucanin",
+      "image": "/images/foto-e34fc4742dc9f7f33102.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Gentiana lutea",
+      "url": "https://www.inaturalist.org/observations/333773758"
+    },
+    "school_listed": true,
+    "upload": "image-b50520eff0aadc22b8468a1724219c3cc9711c841333888bee9fa804b56fa9dc"
+  },
+  "Geranium pratense": {
+    "de": "Wiesen-Storchenschnabel",
+    "family": "Geraniaceae",
+    "id": "geranium-pratense",
+    "photo": {
+      "credit": "Kieran Roy Powell",
+      "image": "/images/foto-09ba696967ab6129ddcf.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Geranium pratense",
+      "url": "https://www.inaturalist.org/observations/315887959"
+    },
+    "school_listed": true,
+    "upload": "image-e3e30a82aeacd1b1b192c412e20072debcaee49e4dc182c4c705951b01ce2794"
+  },
+  "Geranium robertianum": {
+    "de": "Stinkender Storchschnabel",
+    "family": "Geraniaceae",
+    "id": "geranium-robertianum",
+    "photo": {
+      "credit": "Gilles San Martin",
+      "image": "/images/foto-7b83d0b2ee479562e191.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Geranium robertianum",
+      "url": "https://www.inaturalist.org/observations/44331994"
+    },
+    "school_listed": true,
+    "upload": "image-a87d4fab4c0f48af509c637952d37c49f963c1a2460658ab5ff8d24bffed4b0c"
+  },
+  "Geum urbanum": {
+    "de": "Nelkenwurz",
+    "family": "Rosaceae",
+    "id": "geum-urbanum",
+    "photo": {
+      "credit": "Sim Elliott",
+      "image": "/images/foto-f45add3f2438757486bf.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Geum urbanum",
+      "url": "https://www.inaturalist.org/observations/184737378"
+    },
+    "school_listed": true,
+    "upload": "image-fec2d1bf8a85e249be12406f2f33536531c1fded86b755f28c07c3e957fba8ef"
+  },
+  "Glechoma hederacea": {
+    "de": "Gewöhnliche Gundelrebe",
+    "family": "Lamiaceae",
+    "id": "glechoma-hederacea",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-1a544c0fa031e20fa841.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Glechoma hederacea",
+      "url": "https://www.inaturalist.org/observations/110263257"
+    },
+    "school_listed": true,
+    "upload": "image-c827c5ce22719fc0fed14b54d2d895d2657d915907c12a7413347c2f1cb7e5e8"
+  },
+  "Hedera helix": {
+    "de": "Efeu",
+    "family": null,
+    "id": "hedera-helix",
+    "photo": {
+      "credit": "Marianna Boi",
+      "image": "/images/foto-3a2d44425d91306d0198.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Hedera helix",
+      "url": "https://www.inaturalist.org/observations/24846027"
+    },
+    "upload": "image-2a9a782e576ca4caca6e4f21343171b7b52b297c7daf3345e62bdb0af1da0339"
+  },
+  "Helianthus tuberosus": {
+    "de": "Topinambur",
+    "family": null,
+    "id": "helianthus-tuberosus",
+    "photo": {
+      "credit": "ubuntu",
+      "image": "/images/foto-741d4526c78c24ebdd75.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Helianthus tuberosus",
+      "url": "https://www.inaturalist.org/observations/62106339"
+    },
+    "upload": "image-199739aca31d647f937761fab973d430eafa042e00c99cd4e7704a368ac6f339"
+  },
+  "Hemerocallis fulva": {
+    "de": "Gelbrote Taglilie",
+    "family": "Asphodelaceae",
+    "id": "hemerocallis-fulva",
+    "photo": {
+      "credit": "Alexis Tinker-Tsavalas",
+      "image": "/images/foto-c1ecf52f92126a01a7c5.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Hemerocallis fulva",
+      "url": "https://www.inaturalist.org/observations/14116096"
+    },
+    "school_listed": true,
+    "upload": "image-77b6593a0c00b0899a743e914325a96b54f4dc69c28cfa5da43251c3fc9faf7c"
+  },
+  "Heracleum mantegazzianum": {
+    "de": "Riesenbärenklau",
+    "family": "Apiaceae",
+    "id": "heracleum-mantegazzianum",
+    "photo": {
+      "credit": "F. Bemmerlein-Lux",
+      "image": "/images/foto-20e88a469650a17ef3c8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Heracleum mantegazzianum",
+      "url": "https://www.inaturalist.org/observations/183272313"
+    },
+    "school_listed": true,
+    "upload": "image-87e4960b375b4408753561c609ed53a18553d2a1d6d82e52e037f1bd39b02f8e"
+  },
+  "Heracleum sphondylium": {
+    "de": "Wiesen-Bärenklau",
+    "family": "Apiaceae",
+    "id": "heracleum-sphondylium",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-202892e992112e944034.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Heracleum sphondylium",
+      "url": "https://www.inaturalist.org/observations/34656496"
+    },
+    "school_listed": true,
+    "upload": "image-c05614b440347cfb6e19c10ef5688518c3ccab88290deaf523e235f2c9744d65"
+  },
+  "Hieracium pilosella": {
+    "de": "Langhaariges Habichtskraut",
+    "family": "Asteraceae",
+    "id": "hieracium-pilosella",
+    "photo": {
+      "credit": "Поляков Александр",
+      "image": "/images/foto-6ca26f8a9ea910609c11.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Pilosella officinarum",
+      "url": "https://www.inaturalist.org/observations/95941084"
+    },
+    "school_listed": true,
+    "upload": "image-502797206b24a70392399dba1485e60099dd2c0d5f44af8a3e6c747a85803672"
+  },
+  "Hippophae rhamnoides": {
+    "de": "Sanddorn",
+    "family": "Elaeagnaceae",
+    "id": "hippophae-rhamnoides",
+    "photo": {
+      "credit": "Нурхайдарова Татьяна",
+      "image": "/images/foto-e7fb5b234a908f982e4b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Hippophae rhamnoides",
+      "url": "https://www.inaturalist.org/observations/46482647"
+    },
+    "school_listed": true,
+    "upload": "image-77ed511ae9f769b1fba41b57d221d261acf419304017c3e7fbef4443fe3d7598"
+  },
+  "Hypericum perforatum": {
+    "de": "Echtes Johanniskraut",
+    "family": "Hypericaceae",
+    "id": "hypericum-perforatum",
+    "photo": {
+      "credit": "Alan Prather",
+      "image": "/images/foto-53deadbaab09524513ab.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Hypericum perforatum",
+      "url": "https://www.inaturalist.org/observations/86461024"
+    },
+    "school_listed": true,
+    "upload": "image-729dffdbb5bd87456b3d09c11cf70e3f7894a2d9176cb5f96348f668a69d52bd"
+  },
+  "Hypochaeris radicata": {
+    "de": "Ferkelkraut",
+    "family": "Asteraceae",
+    "id": "hypochaeris-radicata",
+    "photo": {
+      "credit": "Becky Dill",
+      "image": "/images/foto-178b1d34fe0a783ed054.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Hypochaeris radicata",
+      "url": "https://www.inaturalist.org/observations/78638599"
+    },
+    "school_listed": true,
+    "upload": "image-3925da8beff269ebe1db1de7fce7bfcefdbe152102b45c827f136d8c0f7b4311"
+  },
+  "Ilex aquifolium": {
+    "de": "Stechpalme",
+    "family": null,
+    "id": "ilex-aquifolium",
+    "photo": {
+      "credit": "Sarah Adamson",
+      "image": "/images/foto-8e4b720efb962f3a54ed.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Ilex aquifolium",
+      "url": "https://www.inaturalist.org/observations/359186161"
+    },
+    "upload": "image-fe7c01fe161d4a3c2ba2e7544a76e259c011ed8201402473e0a48a5203d6e5c0"
+  },
+  "Impatiens glandulifera": {
+    "de": "Drüsiges Springkraut",
+    "family": "Balsaminaceae",
+    "id": "impatiens-glandulifera",
+    "photo": {
+      "credit": "Bin Aden",
+      "image": "/images/foto-d74df335ffdfaf6d1001.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Impatiens glandulifera",
+      "url": "https://www.inaturalist.org/observations/95840463"
+    },
+    "school_listed": true,
+    "upload": "image-84b1601b9c64b3acca1c043d2d0e73b897d900b3b6c0f2936ece3aacac437e6a"
+  },
+  "Impatiens noli-tangere": {
+    "de": "Grosses Springkraut",
+    "family": "Balsaminaceae",
+    "id": "impatiens-noli-tangere",
+    "photo": {
+      "credit": "stn ktn",
+      "image": "/images/foto-4b2c54b1954b39f65260.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Impatiens noli-tangere",
+      "url": "https://www.inaturalist.org/observations/85799782"
+    },
+    "school_listed": true,
+    "upload": "image-5a6df5f8a9644bebdfa3b297bc52a1812c82c9c8e3ca269d1100c260f86943c4"
+  },
+  "Inula helenium": {
+    "de": "Alant",
+    "family": "Asteraceae",
+    "id": "inula-helenium",
+    "photo": {
+      "credit": "Елена Патерикина",
+      "image": "/images/foto-6250fa82d413fe2d6d73.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Inula helenium",
+      "url": "https://www.inaturalist.org/observations/53709571"
+    },
+    "school_listed": true,
+    "upload": "image-73ed1d158184415fc8d5ec4134ca451ea7ecc3fa81f8185f5a17c4e101b720d4"
+  },
+  "Iris germanica": {
+    "de": "Schwertlilie",
+    "family": null,
+    "id": "iris-germanica",
+    "photo": {
+      "credit": "W. Bulach",
+      "image": "/images/foto-03020aaf9983da913296.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Iris × germanica",
+      "url": "https://commons.wikimedia.org/wiki/File:00_1238_Deutsche_Schwertlilie_(Iris_%C3%97_germanica).jpg"
+    },
+    "upload": "image-3538489cf0b91915b57e15f5f832b8441e7a925af73acd7766fa0b77cd6181b8"
+  },
+  "Juniperus communis": {
+    "de": "Wacholder",
+    "family": "Cupressaceae",
+    "id": "juniperus-communis",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-7783e129b996466d43d8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Juniperus communis",
+      "url": "https://www.inaturalist.org/observations/259089618"
+    },
+    "school_listed": true,
+    "upload": "image-12d58e3ce8ab2d56b47199f49e59e4a82dc342579a3ef592b78c45480240811c"
+  },
+  "Knautia arvensis": {
+    "de": "Feldwitwenblume",
+    "family": "Caprifoliaceae",
+    "id": "knautia-arvensis",
+    "photo": {
+      "credit": "William Stephens",
+      "image": "/images/foto-416eb8b9ad82ab543878.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Knautia arvensis",
+      "url": "https://www.inaturalist.org/observations/91740725"
+    },
+    "school_listed": true,
+    "upload": "image-38a8e69d4826b72d9daf88c4d557e8bde289754da6934d5d4d174452494de7ae"
+  },
+  "Laburnum anagyroides": {
+    "de": "Gemeiner Goldregen",
+    "family": "Fabaceae",
+    "id": "laburnum-anagyroides",
+    "photo": {
+      "credit": "Line Juul Nielsen",
+      "image": "/images/foto-6084b63ed46bc6225879.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Laburnum anagyroides",
+      "url": "https://www.inaturalist.org/observations/81472817"
+    },
+    "school_listed": true,
+    "upload": "image-cc3bcfcae235cc9f74886e95c6e10e32a92a88d5baef01a25821c30454d8f3ed"
+  },
+  "Lactuca serriola": {
+    "de": "Kompasslattich",
+    "family": "Asteraceae",
+    "id": "lactuca-serriola",
+    "photo": {
+      "credit": "mfeaver",
+      "image": "/images/foto-cc37ac28abce80093347.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lactuca serriola",
+      "url": "https://www.inaturalist.org/observations/84440141"
+    },
+    "school_listed": true,
+    "upload": "image-c4d80cfe0c32b6b5935572593c9fea17144424e0819c5703691e4331f31a654c"
+  },
+  "Lamium album": {
+    "de": "Weisse Taubnessel",
+    "family": "Lamiaceae",
+    "id": "lamium-album",
+    "photo": {
+      "credit": "Christine Rampon",
+      "image": "/images/foto-d9fea4898a5e7f2b78f4.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lamium album",
+      "url": "https://www.inaturalist.org/observations/158685092"
+    },
+    "school_listed": true,
+    "upload": "image-59454e443a45a187c2f3bb7b75072820cd4c0afd43905139abfce7050c0202a4"
+  },
+  "Lamium galeobdolon": {
+    "de": "Goldnessel",
+    "family": "Lamiaceae",
+    "id": "lamium-galeobdolon",
+    "photo": {
+      "credit": "Tom Scavo",
+      "image": "/images/foto-28addba07fb84a61735e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lamium galeobdolon argentatum",
+      "url": "https://www.inaturalist.org/observations/201190269"
+    },
+    "school_listed": true,
+    "upload": "image-aa9367d9db8f0de1bc582ab080b6d6f7dde72b1710bc2e0b871e4f9c24316348"
+  },
+  "Lamium maculatum": {
+    "de": "Gefleckte Taubnessel",
+    "family": "Lamiaceae",
+    "id": "lamium-maculatum",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-fc8950c90256ef5fdd90.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lamium maculatum",
+      "url": "https://www.inaturalist.org/observations/279835294"
+    },
+    "school_listed": true,
+    "upload": "image-ddf8215ee758c5f71da425c82068b4bc057303edd418b695293a0ac885eead94"
+  },
+  "Lamium purpureum": {
+    "de": "Rote Taubnessel",
+    "family": "Lamiaceae",
+    "id": "lamium-purpureum",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-1fcf14b9d74760763a4a.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lamium purpureum",
+      "url": "https://www.inaturalist.org/observations/107216566"
+    },
+    "school_listed": true,
+    "upload": "image-bcbfed9cf935655644b98c2ed73dd8ceef2440bfdd27215bc3dc85d576be5479"
+  },
+  "Lapsana communis": {
+    "de": "Gewöhnlicher Rainkohl",
+    "family": "Asteraceae",
+    "id": "lapsana-communis",
+    "photo": {
+      "credit": "Mirko Ubović",
+      "image": "/images/foto-7c46cb4458320a8d2c22.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Lapsana communis",
+      "url": "https://www.inaturalist.org/observations/292674096"
+    },
+    "school_listed": true,
+    "upload": "image-2173ad17104aaa9304c6da152a841ee86538771008e148f320d60951ae904ffc"
+  },
+  "Lathyrus pratensis": {
+    "de": "Wiesen-Platterbse",
+    "family": "Fabaceae",
+    "id": "lathyrus-pratensis",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-a216c706b3ad584aaa82.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lathyrus pratensis",
+      "url": "https://www.inaturalist.org/observations/319168828"
+    },
+    "school_listed": true,
+    "upload": "image-78f1b24ea0d0dbc474f74b30e004dae828a1f12f0fa810f5ac08d9ddf856c73b"
+  },
+  "Lepidium campestre": {
+    "de": "Feldkresse",
+    "family": "Brassicaceae",
+    "id": "lepidium-campestre",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-d32254eb0bcd051050d4.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lepidium campestre",
+      "url": "https://www.inaturalist.org/observations/217855229"
+    },
+    "school_listed": true,
+    "upload": "image-d0b8f2742ca69f3640ee954c4b3becf7f06d8cd63cde2660ff77abdb00553555"
+  },
+  "Leucanthemum vulgare": {
+    "de": "Wiesen-Margerite",
+    "family": "Asteraceae",
+    "id": "leucanthemum-vulgare",
+    "photo": {
+      "credit": "Connie Taylor",
+      "image": "/images/foto-17fe1b53ad9c54bcd2d7.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Leucanthemum vulgare",
+      "url": "https://www.inaturalist.org/observations/7479114"
+    },
+    "school_listed": true,
+    "upload": "image-ad2c38f5a222efcdef24ffa18b95f20004a200f2437ce730bb38dee87303a1a0"
+  },
+  "Ligustrum vulgare": {
+    "de": "Liguster",
+    "family": null,
+    "id": "ligustrum-vulgare",
+    "photo": {
+      "credit": "Karim Haddad",
+      "image": "/images/foto-6a23da12b821b83dbc55.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ligustrum vulgare",
+      "url": "https://www.inaturalist.org/observations/137836359"
+    },
+    "upload": "image-7db09e882b3cb8bf6f6177deca391d472883010f3d88d0204ce75d55193803f4"
+  },
+  "Lonicera caerulea": {
+    "de": "Blaue Heckenkirsche / Maibeere",
+    "family": null,
+    "id": "lonicera-caerulea",
+    "photo": {
+      "credit": "Илья Руденко",
+      "image": "/images/foto-27646f15cf58b2d41ce6.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lonicera caerulea",
+      "url": "https://www.inaturalist.org/observations/379105006"
+    },
+    "upload": "image-795f3c5dea7dbbb97a47049a1992e1c51e21e04a8c138ac569ec897fdb4c2e76"
+  },
+  "Lonicera xylosteum": {
+    "de": "Gemeine Heckenkirsche",
+    "family": null,
+    "id": "lonicera-xylosteum",
+    "photo": {
+      "credit": "Maxim Shashkov",
+      "image": "/images/foto-540865af988af7d555e5.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lonicera xylosteum",
+      "url": "https://www.inaturalist.org/observations/51147943"
+    },
+    "upload": "image-7891310f117566c4304793e6f755f7203b8d9f29de9b61877d35fa58c0d0f21e"
+  },
+  "Lotus corniculatus": {
+    "de": "Gewöhnlicher Hornklee",
+    "family": "Fabaceae",
+    "id": "lotus-corniculatus",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-328dffafbed1c2a98397.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Lotus corniculatus",
+      "url": "https://www.inaturalist.org/observations/207373172"
+    },
+    "school_listed": true,
+    "upload": "image-5dadd7a605f90fcd8905b32a79b97ec62b8c29ded15e30372b71fed697df82a0"
+  },
+  "Lycium barbarum": {
+    "de": "Goji-Beere",
+    "family": null,
+    "id": "lycium-barbarum",
+    "photo": {
+      "credit": "SteveM4560",
+      "image": "/images/foto-5da1939955607d564344.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lycium barbarum",
+      "url": "https://www.inaturalist.org/observations/320641924"
+    },
+    "upload": "image-2c98844f8b1db6f54a4c4726cf5d2caddfc06c3c4cc727234d810001d084d83f"
+  },
+  "Lysimachia vulgaris": {
+    "de": "Gilbweiderich",
+    "family": "Primulaceae",
+    "id": "lysimachia-vulgaris",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-3e48eceedbd661aac6bc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Lysimachia vulgaris",
+      "url": "https://www.inaturalist.org/observations/255632063"
+    },
+    "school_listed": true,
+    "upload": "image-5a5633f7edaec326676a78ee80c7e701b616b19e1417b32febe836dfa5894c50"
+  },
+  "Lythrum salicaria": {
+    "de": "Blutweiderich",
+    "family": "Lythraceae",
+    "id": "lythrum-salicaria",
+    "photo": {
+      "credit": "Brian Finzel",
+      "image": "/images/foto-07fa16bb01a280566939.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Lythrum salicaria",
+      "url": "https://www.inaturalist.org/observations/145993585"
+    },
+    "school_listed": true,
+    "upload": "image-6e61634dff059ec81513aeb777b63887f31804db108b32e79c166d09c65e0c32"
+  },
+  "Malus sylvestris": {
+    "de": "Wildapfel/Holzapfel",
+    "family": null,
+    "id": "malus-sylvestris",
+    "photo": {
+      "credit": "Henry Miller",
+      "image": "/images/foto-2b20989366b204a178bf.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Malus sylvestris",
+      "url": "https://www.inaturalist.org/observations/353520529"
+    },
+    "upload": "image-4074302d61a225fee2c7ecf37bb8dc96ca6fcd40113677d82881e568aa6abd39"
+  },
+  "Mandragora officinarum": {
+    "de": "Alraune",
+    "family": null,
+    "id": "mandragora-officinarum",
+    "photo": {
+      "credit": "Grzegorz Grzejszczak",
+      "image": "/images/foto-c8e848dc612b69fc3cf0.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Mandragora officinarum",
+      "url": "https://www.inaturalist.org/observations/142443925"
+    },
+    "upload": "image-8e06be790c043f9e0ee3e1ae70758f2857888a1bcf7c5ba986a3d20baef3e4f3"
+  },
+  "Matricaria discoidea": {
+    "de": "Strahlenlose Kamille",
+    "family": "Asteraceae",
+    "id": "matricaria-discoidea",
+    "photo": {
+      "credit": "Piermario Maculan",
+      "image": "/images/foto-7aa9d2098938e740bbf1.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Matricaria discoidea",
+      "url": "https://www.inaturalist.org/observations/117010741"
+    },
+    "school_listed": true,
+    "upload": "image-eee2fe590a1360e4fefd33fbdf51d8a24c4dcb3525ece5559ed9554b321e98d2"
+  },
+  "Medicago lupulina": {
+    "de": "Hopfenklee",
+    "family": "Fabaceae",
+    "id": "medicago-lupulina",
+    "photo": {
+      "credit": "Skyler Principe",
+      "image": "/images/foto-5b2a76a0d0acda56488f.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Medicago lupulina",
+      "url": "https://www.inaturalist.org/observations/125124432"
+    },
+    "school_listed": true,
+    "upload": "image-c8fa7c75dfebd7297362598a32759be6768af688513eda9ba38550830a1a0f3c"
+  },
+  "Medicago sativa": {
+    "de": "Saatluzerne",
+    "family": "Fabaceae",
+    "id": "medicago-sativa",
+    "photo": {
+      "credit": "Brandon McCracken",
+      "image": "/images/foto-0d6cb93637f61249b462.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Medicago sativa",
+      "url": "https://www.inaturalist.org/observations/256494476"
+    },
+    "school_listed": true,
+    "upload": "image-40aa2f936da6be84a9aff7b9c58aee9e99ed4b8e526432230361e894c5b6e156"
+  },
+  "Mentha spicata": {
+    "de": "Grüne Minze",
+    "family": "Lamiaceae",
+    "id": "mentha-spicata",
+    "photo": {
+      "credit": "Jon Sullivan",
+      "image": "/images/foto-328ae1f80106e374bbe3.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Mentha spicata",
+      "url": "http://naturewatch.org.nz/observations/353017"
+    },
+    "school_listed": true,
+    "upload": "image-8f5895a7b384a79e1b55be92a0bc65e9fd498e7d37e82539c0fb84c65954f840"
+  },
+  "Mespilus germanica": {
+    "de": "Mispel",
+    "family": "Rosaceae",
+    "id": "mespilus-germanica",
+    "photo": {
+      "credit": "Lukas Zangl",
+      "image": "/images/foto-c9947ef7813efffc89f1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Crataegus germanica",
+      "url": "https://www.inaturalist.org/observations/394960778"
+    },
+    "school_listed": true,
+    "upload": "image-4fe107017de93aeb2477480fdea0d18e6d3d78055a67d1ae64641e5bcf04b6ad"
+  },
+  "Meum athamanticum": {
+    "de": "Bärwurz",
+    "family": null,
+    "id": "meum-athamanticum",
+    "photo": {
+      "credit": "Jens-Christian Svenning",
+      "image": "/images/foto-1b50b29f632b7cd5acd0.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Meum athamanticum",
+      "url": "https://www.inaturalist.org/observations/126362456"
+    },
+    "upload": "image-5fd8b2b74e4fcf4063db9e1a963c2e0737f024cc7516e6c29c8548a0e795eb5e"
+  },
+  "Morus alba": {
+    "de": "Weisse Maulbeere",
+    "family": null,
+    "id": "morus-alba",
+    "photo": {
+      "credit": "SteveM4560",
+      "image": "/images/foto-0385669b537dc1db73bc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Morus alba",
+      "url": "https://www.inaturalist.org/observations/166251133"
+    },
+    "upload": "image-fe9f91fe6797eee89fd71294c76d585111441fbf65c6f4c7e7ea4cb884e29550"
+  },
+  "Morus nigra": {
+    "de": "Schwarze Maulbeere",
+    "family": null,
+    "id": "morus-nigra",
+    "photo": {
+      "credit": "J Castillo",
+      "image": "/images/foto-70ae605f8566bdfc365b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Morus nigra",
+      "url": "https://www.inaturalist.org/observations/91518924"
+    },
+    "upload": "image-d71c3e29a387eaec0f55fe8c7db9a1a63957b4882ad5dc3896a40f55ab826c02"
+  },
+  "Mutellina adonidifolia": {
+    "de": "Alpenmutterwurz",
+    "family": "Apiaceae",
+    "id": "mutellina-adonidifolia",
+    "photo": {
+      "credit": "André Karwath aka Aka",
+      "image": "/images/foto-alpen-mutterwurz.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "platform": "Wikimedia Commons",
+      "taxon": "Ligusticum mutellina",
+      "url": "https://commons.wikimedia.org/wiki/File:Ligusticum_mutellina_(aka).jpg"
+    },
+    "school_listed": true,
+    "upload": "image-14860513dc5e8deebe84d9b73b9d3b355a6a4b5536082f0f7fc35c885a5ae64f"
+  },
+  "Mycelis muralis": {
+    "de": "Mauerlattich",
+    "family": "Asteraceae",
+    "id": "mycelis-muralis",
+    "photo": {
+      "credit": "B. Phalan",
+      "image": "/images/foto-c3b579047f8e31568b78.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Mycelis muralis",
+      "url": "https://www.inaturalist.org/observations/173058900"
+    },
+    "school_listed": true,
+    "upload": "image-1f3efefa5a9c034a681afeef5f4f6cac65add90040f7000c3391f128dd780cca"
+  },
+  "Myosotis arvensis": {
+    "de": "Ackervergissmeinnicht",
+    "family": "Boraginaceae",
+    "id": "myosotis-arvensis",
+    "photo": {
+      "credit": "Francesco Santoro",
+      "image": "/images/foto-48d232edd6b2826b3302.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Myosotis arvensis",
+      "url": "https://www.inaturalist.org/observations/332751381"
+    },
+    "school_listed": true,
+    "upload": "image-2a85a06c60a4948caef99880497692f705829c09531aefcf0c67a19ea6c6a46e"
+  },
+  "Myrrhis odorata": {
+    "de": "Süssdolde",
+    "family": null,
+    "id": "myrrhis-odorata",
+    "photo": {
+      "credit": "agujaceratops",
+      "image": "/images/foto-144c2d341daf908d9cc1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Myrrhis odorata",
+      "url": "https://www.inaturalist.org/observations/118822214"
+    },
+    "upload": "image-89ca12479737a77cee9cfda368301cdd5965f7443d94fcdb5b3d8e2582d5f116"
+  },
+  "Nasturtium officinale": {
+    "de": "Brunnenkresse",
+    "family": "Brassicaceae",
+    "id": "nasturtium-officinale",
+    "photo": {
+      "credit": "Emily Summerbell",
+      "image": "/images/foto-a643e3967f76008aa32c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Nasturtium officinale",
+      "url": "https://www.inaturalist.org/observations/49095565"
+    },
+    "school_listed": true,
+    "upload": "image-d3a17112d818d5c5cfec78b9ffd4918d102ec64c688c4ef65dcfaf729fa5b149"
+  },
+  "Oenothera biennis": {
+    "de": "Nachtkerze",
+    "family": "Onagraceae",
+    "id": "oenothera-biennis",
+    "photo": {
+      "credit": "Kim, Hyun-tae",
+      "image": "/images/foto-50f17b26a94bed77f157.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Oenothera biennis",
+      "url": "https://www.inaturalist.org/observations/30859730"
+    },
+    "school_listed": true,
+    "upload": "image-c34c73f072f6dd7eb962e260c92c0adf0c57ea600f31cae1d8c63e4808fab522"
+  },
+  "Origanum vulgare": {
+    "de": "Dost",
+    "family": "Lamiaceae",
+    "id": "origanum-vulgare",
+    "photo": {
+      "credit": "Drepanostoma",
+      "image": "/images/foto-424aadeed760b92ac6be.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Origanum vulgare",
+      "url": "https://www.inaturalist.org/observations/22361964"
+    },
+    "school_listed": true,
+    "upload": "image-db9a66e867fe6c836bce589ffcf15c3059a8a4268dfbea70f0b3c64c1af5e3b9"
+  },
+  "Oxalis acetosella": {
+    "de": "Waldsauerklee",
+    "family": "Oxalidaceae",
+    "id": "oxalis-acetosella",
+    "photo": {
+      "credit": "Melanie Apps",
+      "image": "/images/foto-eeab4429270141ff0ddb.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Oxalis acetosella",
+      "url": "https://www.inaturalist.org/observations/234837257"
+    },
+    "school_listed": true,
+    "upload": "image-c64fddb5bad5e5b4c61cec5d85b5f09d4cdbe1fa22dc6c9e3ddf2c8f750b9a99"
+  },
+  "Papaver rhoeas": {
+    "de": "Klatschmohn",
+    "family": "Papaveraceae",
+    "id": "papaver-rhoeas",
+    "photo": {
+      "credit": "Andrew Bazdyrev",
+      "image": "/images/foto-8e620ccdd1cd5e8b8ebc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Papaver rhoeas",
+      "url": "https://www.inaturalist.org/observations/48921922"
+    },
+    "school_listed": true,
+    "upload": "image-12621c7b710faacb4be2a15ba562235cb986957bdf57367d6bbf25e9b7453ca0"
+  },
+  "Paris quadrifolia": {
+    "de": "Einbeere",
+    "family": null,
+    "id": "paris-quadrifolia",
+    "photo": {
+      "credit": "Stanislav Murashkin",
+      "image": "/images/foto-706b10dc5a5b7e7704be.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Paris quadrifolia",
+      "url": "https://www.inaturalist.org/observations/357426008"
+    },
+    "upload": "image-758594c70dd6bfb639d4be74ffe8e4dae31ffcea3df0ed94c215e855767fdb82"
+  },
+  "Pastinaca sativa": {
+    "de": "Pastinake",
+    "family": null,
+    "id": "pastinaca-sativa",
+    "photo": {
+      "credit": "Llydia",
+      "image": "/images/foto-3a9b3b8455e7e0011082.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Pastinaca sativa",
+      "url": "https://www.inaturalist.org/observations/386029822"
+    },
+    "upload": "image-d39430cc5ab70265e973e29880eac39914cd4094aa1a03de6873b073d1e6dfef"
+  },
+  "Petasites hybridus": {
+    "de": "Pestwurz",
+    "family": "Asteraceae",
+    "id": "petasites-hybridus",
+    "photo": {
+      "credit": "Healthy Yards",
+      "image": "/images/foto-5ecb8365e793083ce190.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Petasites hybridus",
+      "url": "https://www.inaturalist.org/observations/72858340"
+    },
+    "school_listed": true,
+    "upload": "image-d13d3cf3822b993cbac99256bb3bb8f596faee6e116cf57c73caa6d35406b178"
+  },
+  "Peucedanum ostruthium": {
+    "de": "Meisterwurz",
+    "family": "Apiaceae",
+    "id": "peucedanum-ostruthium",
+    "photo": {
+      "credit": "Alexander Wieser",
+      "image": "/images/foto-1fa889de209bc2c74591.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Peucedanum ostruthium",
+      "url": "https://www.inaturalist.org/observations/229018283"
+    },
+    "school_listed": true,
+    "upload": "image-cdb6dab5cfd742aa62f06fe447f20e817e726dfb9bc53af8c517fee1cb2c0f34"
+  },
+  "Phragmites australis": {
+    "de": "Schilf",
+    "family": null,
+    "id": "phragmites-australis",
+    "photo": {
+      "credit": "Stanislav Murashkin",
+      "image": "/images/foto-f026e483c1595f7c7520.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Phragmites australis",
+      "url": "https://www.inaturalist.org/observations/207016317"
+    },
+    "upload": "image-b3912f444988555ea3384590497bcdb08eb02223b99a4c6682ba3e0ac80eb05e"
+  },
+  "Phyteuma betonicifolium": {
+    "de": "Betonienblättrige Rapunzel",
+    "family": "Campanulaceae",
+    "id": "phyteuma-betonicifolium",
+    "photo": {
+      "credit": "Hectonichus",
+      "image": "/images/foto-f2ae3ffe8b5a32466da1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Phyteuma betonicifolium",
+      "url": "https://commons.wikimedia.org/wiki/File:Campanulaceae_-_Phyteuma_betonicifolium.JPG"
+    },
+    "school_listed": true,
+    "upload": "image-f396a484b2949b7c34fa21058d8a949d109547c156f280c6bc2a8d4db3c6458c"
+  },
+  "Phyteuma spicatum": {
+    "de": "Ährige Rapunzel",
+    "family": "Campanulaceae",
+    "id": "phyteuma-spicatum",
+    "photo": {
+      "credit": "Klaus Wehrlin",
+      "image": "/images/foto-1c6ac972c1ce8736fc8f.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Phyteuma spicatum",
+      "url": "https://www.inaturalist.org/observations/13590946"
+    },
+    "school_listed": true,
+    "upload": "image-08ae8db5c627e301cd452c78a2a54046bd3e1b7bb24b797c98d2dbc4880f388d"
+  },
+  "Picea abies": {
+    "de": "Fichte",
+    "family": "Pinaceae",
+    "id": "picea-abies",
+    "photo": {
+      "credit": "Jens Ullenius",
+      "image": "/images/foto-f5075ad79a71b4518bd9.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Picea abies",
+      "url": "https://www.inaturalist.org/observations/45572827"
+    },
+    "school_listed": true,
+    "upload": "image-c8a0520367b2018bcfe250403ea06e44d371287371d06c05f6123a9b9bb3c4b5"
+  },
+  "Pimpinella major": {
+    "de": "Grosse Bibernelle",
+    "family": "Apiaceae",
+    "id": "pimpinella-major",
+    "photo": {
+      "credit": "Tournasol7",
+      "image": "/images/foto-57ab748d0fa13385cb4c.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Pimpinella major",
+      "url": "https://commons.wikimedia.org/wiki/File:Pimpinella_major_at_Lac_Benit_(1).jpg"
+    },
+    "school_listed": true,
+    "upload": "image-e83e66faaa45bca66ee84ca41e70b71da5a364528eb66b6934d5216834125b59"
+  },
+  "Pimpinella saxifraga": {
+    "de": "Bibernelle",
+    "family": "Apiaceae",
+    "id": "pimpinella-saxifraga",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-274bbecea2d544bf8643.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Pimpinella saxifraga saxifraga",
+      "url": "https://www.inaturalist.org/observations/53212998"
+    },
+    "school_listed": true,
+    "upload": "image-7df57d087dc646a682d2c6f0795e1c2154acd04bbc2cdf1049249750b52b5850"
+  },
+  "Pinus sylvestris": {
+    "de": "Wald-Föhre",
+    "family": "Pinaceae",
+    "id": "pinus-sylvestris",
+    "photo": {
+      "credit": "Plogi",
+      "image": "/images/foto-6bef705fb5e82e19f0c6.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Pinus sylvestris",
+      "url": "https://commons.wikimedia.org/wiki/File:Sosna_zwyczajna_-_ig%C5%82y.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-d53e8a37dc4e550cbe251b013eca4d9e0b5303f5b91ed0b6e8b6bc5422c938e0"
+  },
+  "Plantago lanceolata": {
+    "de": "Spitzwegerich",
+    "family": "Plantaginaceae",
+    "id": "plantago-lanceolata",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-b1b1c7ea6cd27cb617c1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Plantago lanceolata",
+      "url": "https://www.inaturalist.org/observations/333487007"
+    },
+    "school_listed": true,
+    "upload": "image-0b46a487c26f19f844835af6effc9ee1a94d8ec8f2b08d3fc862816ac06c0d66"
+  },
+  "Plantago major": {
+    "de": "Breitwegerich",
+    "family": "Plantaginaceae",
+    "id": "plantago-major",
+    "photo": {
+      "credit": "Elliot Greiner",
+      "image": "/images/foto-2ea2bcb05106e000ce88.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Plantago major",
+      "url": "https://www.inaturalist.org/observations/66970871"
+    },
+    "school_listed": true,
+    "upload": "image-3a20fe8f2cfdab0c7e95108274ee7a96b25487bb48898c651c698e452e0952a6"
+  },
+  "Polygonum aviculare": {
+    "de": "Vogelknöterich",
+    "family": "Polygonaceae",
+    "id": "polygonum-aviculare",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-6e15a018a18e64227536.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Polygonum aviculare",
+      "url": "https://www.inaturalist.org/observations/220658922"
+    },
+    "school_listed": true,
+    "upload": "image-b42251b39b5b5d980954f703cb8f90fed90a32144bfe6ed466c0392c6668f115"
+  },
+  "Polypodium vulgare": {
+    "de": "Engelsüss",
+    "family": null,
+    "id": "polypodium-vulgare",
+    "photo": {
+      "credit": "Oleksii Vasyliuk",
+      "image": "/images/foto-d6e589669cc947ed047b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Polypodium vulgare",
+      "url": "https://www.inaturalist.org/observations/59204805"
+    },
+    "upload": "image-4f4465f4c3ab22af3fb65ed55bb5d8c856b42800b1bd198028537916f55244cf"
+  },
+  "Portulaca oleracea": {
+    "de": "Europäischer Portulak",
+    "family": "Portulacaceae",
+    "id": "portulaca-oleracea",
+    "photo": {
+      "credit": "Michele Jones",
+      "image": "/images/foto-3ba56264cac277267af3.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Portulaca oleracea",
+      "url": "https://www.inaturalist.org/observations/32352393"
+    },
+    "school_listed": true,
+    "upload": "image-cc971a257a208aa0e930ff37cb052b21bf4a3f70a7c6a3bacb0296c1482e765a"
+  },
+  "Potentilla anserina": {
+    "de": "Gänsefingerkraut",
+    "family": "Rosaceae",
+    "id": "potentilla-anserina",
+    "photo": {
+      "credit": "Mary Krieger",
+      "image": "/images/foto-9a5881eb66e5cfc34f97.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Argentina anserina",
+      "url": "https://www.inaturalist.org/observations/7566347"
+    },
+    "school_listed": true,
+    "upload": "image-813e7a5e66ce1af81e56311233df566acba7d02a50e5488796c52af89ab6d70c"
+  },
+  "Potentilla reptans": {
+    "de": "Kriechendes Fingerkraut",
+    "family": "Rosaceae",
+    "id": "potentilla-reptans",
+    "photo": {
+      "credit": "Татьяна Максимова",
+      "image": "/images/foto-56375284ea421cc80ccd.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Potentilla reptans",
+      "url": "https://www.inaturalist.org/observations/268717267"
+    },
+    "school_listed": true,
+    "upload": "image-11e5f67640d7025ba33cfcc54ea5b393580e9d35e5e084a4f4f4043f1ca25244"
+  },
+  "Primula veris": {
+    "de": "Schlüsselblume",
+    "family": "Primulaceae",
+    "id": "primula-veris",
+    "photo": {
+      "credit": "Mirko Ubović",
+      "image": "/images/foto-6176a8d9762297c69057.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Primula veris columnae",
+      "url": "https://www.inaturalist.org/observations/270238276"
+    },
+    "school_listed": true,
+    "upload": "image-5518592e1ff552151331e9f9128c675a36c88b68b163ed769d2170708be1a4d5"
+  },
+  "Prunella vulgaris": {
+    "de": "Kleine Braunelle",
+    "family": "Lamiaceae",
+    "id": "prunella-vulgaris",
+    "photo": {
+      "credit": "Millie Basden",
+      "image": "/images/foto-afe3fa82ad38bf8e283d.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Prunella vulgaris",
+      "url": "https://www.inaturalist.org/observations/276985381"
+    },
+    "school_listed": true,
+    "upload": "image-4fa726c5026a762ee9bf2c7b9eb2f0fb6f1d1fbfc9ac14c88f23a6b56f49362e"
+  },
+  "Prunus avium": {
+    "de": "Wildkirsche",
+    "family": null,
+    "id": "prunus-avium",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-acf91323d3a4e84ebee8.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Prunus avium",
+      "url": "https://www.inaturalist.org/observations/78388123"
+    },
+    "upload": "image-45214c57500e0f0dba208cae41b87923ead487fa626a75ec2dea9c972e667ea2"
+  },
+  "Prunus cerasifera": {
+    "de": "Wildpflaume",
+    "family": null,
+    "id": "prunus-cerasifera",
+    "photo": {
+      "credit": "Murielle Desrois",
+      "image": "/images/foto-3bc5041dcf7dbc5bfbf4.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Prunus cerasifera",
+      "url": "https://www.inaturalist.org/observations/170888123"
+    },
+    "upload": "image-09deb9d4ac7c9e71d13aad519912832a409e84c85bc35aabcf1232f7ff462e2d"
+  },
+  "Prunus laurocerasus": {
+    "de": "Kirschlorbeer",
+    "family": null,
+    "id": "prunus-laurocerasus",
+    "photo": {
+      "credit": "Martin Kalfatovic",
+      "image": "/images/foto-62d1b5f800e133376249.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Prunus laurocerasus",
+      "url": "https://www.inaturalist.org/observations/121645728"
+    },
+    "upload": "image-4ac5bc07cce57bc33801f7418ed9bd787657b72c594f123f9a3f811f0c8799ae"
+  },
+  "Prunus spinosa": {
+    "de": "Schlehe/Schwarzdorn",
+    "family": "Rosaceae",
+    "id": "prunus-spinosa",
+    "photo": {
+      "credit": "David",
+      "image": "/images/foto-63e6391c1422083949f5.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Prunus spinosa",
+      "url": "https://www.inaturalist.org/observations/43035579"
+    },
+    "school_listed": true,
+    "upload": "image-d5249cbd5288eb0d47dedafcfe8132b766470a06d9064da7aad7eb10f19c737c"
+  },
+  "Pulmonaria officinalis": {
+    "de": "Geflecktes Lungenkraut",
+    "family": "Boraginaceae",
+    "id": "pulmonaria-officinalis",
+    "photo": {
+      "credit": "aga_l_",
+      "image": "/images/foto-0f7fd84ca9aa7f3ed1e8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Pulmonaria officinalis",
+      "url": "https://www.inaturalist.org/observations/143561926"
+    },
+    "school_listed": true,
+    "upload": "image-6835b10bb4c6120aa45e6c6850d5876239cb391992c4d5ad481da0bf1d6beccd"
+  },
+  "Pyracantha coccinea": {
+    "de": "Feuerdorn",
+    "family": null,
+    "id": "pyracantha-coccinea",
+    "photo": {
+      "credit": "David Dyck",
+      "image": "/images/foto-4043fd6812980e4e78c9.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Pyracantha coccinea",
+      "url": "https://www.inaturalist.org/observations/110458684"
+    },
+    "upload": "image-b65d2d7689261f4b6aa8f0fd1f7dce7e6c02d8f15881375ff53a9ab4c3eab162"
+  },
+  "Quercus robur": {
+    "de": "Stieleiche",
+    "family": "Fagaceae",
+    "id": "quercus-robur",
+    "photo": {
+      "credit": "Nico",
+      "image": "/images/foto-d0ebe4375faf78c2615c.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Quercus robur",
+      "url": "https://www.inaturalist.org/observations/127718410"
+    },
+    "school_listed": true,
+    "upload": "image-f378f256208c7808673cd2a784204bc930e59d5f2ae97e04845212a8f3b447c1"
+  },
+  "Ranunculus ficaria": {
+    "de": "Gewöhnliches Scharbockskraut",
+    "family": "Ranunculaceae",
+    "id": "ranunculus-ficaria",
+    "photo": {
+      "credit": "Daniel Cahen",
+      "image": "/images/foto-d520750f5b46d5ec8376.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ficaria verna fertilis",
+      "url": "https://www.inaturalist.org/observations/71236811"
+    },
+    "school_listed": true,
+    "upload": "image-21a8b57b78970a7d1eb5efa2b47eb507ea709993e8628f6cae277a17f5d60363"
+  },
+  "Ranunculus repens": {
+    "de": "Kriechender Hahnenfuss",
+    "family": "Ranunculaceae",
+    "id": "ranunculus-repens",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-37d7788b0a154508fae4.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ranunculus repens",
+      "url": "https://www.inaturalist.org/observations/166524074"
+    },
+    "school_listed": true,
+    "upload": "image-0b5356164c003c857936d9c844feea7480d1af9a1485e62c0787198f8db0db39"
+  },
+  "Raphanus raphanistrum": {
+    "de": "Ackerhederich",
+    "family": "Brassicaceae",
+    "id": "raphanus-raphanistrum",
+    "photo": {
+      "credit": "Franco Folini",
+      "image": "/images/foto-5800c0bb8316163c0ba1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Raphanus raphanistrum",
+      "url": "http://www.inaturalist.org/observations/52816"
+    },
+    "school_listed": true,
+    "upload": "image-1f5e5abb77a3385766190801d51836b7e1edaee092c336f006b8b6f3bfa1cbcb"
+  },
+  "Rhamnus cathartica": {
+    "de": "Kreuzdorn",
+    "family": null,
+    "id": "rhamnus-cathartica",
+    "photo": {
+      "credit": "miquelon",
+      "image": "/images/foto-5c5eff5ce90d8bfe8ff5.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rhamnus cathartica",
+      "url": "https://www.inaturalist.org/observations/60431796"
+    },
+    "upload": "image-7fa1ade6957e55bb2517f09b65e1ec91af58287958b5ea62bec98d7e6f8050f8"
+  },
+  "Ribes nigrum": {
+    "de": "Schwarze Johannisbeere",
+    "family": null,
+    "id": "ribes-nigrum",
+    "photo": {
+      "credit": "Tyler Hacking",
+      "image": "/images/foto-2d01a12bbecc2f60f1ca.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ribes nigrum",
+      "url": "https://www.inaturalist.org/observations/164902718"
+    },
+    "upload": "image-a5f5ed7e27862f126441e6ea824b6e06ed9ab6ab4c84324e6d0e37c5d7312165"
+  },
+  "Ribes rubrum": {
+    "de": "Rote Johannisbeere",
+    "family": null,
+    "id": "ribes-rubrum",
+    "photo": {
+      "credit": "Jason Grant",
+      "image": "/images/foto-17bde80f8af9ac56d460.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ribes rubrum",
+      "url": "https://www.inaturalist.org/observations/114315387"
+    },
+    "upload": "image-908985f2e84c5bacc8bfb8be1338bd16f645d33aa81c5c8e11280139351e6ea1"
+  },
+  "Ribes uva-crispa": {
+    "de": "Stachelbeere",
+    "family": null,
+    "id": "ribes-uva-crispa",
+    "photo": {
+      "credit": "Sarah Faulwetter",
+      "image": "/images/foto-c2edcb1c0eadfcf4562b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Ribes uva-crispa",
+      "url": "https://www.inaturalist.org/observations/126995521"
+    },
+    "upload": "image-f49c7817c11d5486d52426752e9d1950340cdfe12a6034849248969c3d35521e"
+  },
+  "Rosa canina": {
+    "de": "Wildrose / Hagebutte",
+    "family": "Rosaceae",
+    "id": "rosa-canina",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-71bf6c65c234212f1ebc.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Rosa canina",
+      "url": "https://www.inaturalist.org/observations/214376724"
+    },
+    "school_listed": true,
+    "upload": "image-fab2788e933887736d5953a51ad5ee56d7eec828f8af625d7f0b3aa840b62967"
+  },
+  "Rosa corymbifera": {
+    "de": "Heckenrose",
+    "family": "Rosaceae",
+    "id": "rosa-corymbifera",
+    "photo": {
+      "credit": "Shiqi Zhou",
+      "image": "/images/foto-3348a413f4dec37ea7d4.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rosa corymbifera",
+      "url": "https://www.inaturalist.org/observations/137971409"
+    },
+    "school_listed": true,
+    "upload": "image-c3737f99cca20e658998f75a54f4aff6b2d47436a766198b53d0f41f58f856a1"
+  },
+  "Rosmarinus officinalis": {
+    "de": "Rosmarin",
+    "family": "Lamiaceae",
+    "id": "rosmarinus-officinalis",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-e81aa64ad562c97db816.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Salvia rosmarinus",
+      "url": "https://www.inaturalist.org/observations/414824131"
+    },
+    "school_listed": true,
+    "upload": "image-5b3713fa0642dfef5ea468fd2c112400f62674c64d742affc381c90d4d4b1a37"
+  },
+  "Rubus armeniacus": {
+    "de": "Armenische Brombeere",
+    "family": null,
+    "id": "rubus-armeniacus",
+    "photo": {
+      "credit": "Sam Kieschnick",
+      "image": "/images/foto-7e6fa721441dbe28b3c3.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rubus armeniacus",
+      "url": "https://www.inaturalist.org/observations/68781335"
+    },
+    "upload": "image-394fd699466c4a3e5510c64fc9a3ede6cf78f20d4668f4e835c4a54cbef97b29"
+  },
+  "Rubus fruticosus": {
+    "de": "Brombeere",
+    "family": "Rosaceae",
+    "id": "rubus-fruticosus",
+    "photo": {
+      "credit": "Stephen James McWilliam",
+      "image": "/images/foto-8688d39f26878906b0ba.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Rubus fruticosus",
+      "url": "https://www.inaturalist.org/observations/127398653"
+    },
+    "school_listed": true,
+    "upload": "image-1ddfd92c271c7fc613bfbffdd4794b9e66a1603a1337135338d35f80a2ed2cd6"
+  },
+  "Rubus idaeus": {
+    "de": "Himbeere",
+    "family": "Rosaceae",
+    "id": "rubus-idaeus",
+    "photo": {
+      "credit": "Senna Bryce Robeson",
+      "image": "/images/foto-06863626c105731646cd.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rubus idaeus strigosus",
+      "url": "https://www.inaturalist.org/observations/297202058"
+    },
+    "school_listed": true,
+    "upload": "image-d5e2dd90a47104787f69d4fec207af73c501d544aec1a2ac1987c25f87d214f2"
+  },
+  "Rumex acetosa": {
+    "de": "Sauer-Ampfer",
+    "family": "Polygonaceae",
+    "id": "rumex-acetosa",
+    "photo": {
+      "credit": "Elias",
+      "image": "/images/foto-f85370b2514dcaf611ea.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rumex acetosa",
+      "url": "https://www.inaturalist.org/observations/112836551"
+    },
+    "school_listed": true,
+    "upload": "image-28508c5cb58270fbaf9df78672044263b03af43b205bb032c809513da4f25c39"
+  },
+  "Rumex alpinus": {
+    "de": "Alpen-Ampfer",
+    "family": "Polygonaceae",
+    "id": "rumex-alpinus",
+    "photo": {
+      "credit": "Виктория Билоус",
+      "image": "/images/foto-0ced17647d03e6fbbd16.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Rumex alpinus",
+      "url": "https://www.inaturalist.org/observations/136124964"
+    },
+    "school_listed": true,
+    "upload": "image-b8b9919eca13f18a31428c9978baf7e8b4f11d60b276cae0980bb0a786e52d8b"
+  },
+  "Rumex obtusifolius": {
+    "de": "Stumpfblättriger Ampfer",
+    "family": "Polygonaceae",
+    "id": "rumex-obtusifolius",
+    "photo": {
+      "credit": "peakaytea",
+      "image": "/images/foto-94ee91bfbfdf924c2b3f.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Rumex obtusifolius",
+      "url": "https://www.inaturalist.org/observations/88570089"
+    },
+    "school_listed": true,
+    "upload": "image-00e94bf81a69d3201af51992e01863ddefedb5b144136f90c6ebe5eefbb9d576"
+  },
+  "Salix caprea": {
+    "de": "Salweide",
+    "family": "Salicaceae",
+    "id": "salix-caprea",
+    "photo": {
+      "credit": "Екатерина Гущина",
+      "image": "/images/foto-eb74fd26d94afdc6d521.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Salix caprea",
+      "url": "https://www.inaturalist.org/observations/374433566"
+    },
+    "school_listed": true,
+    "upload": "image-005a26e222f853a1f2566367fe269ca12bbaace482bef094360dc2c4b6ad8ecb"
+  },
+  "Salvia pratensis": {
+    "de": "Wiesensalbei",
+    "family": "Lamiaceae",
+    "id": "salvia-pratensis",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-20af4fc92f61a1091b5c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Salvia pratensis",
+      "url": "https://www.inaturalist.org/observations/271236978"
+    },
+    "school_listed": true,
+    "upload": "image-493f85ff0c4c5514e2cdc2b6f8628a65022dc5bf3fa6c4cae9072eddd4f0a202"
+  },
+  "Sambucus ebulus": {
+    "de": "Zwergholunder",
+    "family": "Adoxaceae",
+    "id": "sambucus-ebulus",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-efacd2bfc63589175843.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sambucus ebulus",
+      "url": "https://www.inaturalist.org/observations/305596358"
+    },
+    "school_listed": true,
+    "upload": "image-996a5f6e86ca78cd06d4c6ff22a085fcc65ca94c836d84fb906b9bc1dd7d88db"
+  },
+  "Sambucus racemosa": {
+    "de": "Roter Holunder",
+    "family": "Adoxaceae",
+    "id": "sambucus-racemosa",
+    "photo": {
+      "credit": "Rod",
+      "image": "/images/foto-5fdbe1efe6549fbbefdb.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Sambucus racemosa",
+      "url": "https://www.inaturalist.org/observations/33672690"
+    },
+    "school_listed": true,
+    "upload": "image-ec3e5a93cf8e82fa8790eecdbba916ccf530f2c3b1323ab7f783bdbdcb4f76dc"
+  },
+  "Sanguisorba minor": {
+    "de": "Kleiner Wiesenknopf",
+    "family": "Rosaceae",
+    "id": "sanguisorba-minor",
+    "photo": {
+      "credit": "Irene Saltini",
+      "image": "/images/foto-82a093d16ffd4c75dcf4.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Sanguisorba minor",
+      "url": "https://www.inaturalist.org/observations/80457114"
+    },
+    "school_listed": true,
+    "upload": "image-4f395f72cfa104ea2193063ad56d104e94e16839bb07413d6caa8d7b4a13434b"
+  },
+  "Sanguisorba officinalis": {
+    "de": "Grosser Wiesenknopf",
+    "family": "Rosaceae",
+    "id": "sanguisorba-officinalis",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-32ae9d6cd2ac9d4d8728.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sanguisorba officinalis",
+      "url": "https://www.inaturalist.org/observations/126490407"
+    },
+    "school_listed": true,
+    "upload": "image-7dad9e84b461b9e485648e4798810fb8d2463b43fe33fc2c382a24867db72853"
+  },
+  "Schoenoplectus lacustris": {
+    "de": "Teichsimse",
+    "family": null,
+    "id": "schoenoplectus-lacustris",
+    "photo": {
+      "credit": "Елена Смирнова",
+      "image": "/images/foto-7d63128213de4881fcf2.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Schoenoplectus lacustris",
+      "url": "https://www.inaturalist.org/observations/127386435"
+    },
+    "upload": "image-149eb2dacfe07585f3b2dd132e6d924e1770052dc30bc9db648836f1c16bca1e"
+  },
+  "Scorzoneroides autumnalis": {
+    "de": "Herbst-Löwenzahn",
+    "family": "Asteraceae",
+    "id": "scorzoneroides-autumnalis",
+    "photo": {
+      "credit": "Daniel Cahen",
+      "image": "/images/foto-bea80694233b4b25235b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Scorzoneroides autumnalis",
+      "url": "https://www.inaturalist.org/observations/64470200"
+    },
+    "school_listed": true,
+    "upload": "image-6652c8c0416e0eb2c784e676a46aed472d4ad28396b87ef849df528ea3ff2e83"
+  },
+  "Scrophularia nodosa": {
+    "de": "Braunwurz",
+    "family": null,
+    "id": "scrophularia-nodosa",
+    "photo": {
+      "credit": "Patrick Hacker",
+      "image": "/images/foto-75d84c16cfd473e97569.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Scrophularia nodosa",
+      "url": "https://www.inaturalist.org/observations/158894207"
+    },
+    "upload": "image-c6b2ac87ceb647ce7a045e3a7c48ec813bb55a0428d6987bfd5b3c0fa69787d1"
+  },
+  "Sedum telephium": {
+    "de": "Purpurfetthenne",
+    "family": "Crassulaceae",
+    "id": "sedum-telephium",
+    "photo": {
+      "credit": "Анна Митрошенкова",
+      "image": "/images/foto-a8ee705a0e3f4e5be53e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Hylotelephium telephium",
+      "url": "https://www.inaturalist.org/observations/389886908"
+    },
+    "school_listed": true,
+    "upload": "image-6934e21e302e1967c3a8def1a34014ea048fa6ebce3e9d41b2c934adfa628315"
+  },
+  "Sempervivum tectorum": {
+    "de": "Dachhauswurz",
+    "family": "Crassulaceae",
+    "id": "sempervivum-tectorum",
+    "photo": {
+      "credit": "Armin G. Fabritzek",
+      "image": "/images/foto-075e37a9c4e1e605ff3d.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sempervivum tectorum",
+      "url": "https://www.inaturalist.org/observations/17543723"
+    },
+    "school_listed": true,
+    "upload": "image-c5de0efa7eb0a74037ed6e989a7f1a6dccabdf2808485e3f9f98affa5adb5266"
+  },
+  "Silene flos-cuculi": {
+    "de": "Kuckucks-Licht-Nelke",
+    "family": "Caryophyllaceae",
+    "id": "silene-flos-cuculi",
+    "photo": {
+      "credit": "Thomas Koffel",
+      "image": "/images/foto-1557241415e4a81df1c9.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Silene flos-cuculi",
+      "url": "https://www.inaturalist.org/observations/116739644"
+    },
+    "school_listed": true,
+    "upload": "image-c8be70bc81795fc539b4793b14b2f13f596d4e8cc8e349e9a149325fcba03208"
+  },
+  "Silene vulgaris": {
+    "de": "Leimkraut",
+    "family": "Caryophyllaceae",
+    "id": "silene-vulgaris",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-687c1df9ac7f0dee7037.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Silene vulgaris",
+      "url": "https://www.inaturalist.org/observations/256778594"
+    },
+    "school_listed": true,
+    "upload": "image-e46fa9c6c71e27282b32bda9e8d1b3d73a96e85d0fc4781211ce1f1e991c5bd7"
+  },
+  "Silybum marianum": {
+    "de": "Mariendistel",
+    "family": "Asteraceae",
+    "id": "silybum-marianum",
+    "photo": {
+      "credit": "Peter de Lange",
+      "image": "/images/foto-2515ea067a343f8b0235.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Silybum marianum",
+      "url": "http://naturewatch.org.nz/observations/2573904"
+    },
+    "school_listed": true,
+    "upload": "image-b4286394e33d5549e14cc067fb533a725a0153b5d43e11e2b3798a5a3f8c28e1"
+  },
+  "Sinapis arvensis": {
+    "de": "Ackersenf",
+    "family": "Brassicaceae",
+    "id": "sinapis-arvensis",
+    "photo": {
+      "credit": "Zeynel Cebeci",
+      "image": "/images/foto-4baf2c409d636eece16e.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Sinapis arvensis",
+      "url": "https://commons.wikimedia.org/wiki/File:Wild_mustard_-_Sinapis_arvensis_02.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-b75a0ab82840acbf2bfebe200e78b7195458f7b789d4d3d1e7ae2108761a10ac"
+  },
+  "Solanum dulcamara": {
+    "de": "Bittersüsser Nachtschatten",
+    "family": null,
+    "id": "solanum-dulcamara",
+    "photo": {
+      "credit": "Kailey Alderfer",
+      "image": "/images/foto-900a1aec4e1c8079a279.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Solanum dulcamara",
+      "url": "https://www.inaturalist.org/observations/220329081"
+    },
+    "upload": "image-2211c318a622e2001eed44b26103b76ab2dec0cc03d193e08ceb9ce81fbcb53e"
+  },
+  "Solanum nigrum": {
+    "de": "Schwarzer Nachtschatten",
+    "family": null,
+    "id": "solanum-nigrum",
+    "photo": {
+      "credit": "Nick Butcher",
+      "image": "/images/foto-47c7fb69c2cd6d48b6bb.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Solanum nigrum",
+      "url": "https://www.inaturalist.org/observations/405785949"
+    },
+    "upload": "image-fd977f33114243e7c6b15978884ada00d9028e2359fe5a67d96471e7a4cb3d3e"
+  },
+  "Solidago canadensis": {
+    "de": "Kanadische Goldrute",
+    "family": "Asteraceae",
+    "id": "solidago-canadensis",
+    "photo": {
+      "credit": "Matt Lavin",
+      "image": "/images/foto-66f28770620e61bde217.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Solidago canadensis",
+      "url": "https://commons.wikimedia.org/wiki/File:Solidago_canadensis_-_Canada_goldenrod_-_53528325888.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-76bb191c877dc5bc6b66e7c1585348ae24f908f97cb2b0736d27973a9367c505"
+  },
+  "Solidago virgaurea": {
+    "de": "Goldrute, Echte (Gewöhnliche)",
+    "family": "Asteraceae",
+    "id": "solidago-virgaurea",
+    "photo": {
+      "credit": "Kai Löhr",
+      "image": "/images/foto-b0cc953d8df14ecaadf8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Solidago virgaurea asiatica",
+      "url": "https://www.inaturalist.org/observations/37654003"
+    },
+    "school_listed": true,
+    "upload": "image-b0b0e4b570741de0db4ec75d47167e4fff8daf09726077f48a4b2336f2c40497"
+  },
+  "Sonchus arvensis": {
+    "de": "Ackergänsedistel",
+    "family": "Asteraceae",
+    "id": "sonchus-arvensis",
+    "photo": {
+      "credit": "aarongunnar",
+      "image": "/images/foto-edfa27648d4f90f7784b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sonchus arvensis arvensis",
+      "url": "https://www.inaturalist.org/observations/30147055"
+    },
+    "school_listed": true,
+    "upload": "image-c831ad11fc405d9096b64955bc94d3cbe5b984d78fd9b0822c42d733125ea4b1"
+  },
+  "Sonchus asper": {
+    "de": "Raue Gänsedistel",
+    "family": "Asteraceae",
+    "id": "sonchus-asper",
+    "photo": {
+      "credit": "葉子",
+      "image": "/images/foto-0425dbb9e561acd88466.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Sonchus asper",
+      "url": "https://www.inaturalist.org/observations/266235771"
+    },
+    "school_listed": true,
+    "upload": "image-dc996b84052444e9487b55a8bdcbc4a391b979a9f40e15083443792b99b51936"
+  },
+  "Sonchus oleraceus": {
+    "de": "Kohlgänsedistel",
+    "family": "Asteraceae",
+    "id": "sonchus-oleraceus",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-676c23223930f9984aa3.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sonchus oleraceus",
+      "url": "https://www.inaturalist.org/observations/119555843"
+    },
+    "school_listed": true,
+    "upload": "image-8e69644565df21fb7e7b161926023c0bd041e3f8e66216bacc472e4ccbfca1b0"
+  },
+  "Sorbus aria": {
+    "de": "Mehlbeere",
+    "family": null,
+    "id": "sorbus-aria",
+    "photo": {
+      "credit": "J Castillo",
+      "image": "/images/foto-0c21b1f3ae2b91aa500c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Aria edulis",
+      "url": "https://www.inaturalist.org/observations/97994850"
+    },
+    "upload": "image-767a70e01a02dfaa5da103425a1b01a87623a604beff8c074fed43ecfb00563b"
+  },
+  "Sorbus aucuparia": {
+    "de": "Eberesche / Vogelbeere",
+    "family": "Rosaceae",
+    "id": "sorbus-aucuparia",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-a582587356a678400838.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Sorbus aucuparia",
+      "url": "https://www.inaturalist.org/observations/334896651"
+    },
+    "school_listed": true,
+    "upload": "image-d6540239fefe7c89e285813c0a436c91f6a61abf46c3af19968ff448ba27d9d6"
+  },
+  "Sorbus domestica": {
+    "de": "Speierling",
+    "family": null,
+    "id": "sorbus-domestica",
+    "photo": {
+      "credit": "Sdjurovic",
+      "image": "/images/foto-ca5e6fb8cab6212715b1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "platform": "Wikimedia Commons",
+      "taxon": "Sorbus domestica",
+      "url": "https://commons.wikimedia.org/wiki/File:20220606_143128_Sorbus_domestica.jpg"
+    },
+    "upload": "image-88cda494aef5dc45a91f9f50d19cc1f356f4cd361b389fa2532e03b4205be3a0"
+  },
+  "Sorbus torminalis": {
+    "de": "Elsbeere",
+    "family": "Rosaceae",
+    "id": "sorbus-torminalis",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-62fe9a37ee6eac527adf.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Torminalis glaberrima",
+      "url": "https://www.inaturalist.org/observations/334895697"
+    },
+    "school_listed": true,
+    "upload": "image-e2e1832c427c93b5a6403abd923acc3723b5ce6743c4c1ca751c529f64d83ee6"
+  },
+  "Stachys palustris": {
+    "de": "Sumpf-Ziest",
+    "family": null,
+    "id": "stachys-palustris",
+    "photo": {
+      "credit": "viridian",
+      "image": "/images/foto-075b3ec737e19d564707.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Stachys palustris",
+      "url": "https://www.inaturalist.org/observations/50400347"
+    },
+    "upload": "image-4720b2a0c44a4b49fe04fd78bdede64da2cacfdfa6fae846f4b7f8a3ab6e6cda"
+  },
+  "Stachys sylvatica": {
+    "de": "Wald-Ziest",
+    "family": "Lamiaceae",
+    "id": "stachys-sylvatica",
+    "photo": {
+      "credit": "Alexander Dubynin",
+      "image": "/images/foto-68a3681f76d565aaa0d8.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Stachys sylvatica",
+      "url": "https://www.inaturalist.org/observations/50742752"
+    },
+    "school_listed": true,
+    "upload": "image-f8ee9cbed694c859a7d86b2a6253228aef8b63e0f90157bcb1cc29a5bbda7098"
+  },
+  "Stellaria media": {
+    "de": "Vogelmiere",
+    "family": "Caryophyllaceae",
+    "id": "stellaria-media",
+    "photo": {
+      "credit": "Paul Braun",
+      "image": "/images/foto-5077973144ab4b01b22e.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Stellaria media",
+      "url": "https://www.inaturalist.org/observations/139100654"
+    },
+    "school_listed": true,
+    "upload": "image-793c11516d10ad2e84edd4ddd5128d79d5f7abf75ce801f4018e65be35a17d8f"
+  },
+  "Symphoricarpos albus": {
+    "de": "Schneebeere",
+    "family": null,
+    "id": "symphoricarpos-albus",
+    "photo": {
+      "credit": "Gavin Slater",
+      "image": "/images/foto-0d247d2aa7757309fce4.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Symphoricarpos albus",
+      "url": "https://www.inaturalist.org/observations/110337861"
+    },
+    "upload": "image-88b4bd93f6719814721482845040692789afb38c686ef3ded7e859c032faa210"
+  },
+  "Symphytum officinale": {
+    "de": "Beinwell",
+    "family": "Boraginaceae",
+    "id": "symphytum-officinale",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-523244d3d57068ab67b1.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Symphytum officinale",
+      "url": "https://www.inaturalist.org/observations/396925924"
+    },
+    "school_listed": true,
+    "upload": "image-4c360c7b7950e7f6eef462c1cf887ed6c2d2c33d31244195e325edcb72ad0bb2"
+  },
+  "Taxus baccata": {
+    "de": "Eibe",
+    "family": "Taxaceae",
+    "id": "taxus-baccata",
+    "photo": {
+      "credit": "MAKY.OREL",
+      "image": "/images/foto-5fee91aaf738123a6334.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "platform": "Wikimedia Commons",
+      "taxon": "Taxus baccata",
+      "url": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_seed_cones.jpg"
+    },
+    "school_listed": true,
+    "upload": "image-360c284ea371994b7579e81db837b14d3ac1250dcb353b67febe20d72cc26a43"
+  },
+  "Thlaspi arvense": {
+    "de": "Ackerhellerkraut",
+    "family": "Brassicaceae",
+    "id": "thlaspi-arvense",
+    "photo": {
+      "credit": "Ben Armstrong",
+      "image": "/images/foto-9376156a538a59f2021c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Thlaspi arvense",
+      "url": "https://www.inaturalist.org/observations/14147063"
+    },
+    "school_listed": true,
+    "upload": "image-1b2143c7518fe38b513d0cb5683b9d22e331ed3170f691bdd1584d9460412266"
+  },
+  "Thymus pulegioides": {
+    "de": "Arznei-Thymian",
+    "family": "Lamiaceae",
+    "id": "thymus-pulegioides",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-b76b93c820bfb8a790a1.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Thymus pulegioides",
+      "url": "https://www.inaturalist.org/observations/86962524"
+    },
+    "school_listed": true,
+    "upload": "image-7e141f5bbb74638c1b23221eaf35c5acac809688584a8c2290cd764ed06ea27c"
+  },
+  "Tilia cordata": {
+    "de": "Winterlinde",
+    "family": "Malvaceae",
+    "id": "tilia-cordata",
+    "photo": {
+      "credit": "Георгий Виноградов (Georgy Vinogradov)",
+      "image": "/images/foto-20976cad6b30d6957d35.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Tilia cordata",
+      "url": "https://www.inaturalist.org/observations/70028743"
+    },
+    "school_listed": true,
+    "upload": "image-3cd19e8568d93dca95e56ec8ab995e887cad3c0ed769bbd602aefc375bf23da0"
+  },
+  "Tilia platyphyllos": {
+    "de": "Sommerlinde",
+    "family": "Malvaceae",
+    "id": "tilia-platyphyllos",
+    "photo": {
+      "credit": "jamie-aa",
+      "image": "/images/foto-a81eae94fe86d9ba3bf2.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Tilia platyphyllos",
+      "url": "https://www.inaturalist.org/observations/241744473"
+    },
+    "school_listed": true,
+    "upload": "image-cfd921de2abf5a7bf9fbe7bf9b2f7cf916ecb28cd9ec320ad24da3bb5947e70e"
+  },
+  "Tragopogon pratensis": {
+    "de": "Wiesen-Bocksbart",
+    "family": null,
+    "id": "tragopogon-pratensis",
+    "photo": {
+      "credit": "Todd Boland",
+      "image": "/images/foto-0db21b088414ceac6c23.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Tragopogon pratensis",
+      "url": "https://www.inaturalist.org/observations/73422705"
+    },
+    "upload": "image-9a83ac1e16f691baeed09d40820ff4f4236037ea7ecf230adaa51fde2a6e2b1a"
+  },
+  "Trifolium pratense": {
+    "de": "Rot-Klee",
+    "family": "Fabaceae",
+    "id": "trifolium-pratense",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-d97f7ec1ec80289d6946.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Trifolium pratense",
+      "url": "https://www.inaturalist.org/observations/35283254"
+    },
+    "school_listed": true,
+    "upload": "image-51e238b674bfd4b7de612c670833fa3807a038a8de462506bcdffcb20d515b6f"
+  },
+  "Typha latifolia": {
+    "de": "Breitblättriger Rohrkolben",
+    "family": null,
+    "id": "typha-latifolia",
+    "photo": {
+      "credit": "Jacob Moyer",
+      "image": "/images/foto-adb1a84d0b5102ce70f0.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Typha latifolia",
+      "url": "https://www.inaturalist.org/observations/397319584"
+    },
+    "upload": "image-0c277958bf3ab94c58f1932d703f2108e724c4323b8a71361efd5469673cd99f"
+  },
+  "Ulmus glabra": {
+    "de": "Bergulme",
+    "family": "Ulmaceae",
+    "id": "ulmus-glabra",
+    "photo": {
+      "credit": "Mirko Ubović",
+      "image": "/images/foto-d896d14ff87cfdcf780e.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Ulmus glabra",
+      "url": "https://www.inaturalist.org/observations/368445610"
+    },
+    "school_listed": true,
+    "upload": "image-e22bd96822e534e7d07bfc8976ac2d9d0a17ff4de5bc58574c1d15239d85cc0f"
+  },
+  "Urtica dioica": {
+    "de": "Brennnessel",
+    "family": "Urticaceae",
+    "id": "urtica-dioica",
+    "photo": {
+      "credit": "Randy A Nonenmacher",
+      "image": "/images/foto-e3a30bb7a245be0ff756.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Urtica dioica dioica",
+      "url": "https://www.inaturalist.org/observations/17449599"
+    },
+    "school_listed": true,
+    "upload": "image-902847d5ba6768ec5cce613ac17fdef46fba7fb60a4f3b2c7a5426cddc303441"
+  },
+  "Urtica urens": {
+    "de": "Kleine Brennnessel",
+    "family": "Urticaceae",
+    "id": "urtica-urens",
+    "photo": {
+      "credit": "mister_bumble",
+      "image": "/images/foto-807dc943dda19fd15346.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Urtica urens",
+      "url": "https://www.inaturalist.org/observations/21600044"
+    },
+    "school_listed": true,
+    "upload": "image-919d24dd5fcb61d6bdcf3add1ca050f089ffaf6b72e6d869c841410d96d3ecde"
+  },
+  "Vaccinium myrtillus": {
+    "de": "Heidelbeere",
+    "family": "Ericaceae",
+    "id": "vaccinium-myrtillus",
+    "photo": {
+      "credit": "Filipi Miranda Soares",
+      "image": "/images/foto-ee64ee056e775bf2c72d.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Vaccinium myrtillus",
+      "url": "https://www.inaturalist.org/observations/168048452"
+    },
+    "school_listed": true,
+    "upload": "image-74937e86d4a9e6bc57f6510ce5ff1e3beb6baadacfc3f76cb841036188130906"
+  },
+  "Vaccinium oxycoccos": {
+    "de": "Moosbeere",
+    "family": null,
+    "id": "vaccinium-oxycoccos",
+    "photo": {
+      "credit": "Hanna Larsson",
+      "image": "/images/foto-2321f615bbca39bb205e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Vaccinium oxycoccos",
+      "url": "https://www.inaturalist.org/observations/164177499"
+    },
+    "upload": "image-ff0206a838a7ce95ad1bd6c3e2f46109daaf70c3948c83f8762151245da2cef3"
+  },
+  "Vaccinium uliginosum": {
+    "de": "Rauschbeere",
+    "family": null,
+    "id": "vaccinium-uliginosum",
+    "photo": {
+      "credit": "Георгий Виноградов (Georgy Vinogradov)",
+      "image": "/images/foto-15ada6b331e47e8a66dc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Vaccinium uliginosum",
+      "url": "https://www.inaturalist.org/observations/35775495"
+    },
+    "upload": "image-aae644554c29fad9a7e3511f5336a29e527b155a1c7bc4619b38b124cbe07ffb"
+  },
+  "Vaccinium vitis-idaea": {
+    "de": "Preiselbeere",
+    "family": "Ericaceae",
+    "id": "vaccinium-vitis-idaea",
+    "photo": {
+      "credit": "skysvetlana",
+      "image": "/images/foto-510975b306ca6d6faf50.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Vaccinium vitis-idaea",
+      "url": "https://www.inaturalist.org/observations/53303364"
+    },
+    "school_listed": true,
+    "upload": "image-15a119e18a9f85ffc8f12451f1a23119c8bcd30dfab7091e16439129782a5a25"
+  },
+  "Valerianella locusta": {
+    "de": "Gewöhnlicher Feldsalat",
+    "family": "Caprifoliaceae",
+    "id": "valerianella-locusta",
+    "photo": {
+      "credit": "Robert Webster",
+      "image": "/images/foto-03b3f7e6f6f6e6f74c31.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Valerianella locusta",
+      "url": "https://www.inaturalist.org/observations/42044522"
+    },
+    "school_listed": true,
+    "upload": "image-136057a76b1816a5eedbd8fc522cd7a8d44edb1ff77d61ca7c0b25e73d5d4852"
+  },
+  "Verbascum densiflorum": {
+    "de": "Grossblütige Königskerze",
+    "family": "Scrophulariaceae",
+    "id": "verbascum-densiflorum",
+    "photo": {
+      "credit": "Nefol",
+      "image": "/images/foto-205417828d404f649ebc.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Verbascum densiflorum",
+      "url": "https://www.inaturalist.org/observations/84852450"
+    },
+    "school_listed": true,
+    "upload": "image-370c5c381b1e565b91f0c31cf87ddf36fab21b15c2fd5d32445a8164e3aecf31"
+  },
+  "Verbena officinalis": {
+    "de": "Echtes Eisenkraut",
+    "family": "Verbenaceae",
+    "id": "verbena-officinalis",
+    "photo": {
+      "credit": "Denis Bastianelli",
+      "image": "/images/foto-e39c871754dd4a02c57c.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Verbena officinalis",
+      "url": "https://www.inaturalist.org/observations/135538053"
+    },
+    "school_listed": true,
+    "upload": "image-a704899e53313483be29435d16e75741298ee89ffb72cfa178f2f1adf50b1a6d"
+  },
+  "Veronica beccabunga": {
+    "de": "Bachbungen Ehrenpreis",
+    "family": "Plantaginaceae",
+    "id": "veronica-beccabunga",
+    "photo": {
+      "credit": "Kian Hayles-Cotton",
+      "image": "/images/foto-ea9efd4f64adcb21b066.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Veronica beccabunga",
+      "url": "https://www.inaturalist.org/observations/201179130"
+    },
+    "school_listed": true,
+    "upload": "image-fc199f99d6f418e220b5fa270719468a1e41f6bc674faf1366d7188bd5ceb531"
+  },
+  "Veronica chamaedrys": {
+    "de": "Gamander-Ehrenpreis",
+    "family": null,
+    "id": "veronica-chamaedrys",
+    "photo": {
+      "credit": "Peter Reynolds",
+      "image": "/images/foto-72b5c5199a6a447ad77a.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Veronica chamaedrys",
+      "url": "https://www.inaturalist.org/observations/276939469"
+    },
+    "upload": "image-e3fcf393bff8132c752ba2af5eccc56260988add5803c9c7df2ea637c609637b"
+  },
+  "Veronica persica": {
+    "de": "Persischer Ehrenpreis",
+    "family": "Plantaginaceae",
+    "id": "veronica-persica",
+    "photo": {
+      "credit": "Douglas Goldman",
+      "image": "/images/foto-463912e83db75ab49415.jpg",
+      "license": "CC BY-SA",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taxon": "Veronica persica",
+      "url": "https://www.inaturalist.org/observations/70162455"
+    },
+    "school_listed": true,
+    "upload": "image-d7639c93ac884f66f10b3251d9f1eaa409dfda9641f9ba6612449e55899011cc"
+  },
+  "Veronica serpyllifolia": {
+    "de": "Thymian-Ehrenpreis",
+    "family": null,
+    "id": "veronica-serpyllifolia",
+    "photo": {
+      "credit": "Nick Chirico",
+      "image": "/images/foto-c30f7528fbd0729d4990.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Veronica serpyllifolia",
+      "url": "https://www.inaturalist.org/observations/358099622"
+    },
+    "upload": "image-678ca6f592cd37c1b77322524450be363a4bd30130ccc07b9b26cd3bef45c9f5"
+  },
+  "Viburnum lantana": {
+    "de": "Wolliger Schneeball",
+    "family": null,
+    "id": "viburnum-lantana",
+    "photo": {
+      "credit": "zebedeugalinha",
+      "image": "/images/foto-77dc8ccfd757039c2b0b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Viburnum lantana",
+      "url": "https://www.inaturalist.org/observations/305594590"
+    },
+    "upload": "image-eda3418e56e64f8b186a26522d33a6f22efe31bdba5bebde3fdbe9652e2dd8c9"
+  },
+  "Viburnum opulus": {
+    "de": "Gemeiner Schneeball",
+    "family": null,
+    "id": "viburnum-opulus",
+    "photo": {
+      "credit": "Tom Norton",
+      "image": "/images/foto-94dca8e539bebd4b298e.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Viburnum opulus",
+      "url": "https://www.inaturalist.org/observations/32621072"
+    },
+    "upload": "image-44812c6f36fd6f8bc97d838a728732d2ce3304b64a7a928ee6d8e010a1e5b6b1"
+  },
+  "Vicia cracca": {
+    "de": "Vogelwicke",
+    "family": "Fabaceae",
+    "id": "vicia-cracca",
+    "photo": {
+      "credit": "Kallum McDonald",
+      "image": "/images/foto-86c63e59ae31c6c45421.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Vicia cracca",
+      "url": "https://www.inaturalist.org/observations/169888849"
+    },
+    "school_listed": true,
+    "upload": "image-2aff409881e70f27f5566b188bbababdd4708c85a62321257e347eace35d9468"
+  },
+  "Vicia sepium": {
+    "de": "Zaunwicke",
+    "family": "Fabaceae",
+    "id": "vicia-sepium",
+    "photo": {
+      "credit": "Stanislav Murashkin",
+      "image": "/images/foto-4b5616373aa0fcb6daab.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Vicia sepium",
+      "url": "https://www.inaturalist.org/observations/389777736"
+    },
+    "school_listed": true,
+    "upload": "image-e88a6d7cb3bdef448a773cb6437aa12935ed56d0b91d4f023309680ef022d7fa"
+  },
+  "Viola odorata": {
+    "de": "Wohlriechendes Veilchen",
+    "family": "Violaceae",
+    "id": "viola-odorata",
+    "photo": {
+      "credit": "Katerina Kalogerini",
+      "image": "/images/foto-b8d3796b6396bec64d53.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Viola odorata",
+      "url": "https://www.inaturalist.org/observations/40021186"
+    },
+    "school_listed": true,
+    "upload": "image-3ed2aea935773cf0f84cfabb999b08fe463d0d39e63ea411520de4e774d15b0a"
+  },
+  "Viola reichenbachiana": {
+    "de": "Waldveilchen",
+    "family": "Violaceae",
+    "id": "viola-reichenbachiana",
+    "photo": {
+      "credit": "Liubov Ilminska",
+      "image": "/images/foto-e4afa34047876cda5401.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "taxon": "Viola reichenbachiana",
+      "url": "https://www.inaturalist.org/observations/119328491"
+    },
+    "school_listed": true,
+    "upload": "image-9742a834ef728fc1e06cf9fade27ded78072b4b77d85d7626247f99d3d91d7f8"
+  },
+  "Viola tricolor": {
+    "de": "Wildes Stiefmütterchen",
+    "family": "Violaceae",
+    "id": "viola-tricolor",
+    "photo": {
+      "credit": "Kostas Zontanos",
+      "image": "/images/foto-70c73b11280b79bd170b.jpg",
+      "license": "CC BY",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "taxon": "Viola tricolor macedonica",
+      "url": "https://www.inaturalist.org/observations/8694269"
+    },
+    "school_listed": true,
+    "upload": "image-53cfcebb1b71057c8f448b2353d13127624b99ba8275aa470434a36bf8a265b2"
+  }
+}
