@@ -124,6 +124,42 @@ class LearningTest(unittest.TestCase):
    self.assertEqual(server.catalog()['pages'],[])
    with self.assertRaises(error.HTTPError) as ctx:self.client.open(self.base+f'/documents/{ident}.pdf')
    self.assertEqual(ctx.exception.code,404);ctx.exception.close()
+ def test_managed_course_upload_refreshes_profiles_and_plates(self):
+  def upload(title, payload):
+   headers={'Content-Type':'application/pdf','X-Filename':quote(title),
+            'X-CSRF-Token':self.boot['csrf']}
+   with self.client.open(request.Request(self.base+'/api/documents/upload',data=payload,headers=headers)) as response:
+    return json.load(response)['id']
+
+  with pymupdf.open() as pdf:
+   for _ in range(2):pdf.new_page()
+   pdf.new_page().insert_text((40,40),'1. Löwenzahn, Taraxacum officinale\nVorkommen: Wiesen')
+   script=pdf.tobytes()
+  with pymupdf.open() as pdf:
+   for _ in range(243):pdf.new_page(width=120,height=160)
+   atlas=pdf.tobytes()
+
+  self.addCleanup(server.shutil.rmtree,server.DATA/'managed-documents',ignore_errors=True)
+  self.addCleanup(server.shutil.rmtree,server.DATA/'managed-course',ignore_errors=True)
+  with patch.dict(os.environ,{'WILDKRAEUTER_LIBRARY_UPLOAD':'1'}):
+   script_id=upload('01-15_Wildkra\u0308uterskript.pdf',script)
+   atlas_id=upload('Köhlers Medizinal Buch V_1.pdf',atlas)
+   self.assertEqual(self.call('/api/bootstrap')['profileCount'],1)
+   profile,=self.call('/api/herb-profiles')
+   self.assertEqual(profile['plant_ids'],['a'])
+   self.assertEqual(profile['source']['doc'],script_id)
+   plate=self.call('/api/card?id=a')['study_plate']
+   self.assertEqual(plate['source']['doc'],atlas_id)
+   self.assertEqual(plate['source']['page'],243)
+   with self.client.open(self.base+plate['image']) as response:
+    self.assertEqual(response.headers.get_content_type(),'image/jpeg')
+   self.call('/api/documents/rename',{'id':script_id,'title':'Unterlage.pdf'})
+   self.assertEqual(self.call('/api/bootstrap')['profileCount'],0)
+   self.call('/api/documents/delete',{'id':atlas_id})
+   self.assertEqual(self.call('/api/deck')[0]['study_plate']['source'],self.plant['source'])
+   with self.assertRaises(error.HTTPError) as ctx:self.client.open(self.base+plate['image'])
+   self.assertEqual(ctx.exception.code,404);ctx.exception.close()
+
  def test_managed_image_upload_preview_and_delete(self):
   pixmap=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,2,2),False)
   pixmap.clear_with(255)

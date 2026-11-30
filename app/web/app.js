@@ -792,6 +792,7 @@ function fileManagement(message = '') {
 
   async function refresh(text) {
     boot = await api('/api/bootstrap');
+    updateNavigationCounts();
     if (status.isConnected) fileManagement(text);
   }
 

@@ -1,5 +1,7 @@
 """Render verified atlas plates and botanical illustrations from the course PDFs."""
 import json
+import re
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 import pymupdf
@@ -34,25 +36,41 @@ KOEHLER_PLATES = {
 }
 
 
-def study_plates(profiles, data, plants, documents):
-    plates = {}
-    volumes = {int(doc['title'][-5]): doc for doc in documents
-               if 'Medizinal Buch V_' in doc['title'] and doc['title'][-5] in '1234'}
+ATLAS_TITLE = re.compile(r'Medizinal Buch V_([1-4])\.pdf$', re.I)
+
+
+def save_plate(pixmap, destination, **options):
+    with TemporaryDirectory(dir=destination.parent) as temporary:
+        staged = Path(temporary) / destination.name
+        pixmap.save(staged, **options)
+        staged.replace(destination)
+
+
+def render_study_plates(profiles, plants, documents, pdf_path, images, existing=None,
+                        atlas_matches=None, reuse_images=False):
+    plates = dict(existing or {})
+    matches = KOEHLER_PLATES if atlas_matches is None else atlas_matches
+    volumes = {int(match[1]): doc for doc in documents
+               if (match := ATLAS_TITLE.search(doc['title']))}
     for plant in plants:
         source = plant.get('source')
-        match = KOEHLER_PLATES.get(plant['id'])
+        match = matches.get(plant['id'])
         if match and match[0] in volumes:
             doc = volumes[match[0]]
             source = {'doc': doc['id'], 'title': doc['title'], 'page': match[1]}
         if not source or 'Medizinal Buch' not in source['title']:
             continue
-        with pymupdf.open(data / 'documents' / (source['doc'] + '.pdf')) as document:
-            if source['page'] > len(document):
+        if (path := pdf_path(source['doc'])) is None:
+            continue
+        with pymupdf.open(path) as document:
+            if not 1 <= source['page'] <= len(document):
                 continue
             page = document[source['page'] - 1]
             scale = 1250 / page.rect.width
             filename = f"koehler-{source['doc']}-{source['page']}.jpg"
-            page.get_pixmap(matrix=pymupdf.Matrix(scale, scale)).save(data / 'images' / filename, jpg_quality=92)
+            if not reuse_images or not (images / filename).is_file():
+                save_plate(page.get_pixmap(matrix=pymupdf.Matrix(scale, scale)),
+                           images / filename, jpg_quality=92)
         plates[plant['id']] = {'image': '/images/' + filename, 'source': source}
     for profile in profiles:
         number = profile['number']
@@ -63,16 +81,28 @@ def study_plates(profiles, data, plants, documents):
         if profile['plant_ids'][0] in plates:
             continue
         source = profile['source']
-        with pymupdf.open(data / 'documents' / (source['doc'] + '.pdf')) as document:
-            page = document[source['page'] - 1]
-            images = [image for image in page.get_image_info() if image['width'] != 1200]
-            if not images:
+        if (path := pdf_path(source['doc'])) is None:
+            continue
+        with pymupdf.open(path) as document:
+            if not 1 <= source['page'] <= len(document):
                 continue
-            picture = max(images, key=lambda image: pymupdf.Rect(image['bbox']).get_area())
+            page = document[source['page'] - 1]
+            pictures = [image for image in page.get_image_info() if image['width'] != 1200]
+            if not pictures:
+                continue
+            picture = max(pictures, key=lambda image: pymupdf.Rect(image['bbox']).get_area())
             bounds = pymupdf.Rect(picture['bbox'])
             filename = f"kurstafel-{source['doc']}-{source['page']}.png"
-            page.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=bounds).save(data / 'images' / filename)
+            if not reuse_images or not (images / filename).is_file():
+                save_plate(page.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=bounds), images / filename)
         plates[profile['plant_ids'][0]] = {'image': '/images/' + filename, 'source': source}
+    return plates
+
+
+def study_plates(profiles, data, plants, documents):
+    plates = render_study_plates(profiles, plants, documents,
+                                 lambda ident: data / 'documents' / (ident + '.pdf'),
+                                 data / 'images')
     temporary = data / 'study-plates.tmp'
     temporary.write_text(json.dumps(plates, ensure_ascii=False), encoding='utf-8')
     temporary.replace(data / 'study-plates.json')

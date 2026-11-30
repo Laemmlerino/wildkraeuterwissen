@@ -6,6 +6,7 @@ from urllib import request, error, parse
 import neo_telemetry as tel
 import shutil, tempfile, zipfile
 from managed_documents import DOCUMENT_ID, IMAGE_ID, IMAGE_EXTENSIONS, MAX_IMAGE_BYTES, MAX_PDF_BYTES, add_document, add_image, delete_image, read_documents, read_images, update_document
+from managed_course import add_managed_course
 from library_transfer import MAX_BYTES, course_upload_ids, deduplicate_course, library_data, managed_roots, receive_bundle, write_bundle
 
 ROOT=Path(__file__).parent
@@ -31,25 +32,36 @@ def proposed_fields(proposal):
 def proposal_version(proposal):
  return list(proposed_fields(proposal).values())
 
-def catalog(apply_names=True):
- try:result=json.loads((library_data(DATA)/'catalog.json').read_text())
+def catalog_with_managed_course():
+ base=library_data(DATA)
+ index=base/'catalog.json'
+ plate_index=base/'study-plates.json'
+ try:result=json.loads(index.read_text())
  except FileNotFoundError:result=dict(plants=[],documents=[],pages=[])
- result=deduplicate_course(result,library_data(DATA))
- seen=course_upload_ids(library_data(DATA))
+ try:plates=json.loads(plate_index.read_text(encoding='utf-8'))
+ except FileNotFoundError:plates={}
+ result=deduplicate_course(result,base)
+ seen=course_upload_ids(base)
+ paths={}
  for root in managed_roots(DATA):
   documents,pages=read_documents(root)
   unique=[doc for doc in documents if doc['id'] not in seen]
   ids={doc['id'] for doc in unique}
   seen.update(ids)
+  paths.update((ident,root/ident/'document.pdf') for ident in ids)
   result['documents'].extend(unique)
   result['pages'].extend(page for page in pages if page['doc'] in ids)
+ revision=tuple(path.stat().st_mtime_ns if path.is_file() else None for path in (index,plate_index))
+ return result,add_managed_course(DATA,result,paths,plates,(base,revision))
+
+def catalog(apply_names=True):
+ with LIBRARY_UPLOAD_LOCK:
+  result,plates=catalog_with_managed_course()
  if apply_names:
   decisions=read_decisions('name')
   images=read_decisions('image')
   try:photos=json.loads((library_data(DATA)/'photos.json').read_text(encoding='utf-8'))
   except FileNotFoundError:photos={}
-  try:plates=json.loads((library_data(DATA)/'study-plates.json').read_text(encoding='utf-8'))
-  except FileNotFoundError:plates={}
   focus_ids={ident for profile in result.get('herb_profiles',[]) for ident in profile['plant_ids']}
   for plant in result['plants']:
    plant['script_course']=plant['id'] in focus_ids
@@ -61,6 +73,8 @@ def catalog(apply_names=True):
     plant['photo']=photo
     if not plant['image']:
      plant['image']=photo['image']
+   if not plant['image'] and plant.get('study_plate'):
+    plant['image']=plant['study_plate']['image']
    plant['recognition_image']=plant.get('photo',{}).get('image') or plant['image']
    review=images.get(plant['id'])
    if review and review['image']==plant.get('image'):
@@ -336,6 +350,8 @@ class Handler(BaseHTTPRequestHandler):
   if path==f'/images/{asset.name}' and extension in IMAGE_EXTENSIONS and IMAGE_ID.fullmatch(asset.stem):
    relative=f'{asset.stem}/image{extension}'
    base=next((root for root in managed_roots(DATA) if (root/relative).is_file()),DATA/'managed-documents')
+  elif path==f'/images/{asset.name}' and re.fullmatch(r'(?:koehler|kurstafel)-upload-[a-f0-9]{64}-[0-9]+\.(?:jpg|png)',asset.name):
+   base=DATA/'managed-course';relative=path.lstrip('/')
   elif path.startswith('/images/'):
    base=library_data(DATA);relative=path.lstrip('/')
   else:base=ROOT/'web';relative='index.html' if path=='/' else path.lstrip('/')
@@ -460,6 +476,9 @@ class Handler(BaseHTTPRequestHandler):
       raise FileNotFoundError
      directory=next((candidate for candidate in managed_roots(DATA) if (candidate/ident).is_dir()),root)
      update_document(directory,ident,title if path.endswith('/rename') else None)
+     if path.endswith('/delete'):
+      for image in (DATA/'managed-course'/'images').glob(f'*-{ident}-*'):
+       image.unlink(missing_ok=True)
      result={'ok':True}
    return self.send(result,201 if uploading else 200)
   except FileExistsError as exc:return self.send({'error':str(exc)},409)
