@@ -29,12 +29,64 @@ class LearningTest(unittest.TestCase):
  def test_challenge_answer_and_no_reuse(self):
   c=self.call('/api/challenge');p=next(x for x in json.loads((server.DATA/'catalog.json').read_text())['plants'] if x['image']==c['image'])
   # Both fixture plants share an image, determine answer from session's challenge.
-  s=next(v for v in server.SESSIONS.values() if v['csrf']==self.boot['csrf']);ident=s['challenges'][c['challenge']]
+  s=next(v for v in server.SESSIONS.values() if v['csrf']==self.boot['csrf']);ident,_=s['challenges'][c['challenge']]
   p=next(x for x in json.loads((server.DATA/'catalog.json').read_text())['plants'] if x['id']==ident)
   answer={'challenge':c['challenge'],'mode':'latin','answer':'  '+p['latin'].upper()+'  '}
   self.assertTrue(self.call('/api/answer',answer)['correct'])
   with self.assertRaises(error.HTTPError) as ctx:self.call('/api/answer',answer)
   self.assertEqual(ctx.exception.code,409);ctx.exception.close()
+ def test_description_requires_matching_article_heading(self):
+  from plant_descriptions import plant_descriptions
+  plants=[dict(id='oak',latin='Quercus robur'),dict(id='privet',latin='Ligustrum vulgare')]
+  title='Köhlers Medizinal Buch V_1.pdf'
+  pages=[
+   dict(doc='atlas',title=title,page=1,text='Quercus robur L.\nBeschreibung.\nDie Blätter sind rundlich gelappt und tragen einen kurzen Stiel. Der Baum bildet Eicheln.\nAnwendung.\nLigustrum vulgare wird nur erwähnt.'),
+   dict(doc='course',title='Botanik.pdf',page=2,text='Quercus robur und Ligustrum vulgare stehen in dieser Aufzählung.'),
+  ]
+  descriptions,refs=plant_descriptions(dict(plants=plants,pages=pages))
+  self.assertEqual(len(descriptions['oak']),1)
+  self.assertNotIn('Anwendung',descriptions['oak'][0]['text'])
+  self.assertNotIn('privet',descriptions)
+  self.assertEqual(list(refs['privet'].values())[0]['page'],2)
+ def test_supplementary_profiles_keep_species_and_page_boundaries(self):
+  from supplementary_profiles import supplementary_profiles
+  title='08_1_Wildbeeren.pdf'
+  blueberry=dict(id='blueberry',latin='Vaccinium myrtillus')
+  currant=dict(id='currant',latin='Ribes rubrum')
+  pages=[
+   dict(doc='berries',title=title,page=24,text='24\nHeidelbeere\nVaccinium myrtillus\nFamilie: Ericaceae\nBestimmungsmerkmale\nFein gesägte Blätter\nVorkommen & Verbreitung\nSaure Wälder'),
+   dict(doc='berries',title=title,page=25,text='25\nVerarbeitung & Verwendung\nKonfitüre\nGesundheit & Forschung\nUngeprüfte Wirkaussage'),
+   dict(doc='berries',title=title,page=26,text='26\nJohannisbeere\nRibes rubrum\nFamilie: Grossulariaceae\nInhaltsstoffe\nVitamin C'),
+  ]
+  result=supplementary_profiles(dict(plants=[blueberry,currant],pages=pages))
+  self.assertEqual(result['blueberry']['habitat'][0]['text'],'Saure Wälder')
+  self.assertEqual(result['blueberry']['parts'][0]['source']['page'],25)
+  self.assertEqual(result['blueberry']['parts'][0]['text'],'Konfitüre')
+  self.assertNotIn('contents',result['blueberry'])
+  self.assertEqual(result['currant']['contents'][0]['text'],'Vitamin C')
+ def test_school_scope_includes_every_section_without_per_card_pdf_references(self):
+  from school_curriculum import SCHOOL, SCHOOL_UPLOAD_ID, apply_curriculum
+  yew=dict(id='eibe-vorhanden',latin='Taxus baccata',de='Eibe',sections=['Bäume'])
+  data=dict(plants=[yew],documents=[dict(id=SCHOOL_UPLOAD_ID,title='Umbenannte Schulliste.pdf')])
+  apply_curriculum(data,set())
+  self.assertEqual(len(data['plants']),208)
+  self.assertEqual(sum(plant['school_listed'] for plant in data['plants']),len(SCHOOL))
+  self.assertEqual(yew['id'],'eibe-vorhanden')
+  self.assertEqual(set(yew['sections']),{'Bäume','Giftpflanzen'})
+  self.assertFalse(data['school_audit']['missingSchool'])
+ def test_choice_options_do_not_expose_card_ids(self):
+  task=self.call('/api/challenge?id=a')
+  options={option['label']:option['id'] for option in task['options']}
+  self.assertNotIn('a',options.values())
+  answer=self.call('/api/answer',{'challenge':task['challenge'],'mode':'choice','answer':options['Taraxacum officinale']})
+  self.assertTrue(answer['correct'])
+ def test_explicit_question_exits_quiz_mode(self):
+  page=dict(title='01_Einstiegsmodul_Modulskript.pdf',doc='intro',page=5,text='Licht liefert Energie für die Fotosynthese.')
+  with patch.object(server,'catalog',return_value={'pages':[page]}),patch.object(server,'hermes_chat',return_value='Antwort [1]') as tutor:
+   self.call('/api/chat',{'message':'Frage mich zu den Grundlagen ab.','action':'quiz'})
+   reply=self.call('/api/chat',{'message':'Erkläre die Fotosynthese.','action':'ask'})
+   self.assertFalse(reply['quiz'])
+   self.assertFalse(tutor.call_args.args[4])
  def test_latin_options_and_separate_name_parts(self):
   for mode,answer in [('genus','Taraxacum'),('species','officinale')]:
    task=self.call('/api/challenge?id=a')
@@ -224,8 +276,10 @@ class LearningTest(unittest.TestCase):
    self.call('/api/chat',{'message':'Sonnenstrahlen treiben den Vorgang an.'})
    self.assertEqual(tutor.call_args.args[2],[page])
    self.call('/api/chat/reset',{})
-   self.call('/api/chat',{'message':'Sonnenstrahlen treiben den Vorgang an.'})
-   self.assertEqual(tutor.call_args.args[2],[])
+   reply=self.call('/api/chat',{'message':'Sonnenstrahlen treiben den Vorgang an.'})
+   self.assertFalse(reply['quiz'])
+   self.assertEqual(reply['sources'],[])
+   self.assertEqual(tutor.call_count,2)
  def test_unconnected_tutor_is_explicit(self):
   with self.assertRaises(ValueError):server.hermes_chat({},'Hallo',[],[])
 if __name__=='__main__':unittest.main()

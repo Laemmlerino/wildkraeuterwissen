@@ -104,7 +104,7 @@ Der Tutor nutzt den gemeinsamen Hermes-Assistenten. Anweisungen untersagen Werkz
 
 ## Quellen und Grenzen
 
-Alle Inhalte und Bilder werden ausschliesslich aus dem angegebenen lokalen Unterlagenordner importiert. Keine Webbilder, keine generierten Pflanzenbilder. Die Tafelausschnitte blenden gedruckte Namen aus. Textsuche verwendet die vorhandene PDF-Textebene; kein zusätzliches OCR. Der Tutor zieht nur die neueren Skripte heran, nicht historische medizinische Angaben aus Köhler. Quellenbindung wird dem Modell vorgegeben; Antworten müssen anhand der verlinkten Originalseiten prüfbar bleiben.
+Der Import liest die Kursinhalte und Tafeln aus dem angegebenen lokalen Unterlagenordner. Ergänzende Pflanzenfotos haben einen Bildnachweis. Die Tafelausschnitte blenden gedruckte Namen aus. Textsuche verwendet die vorhandene PDF-Textebene; kein zusätzliches OCR. Der Tutor zieht nur die neueren Skripte heran, nicht historische medizinische Angaben aus Köhler. Quellenbindung wird dem Modell vorgegeben; Antworten müssen anhand der verlinkten Originalseiten prüfbar bleiben.
 
 Der lokale Import enthält 27 PDFs und 1'879 textführende Seiten. Die Kartenauswahl bündelt die Wildfrüchteliste, die Pflanzenporträts des Wurzelskripts, ausgewählte Forschungsaufträge und die ursprünglichen Bildkarten. Der Karteikasten zeigt unter **Ohne zugeordnete Tafel**, welche Pflanzen noch ein Lernbild brauchen. Die Kursunterlagen bleiben unversioniert unter `data/`; nicht öffentlich hochladen. Der App-Code steht unter MIT, die mitgebrachten Unterlagen behalten ihre eigenen Rechte.
 
@@ -119,3 +119,45 @@ nix flake check
 ```
 
 Neo-Referenz für die Implementierung: `madebydamo/neo` Revision `8b23e1cccb0fc6004183f222f2decad7d0e148da`. Ausgangspunkt ist dessen unveränderte Plugin-Flake-Vorlage. Nix ist auf dieser Arbeitsmaschine nicht installiert; `flake.lock`, Nix-Auswertung und der Neo-VM-Smoke-Test müssen auf einem Nix-Rechner nachgeholt werden. Vor produktiver Installation dort `nix flake lock`, `nix fmt` und `nix flake check` ausführen. Danach Dienst, `/health`, tinyauth-Weiterleitung und den angemeldeten Tutor auf Neo testen. Die tatsächliche Codex-Anmeldung kann nur vom Benutzer abgeschlossen werden.
+
+## Kursstapel und «Heute lernen»
+
+«Heute lernen» startet mit fünf Pflanzen aus `Pflanzenliste.pdf`. Neue Einheiten
+berücksichtigen auch Bäume, Beeren und Sträucher. Karten ohne Bild geben in der
+Abfrage den deutschen Namen als Hinweis. Über «Weitere Pflanzen» lässt sich
+anschliessend der übrige Bestand üben. Nach dem Anschauen folgen für dieselben
+fünf Karten die Namensauswahl und das freie Schreiben.
+Der Browser speichert die laufende Einheit und den Lernstand pro Bereich.
+
+Die Standardauswahl im Überblick und im Karteikasten verwendet
+`Pflanzenliste.pdf`, Version Oktober 2026. Die 80 nummerierten Kurs-Steckbriefe entsprechen 81
+Taxa, da der Eintrag 6 Waldveilchen und Wohlriechendes Veilchen gemeinsam
+behandelt. Die Pflanzenliste umfasst 208 Taxa einschliesslich der Kurspflanzen.
+Der Rubrikfilter zeigt unter anderem die Bäume. Einträge auf Gattungs- und Aggregat-Ebene zählen jeweils als
+ein Taxon. Bestehende Karten behalten ihre IDs.
+
+Der Ablauf verwendet dieselben Datenquellen lokal und auf Neo. Kurs-PDFs,
+Bibliotheksbilder und Kursdaten bleiben im Appdata-Verzeichnis. Die
+Beschriftungszeichnungen und das gemeinfreie Ersatzfoto des Waldveilchens
+werden mit dem App-Code ausgeliefert. Das Foto stammt von Liubov Ilminska.
+[Foto und Nachweis](https://www.inaturalist.org/observations/119328491)
+
+Der Tutor bietet optional Diktat und Vorlesen über die Browser-Sprachfunktionen.
+Die Verfügbarkeit hängt vom Browser ab. Diktat benötigt Mikrofonzugriff und
+funktioniert auf localhost oder über HTTPS. Der Browser kann zur Erkennung
+seinen Sprachdienst verwenden. Der erkannte Text lässt sich vor dem Senden
+bearbeiten.
+
+Unter **Pflanzen** und im **Karteikasten** stehen dieselben 208 Taxa der
+Pflanzenliste zur Verfügung. Der Filter **Rubrik** zeigt unter anderem Bäume,
+Beeren und Sträucher sowie Giftpflanzen. Mehrfachzuordnungen zählen in jeder
+betreffenden Rubrik. Die Eibe erscheint deshalb bei Bäumen und Giftpflanzen.
+
+**Lernfortschritt zurücksetzen** betrifft jeweils den gewählten Lernbereich.
+**Dieses Set neu starten** wiederholt die Karten beziehungsweise Fragen
+derselben Runde in ihrer bisherigen Reihenfolge.
+
+Für Karten ohne eindeutige botanische Beschreibung gibt es unter **Ansicht**
+den Filter **Ohne belegte Merkmale**. Reine Erwähnungen stehen unter
+**Weitere Fundstellen**. Ergänzende Artbeschreibungen ausserhalb der
+Bibliothek sind mit ihrer eigenen Quelle verlinkt.

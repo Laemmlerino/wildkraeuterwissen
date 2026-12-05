@@ -1,0 +1,1842 @@
+{
+  "course": [
+    "Tussilago farfara",
+    "Ranunculus ficaria",
+    "Primula veris",
+    "Allium ursinum",
+    "Cardamine pratensis",
+    "Viola reichenbachiana",
+    "Viola odorata",
+    "Taraxacum officinale",
+    "Urtica dioica",
+    "Alliaria petiolata",
+    "Glechoma hederacea",
+    "Galium mollugo",
+    "Aegopodium podagraria",
+    "Stellaria media",
+    "Bellis perennis",
+    "Plantago lanceolata",
+    "Veronica persica",
+    "Heracleum sphondylium",
+    "Achillea millefolium",
+    "Lamium galeobdolon",
+    "Salvia pratensis",
+    "Potentilla reptans",
+    "Crepis biennis",
+    "Capsella bursa-pastoris",
+    "Ajuga reptans",
+    "Geranium robertianum",
+    "Oxalis acetosella",
+    "Sonchus oleraceus",
+    "Chenopodium bonus-henricus",
+    "Verbascum densiflorum",
+    "Phyteuma betonicifolium",
+    "Hypericum perforatum",
+    "Leucanthemum vulgare",
+    "Silene vulgaris",
+    "Knautia arvensis",
+    "Carum carvi",
+    "Peucedanum ostruthium",
+    "Hieracium pilosella",
+    "Lotus corniculatus",
+    "Thymus pulegioides",
+    "Sanguisorba minor",
+    "Euphrasia rostkoviana",
+    "Petasites hybridus",
+    "Rumex alpinus",
+    "Pimpinella saxifraga",
+    "Artemisia vulgaris",
+    "Anthriscus sylvestris",
+    "Arnica montana",
+    "Potentilla erecta",
+    "Gentiana lutea",
+    "Vaccinium vitis-idaea",
+    "Arctostaphylos uva-ursi",
+    "Mutellina adonidifolia",
+    "Solidago virgaurea",
+    "Alchemilla vulgaris",
+    "Cetraria islandica",
+    "Calendula officinalis",
+    "Malva sylvestris",
+    "Artemisia absinthium",
+    "Matricaria chamomilla",
+    "Equisetum arvense",
+    "Filipendula ulmaria",
+    "Rosmarinus officinalis",
+    "Origanum vulgare",
+    "Chenopodium album",
+    "Galinsoga parviflora",
+    "Amaranthus retroflexus",
+    "Polygonum aviculare",
+    "Bistorta officinalis",
+    "Papaver rhoeas",
+    "Impatiens glandulifera",
+    "Galeopsis tetrahit",
+    "Vicia sepium",
+    "Verbena officinalis",
+    "Oenothera biennis",
+    "Symphytum officinale",
+    "Daucus carota",
+    "Angelica archangelica",
+    "Valeriana officinalis",
+    "Geum urbanum",
+    "Cichorium intybus"
+  ],
+  "school": [
+    {
+      "latin": "Inula helenium",
+      "de": "Echter Alant",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Rumex alpinus",
+      "de": "Alpen-Ampfer",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Rumex acetosa",
+      "de": "Sauer-Ampfer",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Rumex obtusifolius",
+      "de": "Stumpfblättriger Ampfer",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Arnica montana",
+      "de": "Arnika",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Euphrasia rostkoviana",
+      "de": "Augentrost",
+      "family": "Orobanchaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Valeriana officinalis",
+      "de": "Baldrian",
+      "family": "Caprifoliaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Heracleum sphondylium",
+      "de": "Wiesen-Bärenklau",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Allium ursinum",
+      "de": "Bärlauch",
+      "family": "Amaryllidaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Artemisia vulgaris",
+      "de": "Gewöhnlicher Beifuss",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Symphytum officinale",
+      "de": "Gewöhnlicher Beinwell",
+      "family": "Boraginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Erigeron annuus",
+      "de": "Einjähriges Berufkraut",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Pimpinella major",
+      "de": "Grosse Bibernelle",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Pimpinella saxifraga",
+      "de": "Kleine Bibernelle",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Potentilla erecta",
+      "de": "Blutwurz",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Prunella vulgaris",
+      "de": "Kleine Braunelle",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Urtica dioica",
+      "de": "Grosse Brennnessel",
+      "family": "Urticaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Urtica urens",
+      "de": "Kleine Brennnessel",
+      "family": "Urticaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Fagopyrum esculentum",
+      "de": "Echter Buchweizen",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Origanum vulgare",
+      "de": "Dost",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Veronica beccabunga",
+      "de": "Bachbungen Ehrenpreis",
+      "family": "Plantaginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Veronica persica",
+      "de": "Persischer Ehrenpreis",
+      "family": "Plantaginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Althaea officinalis",
+      "de": "Eibisch",
+      "family": "Malvaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Verbena officinalis",
+      "de": "Echtes Eisenkraut",
+      "family": "Verbenaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Angelica archangelica",
+      "de": "Echte Engelwurz",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Angelica sylvestris",
+      "de": "Wald-Engelwurz",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Gentiana lutea",
+      "de": "Gelber Enzian",
+      "family": "Gentianaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Lathyrus pratensis",
+      "de": "Wiesen-Platterbse",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Fumaria officinalis",
+      "de": "Echter Erdrauch",
+      "family": "Papaveraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Valerianella locusta",
+      "de": "Gewöhnlicher Feldsalat",
+      "family": "Caprifoliaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Foeniculum vulgare",
+      "de": "Wilder Fenchel",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Hypochaeris radicata",
+      "de": "Gewöhnliches Ferkelkraut",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 1
+    },
+    {
+      "latin": "Sedum telephium",
+      "de": "Purpurfetthenne",
+      "family": "Crassulaceae",
+      "section": "Wildkräuter",
+      "group": true,
+      "page": 1
+    },
+    {
+      "latin": "Potentilla anserina",
+      "de": "Gänsefingerkraut",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Potentilla reptans",
+      "de": "Kriechendes Fingerkraut",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Centaurea jacea",
+      "de": "Wiesenflockenblume",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Alchemilla alpina",
+      "de": "Alpenfrauenmantel",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Alchemilla vulgaris",
+      "de": "Gemeiner Frauenmantel",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Amaranthus retroflexus",
+      "de": "Zurückgekrümmter Fuchsschwanz",
+      "family": "Amaranthaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Bellis perennis",
+      "de": "Gänseblümchen",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Sonchus arvensis",
+      "de": "Ackergänsedistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Sonchus oleraceus",
+      "de": "Kohlgänsedistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Sonchus asper",
+      "de": "Raue Gänsedistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Chenopodium album",
+      "de": "Weisser Gänsefuss",
+      "family": "Amaranthaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Aegopodium podagraria",
+      "de": "Gewöhnlicher Giersch",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Campanula patula",
+      "de": "Wiesenglockenblume",
+      "family": "Campanulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Lamium galeobdolon",
+      "de": "Gewöhnliche Goldnessel",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Solidago virgaurea",
+      "de": "Goldrute, Echte (Gewöhnliche)",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Solidago canadensis",
+      "de": "Kanadische Goldrute",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Glechoma hederacea",
+      "de": "Gewöhnliche Gundelrebe",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Ajuga reptans",
+      "de": "Kriechender Günsel",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Hieracium pilosella",
+      "de": "Langhaariges Habichtskraut",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Sempervivum tectorum",
+      "de": "Dachhauswurz",
+      "family": "Crassulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Raphanus raphanistrum",
+      "de": "Ackerhederich",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Calluna vulgaris",
+      "de": "Heidekraut, syn. Besenheide",
+      "family": "Ericaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Chenopodium bonus-henricus",
+      "de": "Guter Heinrich",
+      "family": "Amaranthaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Thlaspi arvense",
+      "de": "Ackerhellerkraut",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Capsella bursa-pastoris",
+      "de": "Gewöhnliches Hirtentäschel",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Galeopsis tetrahit",
+      "de": "Gewöhnlicher Hohlzahn",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Medicago lupulina",
+      "de": "Hopfenklee",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Lotus corniculatus",
+      "de": "Gewöhnlicher Hornklee",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Tussilago farfara",
+      "de": "Huflattich",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Cetraria islandica",
+      "de": "Isländisch Moos",
+      "family": "Parmeliaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Hypericum perforatum",
+      "de": "Echtes Johanniskraut",
+      "family": "Hypericaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Matricaria chamomilla",
+      "de": "Echte Kamille",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Matricaria discoidea",
+      "de": "Strahlenlose Kamille",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Dipsacus fullonum",
+      "de": "Karde",
+      "family": "Caprifoliaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Anthriscus sylvestris",
+      "de": "Wiesenkerbel",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Alliaria petiolata",
+      "de": "Knoblauchsrauke",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Galinsoga parviflora",
+      "de": "Kleinblütiges Knopfkraut",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Polygonum bistorta",
+      "de": "Schlangenknöterich",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Polygonum aviculare",
+      "de": "Vogelknöterich",
+      "family": "Polygonaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Cirsium oleraceum",
+      "de": "Kohldistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Verbascum densiflorum",
+      "de": "Grossblütige Königskerze",
+      "family": "Scrophulariaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Centaurea cyanus",
+      "de": "Kornblume",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 2
+    },
+    {
+      "latin": "Cirsium vulgare",
+      "de": "Gewöhnliche Kratzdistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Carduus crispus",
+      "de": "Krause Distel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Nasturtium officinale",
+      "de": "Brunnenkresse",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Lepidium campestre",
+      "de": "Feldkresse",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Carum carvi",
+      "de": "Kümmel, Echter (= Wiesen-)",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Galium verum",
+      "de": "Echtes Labkraut",
+      "family": "Rubiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Galium aparine",
+      "de": "Klettenlabkraut",
+      "family": "Rubiaceae",
+      "section": "Wildkräuter",
+      "group": true,
+      "page": 3
+    },
+    {
+      "latin": "Galium mollugo",
+      "de": "Wiesenlabkraut",
+      "family": "Rubiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Lactuca serriola",
+      "de": "Kompasslattich",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Mycelis muralis",
+      "de": "Mauerlattich",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Silene vulgaris",
+      "de": "Leimkraut",
+      "family": "Caryophyllaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Taraxacum officinale",
+      "de": "Löwenzahn",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Leontodon autumnalis",
+      "de": "Herbstlöwenzahn",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Pulmonaria officinalis",
+      "de": "Geflecktes Lungenkraut",
+      "family": "Boraginaceae",
+      "section": "Wildkräuter",
+      "group": true,
+      "page": 3
+    },
+    {
+      "latin": "Medicago sativa",
+      "de": "Saatluzerne",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Filipendula ulmaria",
+      "de": "Echtes Mädesüss",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Alcea rosea",
+      "de": "Malve, Stockrose- Garten",
+      "family": "Malvaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Malva sylvestris",
+      "de": "Wilde Malve",
+      "family": "Malvaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Leucanthemum vulgare",
+      "de": "Margerite",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Silybum marianum",
+      "de": "Mariendistel",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Peucedanum ostruthium",
+      "de": "Meisterwurz",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Atriplex hortensis",
+      "de": "Gartenmelde",
+      "family": "Chenopodiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Melissa officinalis",
+      "de": "Zitronenmelisse",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Chrysosplenium alternifolium",
+      "de": "Wechselblättriges Milzkraut",
+      "family": "Saxifragaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Mentha spicata",
+      "de": "Grüne Minze",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Papaver rhoeas",
+      "de": "Klatschmohn",
+      "family": "Papaveraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Daucus carota",
+      "de": "Wilde Möhre",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Mutellina adonidifolia",
+      "de": "Alpenmutterwurz",
+      "family": "Apiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Oenothera biennis",
+      "de": "Gemeine Nachtkerze",
+      "family": "Onagraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Echium vulgare",
+      "de": "Gewöhnlicher Natternkopf",
+      "family": "Boraginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Silene flos-cuculi",
+      "de": "Kuckucks-Licht-Nelke",
+      "family": "Caryophyllaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Geum urbanum",
+      "de": "Echter Nelkenwurz",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Petasites hybridus",
+      "de": "Pestwurz",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Crepis biennis",
+      "de": "Wiesenpippau",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Portulaca oleracea",
+      "de": "Europäischer Portulak",
+      "family": "Portulacaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Lapsana communis",
+      "de": "Gewöhnlicher Rainkohl",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Phyteuma spicatum",
+      "de": "Ährige Rapunzel",
+      "family": "Campanulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Phyteuma betonicifolium",
+      "de": "Betonienblättrige Rapunzel",
+      "family": "Campanulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Calendula officinalis",
+      "de": "Ringelblume",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Rosmarinus officinalis",
+      "de": "Rosmarin",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Trifolium pratense",
+      "de": "Rot-Klee",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 3
+    },
+    {
+      "latin": "Salvia pratensis",
+      "de": "Wiesensalbei",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Oxalis acetosella",
+      "de": "Waldsauerklee",
+      "family": "Oxalidaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Equisetum arvense",
+      "de": "Acker-Schachtelhalm",
+      "family": "Equisetaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Achillea millefolium",
+      "de": "Wiesenschafgarbe",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Ranunculus ficaria",
+      "de": "Gewöhnliches Scharbockskraut",
+      "family": "Ranunculaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Cardamine hirsuta",
+      "de": "Behaartes Schaumkraut",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Cardamine pratensis",
+      "de": "Wiesen-Schaumkraut",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Primula veris",
+      "de": "Schlüsselblume",
+      "family": "Primulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Allium schoenoprasum",
+      "de": "Schnittlauch",
+      "family": "Amaryllidaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Chelidonium majus",
+      "de": "Schöllkraut",
+      "family": "Papaveraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Sinapis arvensis",
+      "de": "Ackersenf",
+      "family": "Brassicaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Impatiens glandulifera",
+      "de": "Drüsiges Springkraut",
+      "family": "Balsaminaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Impatiens noli-tangere",
+      "de": "Grosses Springkraut",
+      "family": "Balsaminaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Viola tricolor",
+      "de": "Wildes Stiefmütterchen",
+      "family": "Violaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Geranium pratense",
+      "de": "Wiesen-Storchenschnabel",
+      "family": "Geraniaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Geranium robertianum",
+      "de": "Stinkender Storchschnabel",
+      "family": "Geraniaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Hemerocallis fulva",
+      "de": "Gelbrote Taglilie",
+      "family": "Asphodelaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Lamium purpureum",
+      "de": "Purpurrote Taubnessel",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Lamium maculatum",
+      "de": "Gefleckte Taubnessel",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Lamium album",
+      "de": "Weisse Taubnessel",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Claytonia perfoliata",
+      "de": "Gewöhnliches Tellerkraut",
+      "family": "Portulacaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Thymus serpyllum",
+      "de": "Feld-Thymian",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Thymus pulegioides",
+      "de": "Arznei-Thymian",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Viola reichenbachiana",
+      "de": "Waldveilchen",
+      "family": "Violaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Viola odorata",
+      "de": "Wohlriechendes Veilchen",
+      "family": "Violaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Myosotis arvensis",
+      "de": "Ackervergissmeinnicht",
+      "family": "Boraginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Stellaria media",
+      "de": "Vogelmiere",
+      "family": "Caryophyllaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Galium odoratum",
+      "de": "Waldmeister",
+      "family": "Rubiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Plantago major",
+      "de": "Breitwegerich",
+      "family": "Plantaginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Plantago lanceolata",
+      "de": "Spitzwegerich",
+      "family": "Plantaginaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Cichorium intybus",
+      "de": "Gewöhnliche Wegwarte",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Epilobium angustifolium",
+      "de": "Schmalblättriges Weidenröschen",
+      "family": "Onagraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Lythrum salicaria",
+      "de": "Blutweiderich",
+      "family": "Lythraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Lysimachia vulgaris",
+      "de": "Gilbweiderich",
+      "family": "Primulaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Artemisia absinthium",
+      "de": "Wermut",
+      "family": "Asteraceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Vicia cracca",
+      "de": "Vogelwicke",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Vicia sepium",
+      "de": "Zaunwicke",
+      "family": "Fabaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Sanguisorba officinalis",
+      "de": "Grosser Wiesenknopf",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Sanguisorba minor",
+      "de": "Kleiner Wiesenknopf",
+      "family": "Rosaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 4
+    },
+    {
+      "latin": "Knautia arvensis",
+      "de": "Feldwitwenblume",
+      "family": "Caprifoliaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Stachys sylvatica",
+      "de": "Waldziest",
+      "family": "Lamiaceae",
+      "section": "Wildkräuter",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Acer pseudoplatanus",
+      "de": "Berg-Ahorn",
+      "family": "Sapindaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Acer campestre",
+      "de": "Feld-Ahorn",
+      "family": "Sapindaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Acer platanoides",
+      "de": "Spitz-Ahorn",
+      "family": "Sapindaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Carpinus betulus",
+      "de": "Hagebuche",
+      "family": "Betulaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Fagus sylvatica",
+      "de": "Rotbuche",
+      "family": "Fagaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Taxus baccata",
+      "de": "Eibe",
+      "family": "Taxaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Quercus robur",
+      "de": "Stiel-Eiche",
+      "family": "Fagaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Fraxinus excelsior",
+      "de": "Esche",
+      "family": "Oleaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Picea abies",
+      "de": "Fichte",
+      "family": "Pinaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Betula pendula",
+      "de": "Hänge-Birke",
+      "family": "Betulaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Corylus avellana",
+      "de": "Hasel",
+      "family": "Betulaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Pinus sylvestris",
+      "de": "Wald-Föhre",
+      "family": "Pinaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Tilia platyphyllos",
+      "de": "Sommerlinde",
+      "family": "Malvaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Tilia cordata",
+      "de": "Winterlinde",
+      "family": "Malvaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Abies alba",
+      "de": "Weisstanne",
+      "family": "Pinaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Ulmus glabra",
+      "de": "Bergulme",
+      "family": "Ulmaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Salix caprea",
+      "de": "Salweide",
+      "family": "Salicaceae",
+      "section": "Bäume",
+      "group": false,
+      "page": 5
+    },
+    {
+      "latin": "Arctostaphylos uva-ursi",
+      "de": "Bärentraube",
+      "family": "Ericaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Berberis vulgaris",
+      "de": "Berberitze",
+      "family": "Berberidaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Rubus fruticosus",
+      "de": "Echte Brombeere",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": true,
+      "page": 6
+    },
+    {
+      "latin": "Castanea sativa",
+      "de": "Edelkastanie",
+      "family": "Fagaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Sorbus torminalis",
+      "de": "Elsbeere",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Fragaria vesca",
+      "de": "Walderdbeere",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Amelanchier ovalis",
+      "de": "Felsenbirne",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Vaccinium myrtillus",
+      "de": "Heidelbeeren",
+      "family": "Ericaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Rubus idaeus",
+      "de": "Himbeere",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Sambucus racemosa",
+      "de": "Roter Holunder",
+      "family": "Adoxaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Sambucus nigra",
+      "de": "Schwarzer Holunder",
+      "family": "Adoxaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Cornus mas",
+      "de": "Kornelkirsche",
+      "family": "Cornaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Mespilus germanica",
+      "de": "Echte Mispel",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Vaccinium vitis-idaea",
+      "de": "Preiselbeere",
+      "family": "Ericaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Rosa corymbifera",
+      "de": "Heckenrose",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Rosa canina",
+      "de": "Hundsrose",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Hippophae rhamnoides",
+      "de": "Sanddorn",
+      "family": "Elaeagnaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Prunus spinosa",
+      "de": "Schlehe",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Sorbus aucuparia",
+      "de": "Vogelbeere",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Juniperus communis",
+      "de": "Wacholder",
+      "family": "Cupressaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Juglans regia",
+      "de": "Walnuss",
+      "family": "Juglandaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Crataegus",
+      "de": "Weissdorn",
+      "family": "Rosaceae",
+      "section": "Beeren & Sträucher, Wildfrüchte",
+      "group": true,
+      "page": 6
+    },
+    {
+      "latin": "Arum",
+      "de": "Aronstab",
+      "family": "Araceae",
+      "section": "Giftpflanzen",
+      "group": true,
+      "page": 6
+    },
+    {
+      "latin": "Taxus baccata",
+      "de": "Eibe",
+      "family": "Taxaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Aconitum",
+      "de": "Eisenhut",
+      "family": "Ranunculaceae",
+      "section": "Giftpflanzen",
+      "group": true,
+      "page": 6
+    },
+    {
+      "latin": "Digitalis purpurea",
+      "de": "Fingerhut",
+      "family": "Plantaginaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Laburnum anagyroides",
+      "de": "Gemeiner Goldregen",
+      "family": "Fabaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Ranunculus repens",
+      "de": "Kriechender Hahnenfuss",
+      "family": "Ranunculaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Colchicum autumnale",
+      "de": "Herbstzeitlose",
+      "family": "Colchicaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Sambucus ebulus",
+      "de": "Zwergholunder",
+      "family": "Adoxaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Convallaria majalis",
+      "de": "Maiglöckchen",
+      "family": "Asparagaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Euonymus europaeus",
+      "de": "Pfaffenhütchen",
+      "family": "Celastraceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Heracleum mantegazzianum",
+      "de": "Riesenbärenklau",
+      "family": "Apiaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Atropa belladonna",
+      "de": "Tollkirsche",
+      "family": "Solanaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    },
+    {
+      "latin": "Cicuta virosa",
+      "de": "Wasserschierling",
+      "family": "Apiaceae",
+      "section": "Giftpflanzen",
+      "group": false,
+      "page": 6
+    }
+  ],
+  "ids": {
+    "Achillea millefolium": "schafgarbe",
+    "Aegopodium podagraria": "aegopodium-podagraria",
+    "Ajuga reptans": "ajuga-reptans",
+    "Alchemilla vulgaris": "alchemilla-vulgaris",
+    "Alliaria petiolata": "alliaria-petiolata",
+    "Allium ursinum": "allium-ursinum",
+    "Amaranthus retroflexus": "amaranthus-retroflexus",
+    "Angelica archangelica": "angelica-archangelica",
+    "Anthriscus sylvestris": "anthriscus-sylvestris",
+    "Arctostaphylos uva-ursi": "arctostaphylos-uva-ursi",
+    "Arnica montana": "arnica-montana",
+    "Artemisia absinthium": "artemisia-absinthium",
+    "Artemisia vulgaris": "artemisia-vulgaris",
+    "Bellis perennis": "bellis-perennis",
+    "Bistorta officinalis": "bistorta-officinalis",
+    "Calendula officinalis": "calendula-officinalis",
+    "Capsella bursa-pastoris": "capsella-bursa-pastoris",
+    "Cardamine pratensis": "cardamine-pratensis",
+    "Carum carvi": "carum-carvi",
+    "Cetraria islandica": "cetraria-islandica",
+    "Chenopodium album": "chenopodium-album",
+    "Chenopodium bonus-henricus": "chenopodium-bonus-henricus",
+    "Cichorium intybus": "cichorium-intybus",
+    "Crepis biennis": "crepis-biennis",
+    "Daucus carota": "daucus-carota",
+    "Equisetum arvense": "equisetum-arvense",
+    "Euphrasia rostkoviana": "euphrasia-rostkoviana",
+    "Filipendula ulmaria": "filipendula-ulmaria",
+    "Galeopsis tetrahit": "galeopsis-tetrahit",
+    "Galinsoga parviflora": "galinsoga-parviflora",
+    "Galium mollugo": "galium-mollugo",
+    "Gentiana lutea": "gentiana-lutea",
+    "Geranium robertianum": "geranium-robertianum",
+    "Geum urbanum": "geum-urbanum",
+    "Glechoma hederacea": "glechoma-hederacea",
+    "Heracleum sphondylium": "heracleum-sphondylium",
+    "Hieracium pilosella": "hieracium-pilosella",
+    "Hypericum perforatum": "hypericum-perforatum",
+    "Impatiens glandulifera": "impatiens-glandulifera",
+    "Knautia arvensis": "knautia-arvensis",
+    "Lamium galeobdolon": "lamium-galeobdolon",
+    "Leucanthemum vulgare": "leucanthemum-vulgare",
+    "Lotus corniculatus": "lotus-corniculatus",
+    "Malva sylvestris": "malve",
+    "Matricaria chamomilla": "kamille",
+    "Mutellina adonidifolia": "mutellina-adonidifolia",
+    "Oenothera biennis": "oenothera-biennis",
+    "Origanum vulgare": "origanum-vulgare",
+    "Oxalis acetosella": "oxalis-acetosella",
+    "Papaver rhoeas": "papaver-rhoeas",
+    "Petasites hybridus": "petasites-hybridus",
+    "Peucedanum ostruthium": "peucedanum-ostruthium",
+    "Phyteuma betonicifolium": "phyteuma-betonicifolium",
+    "Pimpinella saxifraga": "pimpinella-saxifraga",
+    "Plantago lanceolata": "plantago-lanceolata",
+    "Polygonum aviculare": "polygonum-aviculare",
+    "Potentilla erecta": "potentilla-erecta",
+    "Potentilla reptans": "potentilla-reptans",
+    "Primula veris": "primula-veris",
+    "Ranunculus ficaria": "ranunculus-ficaria",
+    "Rosmarinus officinalis": "rosmarinus-officinalis",
+    "Rumex alpinus": "rumex-alpinus",
+    "Salvia pratensis": "salvia-pratensis",
+    "Sanguisorba minor": "sanguisorba-minor",
+    "Silene vulgaris": "silene-vulgaris",
+    "Solidago virgaurea": "solidago-virgaurea",
+    "Sonchus oleraceus": "sonchus-oleraceus",
+    "Stellaria media": "stellaria-media",
+    "Symphytum officinale": "symphytum-officinale",
+    "Taraxacum officinale": "loewenzahn",
+    "Thymus pulegioides": "thymus-pulegioides",
+    "Tussilago farfara": "tussilago-farfara",
+    "Urtica dioica": "urtica-dioica",
+    "Vaccinium vitis-idaea": "vaccinium-vitis-idaea",
+    "Valeriana officinalis": "valeriana-officinalis",
+    "Verbascum densiflorum": "verbascum-densiflorum",
+    "Verbena officinalis": "verbena-officinalis",
+    "Veronica persica": "veronica-persica",
+    "Vicia sepium": "vicia-sepium",
+    "Viola odorata": "viola-odorata",
+    "Viola reichenbachiana": "viola-reichenbachiana"
+  }
+}

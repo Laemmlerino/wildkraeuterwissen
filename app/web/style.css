@@ -120,3 +120,51 @@ main{margin-left:220px;padding-bottom:56px}
 .botany-actions { margin-block: 12px; }
 .botany-actions:empty { display: none; }
 .botany-results small { display: block; }
+
+.label-diagram {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  background: #f8f0e2;
+  border-radius: .6rem;
+}
+
+#diagram-answers {
+  display: grid;
+  gap: .75rem;
+  max-width: 26rem;
+}
+
+#diagram-answers label {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: .75rem;
+}
+
+#lesson .test-plant-image {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+#quiz-continue,
+#voice-replies {
+  width: auto;
+}
+
+.botanical-illustration {
+  margin: 1rem 0;
+}
+
+.botanical-illustration figcaption {
+  max-width: 42rem;
+}
+
+.toolbar[hidden] {
+  display: none;
+}
+
+.course-excerpt {
+  white-space: pre-line;
+}

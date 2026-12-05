@@ -9,6 +9,18 @@ const herbTopics = {
   applications: ['Volksmedizinische Anwendungen', 'Welche traditionellen Anwendungsgebiete nennt das Skript?']
 };
 
+function herbQuestion(plant, topic) {
+  const prompts = {
+    features: 'Welche Merkmale beschreibt das Skript für',
+    habitat: 'Welche Standorte nennt das Skript für',
+    parts: 'Welche verwendeten Pflanzenteile nennt das Skript für',
+    contents: 'Welche Inhaltsstoffe nennt das Skript für',
+    effects: 'Welche Wirkungen beschreibt das Skript für',
+    applications: 'Welche traditionellen Anwendungen beschreibt das Skript für'
+  };
+  return `${prompts[topic]} ${plant.de}?`;
+}
+
 function herbCaption(plant) {
   return `<h2>${esc(plant.de)} <small><i>${esc(plant.latin)}</i></small></h2>`;
 }
@@ -22,52 +34,17 @@ function herbPicture(plant) {
   </figure>`).join('')}</div>` : '';
 }
 
-async function herbKnowledge(profileId) {
-  const token = round;
-  const plants = await api('/api/herb-profiles');
-  if (token !== round) return;
-  const linkedProfile = plants.find(plant => plant.plant_ids.includes(profileId));
-  view.innerHTML = `<div class="workspace"><h1>Steckbriefe</h1>
-    <p class="sub">Wirkungen und volksmedizinische Anwendungen werden als Angaben aus den Kursunterlagen wiedergegeben. Die medizinische Evidenz wurde dafür nicht bewertet.</p>
-    <div class="toolbar"><label>Thema <select id="herb-topic"><option value="all">Alle Themen</option>
-    ${Object.entries(herbTopics).map(([id, [label]]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
-    <button class="secondary" id="herb-start" ${plants.length ? '' : 'disabled'}>Fünf Schnellfragen</button>
-    <button class="primary" id="herb-test" ${plants.length ? '' : 'disabled'}>Kurspflanzen-Test</button></div>
-    <label>Pflanze suchen <input id="herb-search" type="search" placeholder="Deutscher oder wissenschaftlicher Name"></label>
-    <p id="herb-count" role="status"></p><div id="herb-results"></div></div>`;
-  const topic = document.querySelector('#herb-topic');
-  const search = document.querySelector('#herb-search');
-  const results = document.querySelector('#herb-results');
-  function showProfiles() {
-    const query = search.value.trim().toLocaleLowerCase('de');
-    const selected = plants.filter(plant => `${plant.de} ${plant.latin}`.toLocaleLowerCase('de').includes(query));
-    const topics = Object.entries(herbTopics).filter(([id]) => topic.value === 'all' || topic.value === id);
-    const opened = new Set([...results.querySelectorAll('details[open]')].map(item => item.dataset.profile));
-    document.querySelector('#herb-count').textContent = plants.length
-      ? `${selected.length} ${selected.length === 1 ? 'Steckbrief' : 'Steckbriefe'}`
-      : 'Die Wildkräuterskripte wurden noch nicht importiert.';
-    results.innerHTML = selected.map(plant => `<details class="folder" data-profile="${esc(plant.number)}" ${opened.has(String(plant.number)) ? 'open' : ''}>
-      <summary>${esc(plant.de)} · <i>${esc(plant.latin)}</i></summary>
-      <div class="herb-layout ${plant.pictures?.length ? '' : 'herb-without-image'}">
-        ${herbPicture(plant)}
-        <div class="herb-fields">${topics.map(([id, [label]]) => `<h3>${label}</h3>
-          <p>${esc(plant.fields[id] || 'Im Steckbrief des Skripts nicht separat ausgewiesen.')}</p>`).join('')}
-          ${sources([...new Set(topics.filter(([id]) => plant.fields[id]).map(([id]) => herbSource(plant, id)).map(ref => ref.page))]
-            .map(page => ({...plant.source, page})))}
-          <button class="secondary" data-herb-test="${esc(plant.number)}">Zu dieser Pflanze testen</button>
-        </div>
-      </div></details>`).join('');
-  }
-  search.oninput = topic.onchange = showProfiles;
-  document.querySelector('#herb-start').onclick = () => herbQuiz(plants, topic.value);
-  document.querySelector('#herb-test').onclick = () => herbTest(plants, topic.value);
-  results.onclick = event => {
-    const button = event.target.closest('[data-herb-test]');
-    if (button) herbTest(plants, topic.value, plants.find(plant => plant.number === Number(button.dataset.herbTest)));
-  };
-  if (linkedProfile) search.value = linkedProfile.de;
-  showProfiles();
-  if (linkedProfile) results.querySelector(`[data-profile="${linkedProfile.number}"]`).open = true;
+function herbProfileFields(plant) {
+  const refs = Object.keys(herbTopics).filter(id => plant.fields[id]).map(id => herbSource(plant, id));
+  const unique = refs.filter((ref, i) => refs.findIndex(other => other.doc === ref.doc && other.page === ref.page) === i);
+  return `<section class="herb-fields">
+    ${Object.entries(herbTopics).map(([id, [label]]) => `<h3>${label}</h3>
+      <p>${esc(plant.fields[id] || 'Im Steckbrief des Skripts nicht separat ausgewiesen.')}</p>`).join('')}
+    <p class="sub">Heilwirkungen und volksmedizinische Anwendungen sind Angaben aus den Kursunterlagen.</p>
+    ${sources(unique)}
+    <button class="secondary" data-herb-test="${esc(plant.number)}">Zu dieser Pflanze testen</button>
+    <button class="secondary" data-go="chat" data-tutor-topic="${esc(plant.latin)}">Tutor zu dieser Pflanze</button>
+  </section>`;
 }
 
 function herbQuiz(plants, topic) {
@@ -85,8 +62,13 @@ function herbQuiz(plants, topic) {
   function render() {
     const current = queue[index];
     view.innerHTML = `<div class="workspace"><h1>Schnellfragen</h1>
-      <button class="secondary" data-go="quick">← Zu den Steckbriefen</button>
+      <button class="secondary" data-go="deck">← Zum Karteikasten</button> ${restartSetButton}
       <div id="herb-question" aria-live="polite"></div></div>`;
+    view.querySelector('[data-restart-set]').onclick = () => {
+      queue.length = total;
+      index = 0;
+      render();
+    };
     const panel = document.querySelector('#herb-question');
     if (!current) {
       panel.innerHTML = total ? '<p>Runde abgeschlossen.</p>' : '<p>Für dieses Thema gibt es noch keine Fragen.</p>';
@@ -95,7 +77,7 @@ function herbQuiz(plants, topic) {
     const {plant, topic: id} = current;
     panel.innerHTML = `<p>${index < total ? `Frage ${index + 1} von ${total}` : `Wiederholung ${index - total + 1} von ${queue.length - total}`} · ${herbTopics[id][0]}</p>
       <div class="herb-layout ${plant.pictures?.length ? '' : 'herb-without-image'}">${herbPicture(plant)}<div>
-      ${herbCaption(plant)}<p>${herbTopics[id][1]}</p>
+      ${herbCaption(plant)}<p>${esc(herbQuestion(plant, id))}</p>
       <div id="herb-answer"><button class="primary" id="herb-reveal">Antwort aufdecken</button></div></div></div>`;
     document.querySelector('#herb-reveal').onclick = () => {
       document.querySelector('#herb-answer').innerHTML = `<p>${esc(plant.fields[id])}</p>${sources([herbSource(plant, id)])}
@@ -127,8 +109,14 @@ function herbTest(plants, selectedTopic, singlePlant) {
   let correct = 0;
   const mistakes = [];
   view.innerHTML = `<div class="workspace"><h1>${singlePlant ? 'Pflanzentest' : 'Kurspflanzen-Test'}</h1>
-    <button class="secondary" data-go="quick">← Zu den Steckbriefen</button><div id="herb-test-task"></div></div>`;
+    <button class="secondary" data-go="deck">← Zum Karteikasten</button> ${restartSetButton}<div id="herb-test-task"></div></div>`;
   const panel = document.querySelector('#herb-test-task');
+  view.querySelector('[data-restart-set]').onclick = () => {
+    index = 0;
+    correct = 0;
+    mistakes.length = 0;
+    showQuestion();
+  };
   function showQuestion() {
     const entry = questions[index];
     if (!entry) {
@@ -147,7 +135,7 @@ function herbTest(plants, selectedTopic, singlePlant) {
     const options = shuffleHerbItems([answer, ...alternatives.slice(0, 2)]);
     panel.innerHTML = `<p>Frage ${index + 1} von ${questions.length} · ${herbTopics[topic][0]}</p>
       <div class="herb-layout ${plant.pictures?.length ? '' : 'herb-without-image'}">${herbPicture(plant)}<div>
-      ${herbCaption(plant)}<p>Welche Angabe steht zu dieser Pflanze im Skript?</p>
+      ${herbCaption(plant)}<p>${esc(herbQuestion(plant, topic))}</p>
       <div class="choices herb-test-options">${options.map((option, i) => `<button data-herb-option="${i}">${esc(option)}</button>`).join('')}</div>
       <div id="herb-test-feedback" aria-live="polite"></div></div></div>`;
     const buttons = [...panel.querySelectorAll('[data-herb-option]')];
@@ -176,4 +164,70 @@ function shuffleHerbItems(items) {
     [items[i], items[j]] = [items[j], items[i]];
   }
   return items;
+}
+
+function supplementaryFields(fields = {}) {
+  if (!Object.keys(fields).length) return '';
+  const labels = {
+    features: 'Botanische Merkmale', habitat: 'Vorkommen', parts: 'Verwendung',
+    contents: 'Inhaltsstoffe', comparison: 'Verwechslung'
+  };
+  return `<section class="herb-fields"><h3>Weitere botanische Quellen</h3>
+    ${Object.entries(labels).filter(([id]) => fields[id]?.length).map(([id, label]) =>
+      `<h4>${label}</h4>${fields[id].map(item =>
+        `<p class="course-excerpt">${esc(item.text)}</p>${sources([item.source])}`).join('')}`).join('')}
+  </section>`;
+}
+
+async function featurePractice() {
+  const token = round;
+  const [deck, profiles] = await Promise.all([api('/api/deck'), api('/api/herb-profiles')]);
+  if (token !== round) return;
+  const ids = new Set(boot.featureIds);
+  const cards = deck.filter(plant => ids.has(plant.id) && inScope(plant, plantScope)).map(plant => {
+    const entries = profiles.filter(profile => profile.plant_ids.includes(plant.id) && profile.fields.features)
+      .map(profile => ({text: profile.fields.features, source: profile.source}));
+    return {plant, entries: [...entries, ...(plant.supplementary?.features || [])]};
+  });
+  shuffleHerbItems(cards);
+  let index = 0;
+  function render(reveal = false) {
+    const card = cards[index];
+    view.innerHTML = `<div class="workspace"><h1>Botanische Merkmale</h1>
+      <div class="toolbar">${restartSetButton}${resetSkillButton('features')}
+      <button class="secondary" data-go="botany">Zu den Botanikbegriffen</button></div>
+      <div id="feature-task"></div></div>`;
+    view.querySelector('[data-restart-set]').onclick = () => { index = 0; render(); };
+    const panel = view.querySelector('#feature-task');
+    panel.addEventListener('favoriteschange', () => {
+      if (plantScope === 'favorites' && card && !isFavorite(card.plant.id)) {
+        cards.splice(index, 1);
+        render();
+      }
+    });
+    if (!card) {
+      panel.textContent = cards.length ? `Set abgeschlossen · ${cards.length} Karten geübt.` : 'Für diesen Bereich sind noch keine Merkmale hinterlegt.';
+      return;
+    }
+    const {plant, entries} = card;
+    panel.innerHTML = `<p role="status">Karte ${index + 1} von ${cards.length}</p>
+      ${herbCaption(plant)}
+      ${favoriteButton(plant)}
+      ${plant.image ? `<img class="test-plant-image" src="${esc(plant.image)}" alt="${esc(plant.de)}">` : ''}
+      <p>Welche botanischen Merkmale erkennst du oder erinnerst du?</p>
+      ${reveal ? entries.map(item => `<p class="course-excerpt">${esc(item.text)}</p>${sources([item.source])}`).join('') +
+        '<div class="row"><button class="primary" data-feature-answer="true">Gewusst</button><button class="secondary" data-feature-answer="false">Noch üben</button></div>'
+        : '<button class="primary" id="reveal-features">Merkmale aufdecken</button>'}`;
+    const button = panel.querySelector('#reveal-features');
+    if (button) button.onclick = () => render(true);
+    for (const option of panel.querySelectorAll('[data-feature-answer]')) {
+      option.onclick = () => {
+        recordSkill(plant.id, 'features', option.dataset.featureAnswer === 'true');
+        index++;
+        save();
+        render();
+      };
+    }
+  }
+  render();
 }

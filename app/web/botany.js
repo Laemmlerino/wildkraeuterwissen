@@ -304,3 +304,20 @@ const botanyCards = [
   ["Schmetterlingsblüte", "Pflanzenfamilie", "Bei einer Schmetterlingsblüte bilden Fahne, Flügel und Schiffchen die Krone. Erbsen und viele andere Hülsenfrüchtler zeigen diesen Typ.",
     "Welche Struktur beschreibt die Krone einer typischen Erbsenblüte?", ["Ein Kranz aus Zungenblüten", "Fahne, Flügel und Schiffchen", "Vier kreuzförmig angeordnete Kronblätter"], 1, null]
 ];
+
+botanyCards.push(
+  ['Anthocyane', 'Pflanzenstoffe', 'Anthocyane sind wasserlösliche Farbstoffe aus der Gruppe der Flavonoide. Sie tragen zu roten, violetten und blauen Farben von Blüten und Früchten bei.',
+    'Welche Pflanzenstoffe tragen zur blauen Farbe vieler Heidelbeeren bei?', ['Anthocyane', 'Cellulose', 'Inulin'], 0, null],
+  ['Carotinoide', 'Pflanzenstoffe', 'Carotinoide sind gelbe, orangefarbene oder rötliche Pigmente. In Blättern wirken sie bei der Lichtaufnahme und beim Schutz des Photosyntheseapparats mit.',
+    'Welche Pigmentgruppe verleiht Karotten häufig ihre orange Farbe?', ['Tannine', 'Carotinoide', 'Senfölglykoside'], 1, null],
+  ['Sammelsteinfrucht', 'Frucht', 'Die Himbeere besteht aus vielen kleinen Steinfrüchtchen. Jedes entsteht aus einem eigenen Fruchtknoten derselben Blüte und enthält einen kleinen Steinkern.',
+    'Was sind die einzelnen Kügelchen einer Himbeere?', ['Einzelne Steinfrüchtchen', 'Blosse Samen', 'Blütenknospen'], 0, null],
+  ['Heidelbeere', 'Beeren', 'Die Heidelbeere ist eine botanische Beere. Ihre fleischige Fruchtwand umschliesst mehrere kleine Samen.',
+    'Was findest du im Innern einer Heidelbeere?', ['Einen einzigen verholzten Stein', 'Mehrere kleine Samen', 'Trockene Samenkapseln'], 1, null],
+  ['Beere und Steinfrucht', 'Beeren', 'Weintrauben sind botanische Beeren. Bei der Kirsche bildet die innere Fruchtwand einen harten Steinkern, der den Samen umschliesst.',
+    'Welche Frucht bildet einen verholzten Steinkern?', ['Weintraube', 'Tomate', 'Kirsche'], 2, null],
+  ['Steinkern und Samen', 'Samen & Kerne', 'Bei der Kirsche gehört die harte Schicht des Steinkerns zur Fruchtwand. Der Samen liegt innerhalb dieser Schicht.',
+    'Was umschliesst bei der Kirsche den Samen unmittelbar?', ['Der harte Steinkern', 'Die Kelchblätter', 'Die Fruchthaut'], 0, null],
+  ['Wurzelhals', 'Wurzel', 'Der Wurzelhals ist der Übergangsbereich zwischen Wurzel und Spross.',
+    'Wie heisst der Übergang zwischen Wurzel und oberirdischem Spross?', ['Wurzelhaube', 'Wurzelhals', 'Seitenwurzel'], 1, null]
+);
