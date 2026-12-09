@@ -25,6 +25,20 @@ def recovered_photo(entry, roots):
     return None
 
 
+def recover_card_photos(plants, photos, base, roots):
+    """Fill in photos for cards whose attributed photo exists only as a managed upload."""
+    for plant in plants:
+        entry = RECOVERY.get(plant['latin'])
+        configured = photos.get(plant['id'])
+        if not entry:
+            continue
+        if configured and (configured['image'] != entry['photo']['image']
+                           or (base / configured['image'].lstrip('/')).is_file()):
+            continue
+        if photo := recovered_photo(entry, roots):
+            photos[plant['id']] = photo
+
+
 def restore_course_photos(result, base, roots):
     """Resolve saved photo credits and recover missing, school-listed course cards."""
     try:
@@ -36,16 +50,7 @@ def restore_course_photos(result, base, roots):
     profiles = result.get('herb_profiles', [])
     existing_latin = {plant['latin'] for plant in plants}
     existing_ids = {plant['id'] for plant in plants}
-    for plant in plants:
-        entry = RECOVERY.get(plant['latin'])
-        configured = photos.get(plant['id'])
-        if not entry:
-            continue
-        if configured and (configured['image'] != entry['photo']['image']
-                           or (base / configured['image'].lstrip('/')).is_file()):
-            continue
-        if photo := recovered_photo(entry, roots):
-            photos[plant['id']] = photo
+    recover_card_photos(plants, photos, base, roots)
 
     for index, profile in enumerate(profiles):
         latin = profile['latin']

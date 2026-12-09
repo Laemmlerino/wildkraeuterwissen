@@ -250,6 +250,32 @@ class LearningTest(unittest.TestCase):
     self.call('/api/images/delete',{'id':managed['id']})
     self.assertNotIn('photo',self.call('/api/card?id=cardamine-pratensis'))
 
+ def test_recovers_photo_for_card_added_from_school_list(self):
+  with pymupdf.open() as pdf:
+   pdf.new_page()
+   plant_list=pdf.tobytes()
+  pixmap=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,3,3),False)
+  pixmap.clear_with(200)
+  photo_bytes=pixmap.tobytes('png')
+
+  def upload(path, filename, payload):
+   headers={'X-Filename':quote(filename),'X-CSRF-Token':self.boot['csrf']}
+   with self.client.open(request.Request(self.base+path,data=payload,headers=headers)) as response:
+    return json.load(response)
+
+  self.addCleanup(server.shutil.rmtree,server.DATA/'managed-documents',ignore_errors=True)
+  with patch.dict(os.environ,{'WILDKRAEUTER_LIBRARY_UPLOAD':'1'}):
+   # The plant list adds cards that are not in catalog.json, e.g. Abies alba.
+   upload('/api/documents/upload','Pflanzenliste.pdf',plant_list)
+   managed=upload('/api/images/upload','foto-tanne.png',photo_bytes)
+   original=RECOVERY['Abies alba']
+   fixture=dict(original,upload=managed['id'],photo=dict(original['photo'],image='/images/original.png'))
+   with patch.dict(RECOVERY,{'Abies alba':fixture}):
+    boot=self.call('/api/bootstrap')
+    card=next(plant for plant in boot['plants'] if plant['id']=='abies-alba')
+    self.assertTrue(card['has_photo'])
+    self.assertEqual(card['image'],managed['image'])
+
  def test_managed_image_upload_preview_and_delete(self):
   pixmap=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,2,2),False)
   pixmap.clear_with(255)

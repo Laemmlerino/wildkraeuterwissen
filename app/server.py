@@ -7,7 +7,7 @@ import neo_telemetry as tel
 import shutil, tempfile, zipfile
 from managed_documents import DOCUMENT_ID, IMAGE_ID, IMAGE_EXTENSIONS, MAX_IMAGE_BYTES, MAX_PDF_BYTES, add_document, add_image, delete_image, read_documents, read_images, update_document
 from managed_course import add_managed_course
-from course_photos import RECOVERY, restore_course_photos
+from course_photos import RECOVERY, recover_card_photos, restore_course_photos
 from school_curriculum import apply_curriculum, list_document
 from supplementary_profiles import supplementary_profiles
 from plant_descriptions import plant_descriptions
@@ -75,6 +75,8 @@ def catalog(apply_names=True):
    elif re.fullmatch(r'[a-f0-9]{16}',ident):
     list_path=library_data(DATA)/'documents'/f'{ident}.pdf'
   apply_curriculum(result,focus_ids,list_path)
+  # Cards added from the school plant list did not exist when photos were restored above.
+  recover_card_photos([p for p in result['plants'] if p['id'] not in photos],photos,library_data(DATA),list(managed_roots(DATA)))
   for plant in result['plants']:
    if plant['id']=='viola-reichenbachiana':
     current=photos.get(plant['id'])
